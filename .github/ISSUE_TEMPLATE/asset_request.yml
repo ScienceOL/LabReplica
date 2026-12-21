@@ -1,0 +1,50 @@
+name: Asset Request
+description: Request a new laboratory instrument, workcell component, or consumable for LabReplica
+title: "[Asset Request] "
+labels: ["asset-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Request a laboratory instrument, benchtop device, or graspable consumable to be considered for future LabReplica releases (`v0.2+`).
+  - type: input
+    id: asset_name
+    attributes:
+      label: Instrument / Consumable Name
+      description: Generic, de-branded description (e.g., "Benchtop Lyophilizer", "24-Well Deep Plate")
+      placeholder: e.g., Automated Colony Picker
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - liquid_handling
+        - analytical
+        - thermal_control
+        - centrifugation
+        - weighing_prep
+        - automation_peripheral
+        - containment_furniture
+        - cold_storage
+        - labware
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: articulation
+    attributes:
+      label: Desired Articulation / Movable Parts
+      description: List doors, lids, drawers, gantries, caps, levers, or knobs needed for robotic manipulation.
+      placeholder: e.g., Hinged front door (revolute), sliding sample tray (prismatic)
+  - type: textarea
+    id: references
+    attributes:
+      label: Reference Dimensions / Standards / Public Links
+      description: Optional ISO/ANSI-SLAS standard, public datasheet dimensions, or demo video links.
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Target Simulator & Use Case
+      placeholder: e.g., Pick-and-place + lid-opening task in NVIDIA Isaac Sim 6.0 / MuJoCo

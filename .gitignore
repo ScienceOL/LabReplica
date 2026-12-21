@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+labreplica_assets/
+downloaded_assets/
+.DS_Store
+._*
