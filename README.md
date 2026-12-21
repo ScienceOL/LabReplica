@@ -5,6 +5,9 @@
 </p>
 
 <p align="center">
+  <a href="https://scienceol.github.io/LabReplica/">
+    <img src="https://img.shields.io/badge/🌐%20Project%20Page-Interactive%20Explorer-111827?style=flat-square" alt="Project Page" />
+  </a>
   <a href="https://huggingface.co/datasets/ScienceOL/LabReplica">
     <img src="https://img.shields.io/badge/🤗%20Hugging%20Face-ScienceOL%2FLabReplica-FFD21E?style=flat-square" alt="Hugging Face Dataset" />
   </a>
