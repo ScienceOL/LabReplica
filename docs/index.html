@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LabReplica — Open, Simulation-Ready 3D Laboratory Assets</title>
-  <meta name="description" content="234 metric-scale, articulated, physics-verified 3D laboratory assets for scientific robotics and embodied AI (NVIDIA Isaac Sim USD, URDF, GLB, USDZ)." />
+  <meta name="description" content="278 metric-scale, articulated, physics-verified 3D laboratory assets for scientific robotics and embodied AI (NVIDIA Isaac Sim USD, URDF, GLB, USDZ)." />
   <style>
     :root {
       --bg: #f4f6f9;
@@ -681,11 +681,11 @@
       <a class="brand" href="#">
         <span class="brand-dot"></span>
         <span>LabReplica</span>
-        <span class="brand-tag">v0.1</span>
+        <span class="brand-tag">v0.1.1</span>
       </a>
       <nav class="nav-links">
         <a href="#overview">Overview</a>
-        <a href="#catalog">234-Asset Explorer</a>
+        <a href="#catalog">278-Asset Explorer</a>
         <a href="#quickstart">Quick Start</a>
         <a href="#citation">Citation</a>
         <a href="https://huggingface.co/datasets/ScienceOL/LabReplica" target="_blank" rel="noopener">Hugging Face</a>
@@ -698,7 +698,7 @@
     <section class="hero" id="overview">
       <div class="hero-eyebrow">
         <span class="dot"></span>
-        <span>234 / 234 NVIDIA Isaac Sim 6.0 PhysX Verified · CC BY 4.0</span>
+        <span>278 / 278 NVIDIA Isaac Sim 6.0 PhysX Verified · CC BY 4.0</span>
       </div>
       <h1>LabReplica</h1>
       <p class="subtitle">
@@ -712,7 +712,7 @@
           GitHub Repository
         </a>
         <a class="btn btn-ghost" href="#catalog">
-          Explore All 234 Assets ↓
+          Explore All 278 Assets ↓
         </a>
         <a class="btn btn-ghost" href="https://github.com/ScienceOL/LabReplica/issues/new?template=asset_request.yml" target="_blank" rel="noopener">
           Request an Instrument
@@ -725,7 +725,7 @@
           <div class="stat-label">Verified 3D Lab Assets</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num accent">176</div>
+          <div class="stat-num accent">212</div>
           <div class="stat-label">Articulated Assets</div>
         </div>
         <div class="stat-card">
@@ -734,21 +734,21 @@
         </div>
         <div class="stat-card">
           <div class="stat-num green">100%</div>
-          <div class="stat-label">Isaac Sim 6.0 PASS (234/234)</div>
+          <div class="stat-label">Isaac Sim 6.0 PASS (278/278)</div>
         </div>
       </div>
 
       <div class="hero-media">
-        <img src="gallery.jpg" alt="LabReplica 234 Open 3D Laboratory Assets Studio Gallery" />
+        <img src="gallery.jpg" alt="LabReplica 278 Open 3D Laboratory Assets Studio Gallery" />
         <div class="hero-caption">
-          Selected LabReplica v0.1 instruments, workcell furniture, and precision labware across 16 scientific categories (Z-up, metric meters, resting on z = 0).
+          Selected LabReplica v0.1.1 instruments, workcell furniture, and precision labware across 24 scientific categories (Z-up, metric meters, resting on z = 0).
         </div>
       </div>
 
       <div class="features-grid">
         <div class="feature-card">
           <h3>Real Kinematic Articulation</h3>
-          <p>176 interactive instruments with 723 joints — XYZ pipetting gantries, 6-axis arms, hinged centrifuge lids, sliding glass draft shields, incubator doors, plungers, valves, and screw caps.</p>
+          <p>212 interactive instruments with 1098 joints — XYZ pipetting gantries, 6-axis arms, hinged centrifuge lids, sliding glass draft shields, incubator doors, plungers, valves, and screw caps.</p>
         </div>
         <div class="feature-card">
           <h3>Native Isaac Sim &amp; URDF</h3>
@@ -756,7 +756,7 @@
         </div>
         <div class="feature-card">
           <h3>True Cross-Scale Coverage</h3>
-          <p>125 fixed-base benchtop &amp; floorstanding instruments paired with 109 graspable labware items (pipettes, wellplates, borosilicate flasks, GL45 bottles, tubes) reconstructed from real captures, videos, and ISO/SLAS standards.</p>
+          <p>153 fixed-base benchtop &amp; floorstanding instruments paired with 125 graspable labware items (pipettes, wellplates, borosilicate flasks, GL45 bottles, tubes) reconstructed from real captures, videos, and ISO/SLAS standards.</p>
         </div>
       </div>
 
@@ -772,8 +772,8 @@
     <section class="block" id="catalog">
       <div class="section-head">
         <div>
-          <h2>Interactive 234-Asset Explorer</h2>
-          <p>Search and filter all LabReplica v0.1 assets. Click any card to inspect rest &amp; articulated poses, specs, and direct USD/URDF/GLB downloads.</p>
+          <h2>Interactive 278-Asset Explorer</h2>
+          <p>Search and filter all LabReplica v0.1.1 assets. Click any card to inspect rest &amp; articulated poses, specs, and direct USD/URDF/GLB downloads.</p>
         </div>
       </div>
 
@@ -782,9 +782,9 @@
           <input id="searchInput" class="search-input" type="search" placeholder="Search by name, asset_id, or category (e.g., centrifuge, pipette, hplc, balance)..." />
           <select id="complexitySelect" class="select-input">
             <option value="all">All Complexities</option>
-            <option value="complex_instrument">Complex Instrument (68)</option>
-            <option value="simple_instrument">Simple Instrument (67)</option>
-            <option value="consumable">Consumable (99)</option>
+            <option value="complex_instrument">Complex Instrument (90)</option>
+            <option value="simple_instrument">Simple Instrument (77)</option>
+            <option value="consumable">Consumable (111)</option>
           </select>
           <select id="sortSelect" class="select-input">
             <option value="dof_desc">Sort: Highest DoF</option>
@@ -1121,7 +1121,7 @@ add_reference_to_stage(
       `).join("");
 
       document.getElementById("modalCmd").textContent =
-        `python examples/download_assets.py --asset ${a.asset_id} --revision v0.1 --out ./labreplica_assets`;
+        `python examples/download_assets.py --asset ${a.asset_id} --revision main --out ./labreplica_assets`;
       modalBackdrop.classList.add("open");
     }
 

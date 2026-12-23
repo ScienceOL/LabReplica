@@ -1,38 +1,47 @@
 {
   "name": "LabReplica",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "CC-BY-4.0",
-  "total_assets": 234,
-  "articulated_assets": 176,
-  "total_dof": 723,
-  "fixed_base_assets": 125,
-  "graspable_assets": 109,
-  "isaacsim_verified_assets": 234,
+  "total_assets": 278,
+  "articulated_assets": 212,
+  "total_dof": 1098,
+  "fixed_base_assets": 153,
+  "graspable_assets": 125,
+  "isaacsim_verified_assets": 278,
   "by_source_type": {
+    "concept_design": 14,
     "engineering_standard": 72,
     "online_video": 66,
-    "real_capture": 96
+    "real_capture": 126
   },
   "by_complexity": {
-    "complex_instrument": 68,
-    "consumable": 99,
-    "simple_instrument": 67
+    "complex_instrument": 90,
+    "consumable": 111,
+    "simple_instrument": 77
   },
   "by_category": {
+    "analysis": 2,
     "analytical": 26,
     "automation_peripheral": 14,
     "centrifugation": 14,
     "cleaning_tools": 1,
-    "cold_storage": 7,
+    "cold_storage": 9,
     "containment_furniture": 14,
-    "glassware": 6,
-    "hand_tools": 4,
-    "lab_fixture": 2,
-    "labware": 82,
-    "liquid_handling": 26,
-    "optical_instrument": 1,
+    "enclosures": 1,
+    "glassware": 7,
+    "hand_tool": 3,
+    "hand_tools": 6,
+    "imaging": 1,
+    "lab_fixture": 5,
+    "laboratory_environment": 2,
+    "labware": 91,
+    "liquid_handling": 30,
+    "optical_instrument": 4,
+    "reaction": 2,
+    "sample_preparation": 6,
+    "storage": 2,
     "support_equipment": 1,
-    "thermal_control": 23,
+    "thermal_control": 24,
     "vacuum": 1,
     "weighing_prep": 12
   },
@@ -156,6 +165,30 @@
       "usdz_path": "assets/barcode_scanner_benchtop/mesh/barcode_scanner_benchtop.usdz",
       "hero_preview_path": "assets/barcode_scanner_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/barcode_scanner_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "bath_cabinet_top_access",
+      "name": "Top-access cabinet with circular metal lid",
+      "category": "thermal_control",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 5,
+      "dimensions_mm": [
+        490.0,
+        597.0,
+        879.0
+      ],
+      "estimated_mass_kg": 54.0,
+      "triangles": 138420,
+      "isaacsim_verified": true,
+      "usd_path": "assets/bath_cabinet_top_access/usd/bath_cabinet_top_access.usda",
+      "urdf_path": "assets/bath_cabinet_top_access/urdf/bath_cabinet_top_access.urdf",
+      "glb_path": "assets/bath_cabinet_top_access/mesh/bath_cabinet_top_access.glb",
+      "usdz_path": "assets/bath_cabinet_top_access/mesh/bath_cabinet_top_access.usdz",
+      "hero_preview_path": "assets/bath_cabinet_top_access/preview/hero.jpg",
+      "articulation_preview_path": "assets/bath_cabinet_top_access/preview/articulation.jpg"
     },
     {
       "asset_id": "beaker_borosilicate_1000ml",
@@ -324,6 +357,78 @@
       "usdz_path": "assets/biosafety_cabinet_class2/mesh/biosafety_cabinet_class2.usdz",
       "hero_preview_path": "assets/biosafety_cabinet_class2/preview/hero.jpg",
       "articulation_preview_path": "assets/biosafety_cabinet_class2/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "bottle_brush_bulb",
+      "name": "Bulb-shaped golden bottle brush",
+      "category": "hand_tool",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": false,
+      "fixed_base": false,
+      "dof": 0,
+      "dimensions_mm": [
+        275.0,
+        51.3,
+        51.9
+      ],
+      "estimated_mass_kg": 0.052,
+      "triangles": 100148,
+      "isaacsim_verified": true,
+      "usd_path": "assets/bottle_brush_bulb/usd/bottle_brush_bulb.usda",
+      "urdf_path": "assets/bottle_brush_bulb/urdf/bottle_brush_bulb.urdf",
+      "glb_path": "assets/bottle_brush_bulb/mesh/bottle_brush_bulb.glb",
+      "usdz_path": "assets/bottle_brush_bulb/mesh/bottle_brush_bulb.usdz",
+      "hero_preview_path": "assets/bottle_brush_bulb/preview/hero.jpg",
+      "articulation_preview_path": null
+    },
+    {
+      "asset_id": "bottle_brush_cylindrical",
+      "name": "Cylindrical ivory bottle brush",
+      "category": "hand_tool",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": false,
+      "fixed_base": false,
+      "dof": 0,
+      "dimensions_mm": [
+        315.0,
+        36.0,
+        36.0
+      ],
+      "estimated_mass_kg": 0.047,
+      "triangles": 111876,
+      "isaacsim_verified": true,
+      "usd_path": "assets/bottle_brush_cylindrical/usd/bottle_brush_cylindrical.usda",
+      "urdf_path": "assets/bottle_brush_cylindrical/urdf/bottle_brush_cylindrical.urdf",
+      "glb_path": "assets/bottle_brush_cylindrical/mesh/bottle_brush_cylindrical.glb",
+      "usdz_path": "assets/bottle_brush_cylindrical/mesh/bottle_brush_cylindrical.usdz",
+      "hero_preview_path": "assets/bottle_brush_cylindrical/preview/hero.jpg",
+      "articulation_preview_path": null
+    },
+    {
+      "asset_id": "bottle_brush_slim",
+      "name": "Slim straw bottle brush",
+      "category": "hand_tool",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": false,
+      "fixed_base": false,
+      "dof": 0,
+      "dimensions_mm": [
+        282.7,
+        78.7,
+        24.0
+      ],
+      "estimated_mass_kg": 0.037,
+      "triangles": 100540,
+      "isaacsim_verified": true,
+      "usd_path": "assets/bottle_brush_slim/usd/bottle_brush_slim.usda",
+      "urdf_path": "assets/bottle_brush_slim/urdf/bottle_brush_slim.urdf",
+      "glb_path": "assets/bottle_brush_slim/mesh/bottle_brush_slim.glb",
+      "usdz_path": "assets/bottle_brush_slim/mesh/bottle_brush_slim.usdz",
+      "hero_preview_path": "assets/bottle_brush_slim/preview/hero.jpg",
+      "articulation_preview_path": null
     },
     {
       "asset_id": "bottle_brush_stepped_gold",
@@ -806,6 +911,30 @@
       "articulation_preview_path": "assets/cooling_unit_dual_fan/preview/articulation.jpg"
     },
     {
+      "asset_id": "cork_ring_deep_seat",
+      "name": "Deep-seat cork flask support",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": false,
+      "fixed_base": false,
+      "dof": 0,
+      "dimensions_mm": [
+        81.0,
+        81.0,
+        31.0
+      ],
+      "estimated_mass_kg": 0.029,
+      "triangles": 10752,
+      "isaacsim_verified": true,
+      "usd_path": "assets/cork_ring_deep_seat/usd/cork_ring_deep_seat.usda",
+      "urdf_path": "assets/cork_ring_deep_seat/urdf/cork_ring_deep_seat.urdf",
+      "glb_path": "assets/cork_ring_deep_seat/mesh/cork_ring_deep_seat.glb",
+      "usdz_path": "assets/cork_ring_deep_seat/mesh/cork_ring_deep_seat.usdz",
+      "hero_preview_path": "assets/cork_ring_deep_seat/preview/hero.jpg",
+      "articulation_preview_path": null
+    },
+    {
       "asset_id": "cryo_dewar_liquid_n2",
       "name": "Twenty-Liter Liquid Nitrogen Dewar",
       "category": "containment_furniture",
@@ -998,6 +1127,30 @@
       "articulation_preview_path": "assets/digital_caliper_150mm/preview/articulation.jpg"
     },
     {
+      "asset_id": "disposable_needle_carton",
+      "name": "Blue-trimmed disposable needle carton with sealed pouches",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 3,
+      "dimensions_mm": [
+        100.1,
+        82.2,
+        95.1
+      ],
+      "estimated_mass_kg": 0.176,
+      "triangles": 70328,
+      "isaacsim_verified": true,
+      "usd_path": "assets/disposable_needle_carton/usd/disposable_needle_carton.usda",
+      "urdf_path": "assets/disposable_needle_carton/urdf/disposable_needle_carton.urdf",
+      "glb_path": "assets/disposable_needle_carton/mesh/disposable_needle_carton.glb",
+      "usdz_path": "assets/disposable_needle_carton/mesh/disposable_needle_carton.usdz",
+      "hero_preview_path": "assets/disposable_needle_carton/preview/hero.jpg",
+      "articulation_preview_path": "assets/disposable_needle_carton/preview/articulation.jpg"
+    },
+    {
       "asset_id": "disposable_petri_plate_60",
       "name": "Stack of Three 60 mm Disposable Petri Plates",
       "category": "labware",
@@ -1020,6 +1173,78 @@
       "usdz_path": "assets/disposable_petri_plate_60/mesh/disposable_petri_plate_60.usdz",
       "hero_preview_path": "assets/disposable_petri_plate_60/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "dosing_workstation_m1",
+      "name": "M1 | Integrated powder and liquid preparation workstation",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 22,
+      "dimensions_mm": [
+        1441.5,
+        1072.0,
+        1024.0
+      ],
+      "estimated_mass_kg": 170.47,
+      "triangles": 1409560,
+      "isaacsim_verified": true,
+      "usd_path": "assets/dosing_workstation_m1/usd/dosing_workstation_m1.usda",
+      "urdf_path": "assets/dosing_workstation_m1/urdf/dosing_workstation_m1.urdf",
+      "glb_path": "assets/dosing_workstation_m1/mesh/dosing_workstation_m1.glb",
+      "usdz_path": "assets/dosing_workstation_m1/mesh/dosing_workstation_m1.usdz",
+      "hero_preview_path": "assets/dosing_workstation_m1/preview/hero.jpg",
+      "articulation_preview_path": "assets/dosing_workstation_m1/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "dosing_workstation_m1_seven_axis",
+      "name": "M1 | Integrated dosing workstation with seven-axis arm",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 25,
+      "dimensions_mm": [
+        1441.5,
+        1072.0,
+        932.1
+      ],
+      "estimated_mass_kg": 175.062,
+      "triangles": 1465404,
+      "isaacsim_verified": true,
+      "usd_path": "assets/dosing_workstation_m1_seven_axis/usd/dosing_workstation_m1_seven_axis.usda",
+      "urdf_path": "assets/dosing_workstation_m1_seven_axis/urdf/dosing_workstation_m1_seven_axis.urdf",
+      "glb_path": "assets/dosing_workstation_m1_seven_axis/mesh/dosing_workstation_m1_seven_axis.glb",
+      "usdz_path": "assets/dosing_workstation_m1_seven_axis/mesh/dosing_workstation_m1_seven_axis.usdz",
+      "hero_preview_path": "assets/dosing_workstation_m1_seven_axis/preview/hero.jpg",
+      "articulation_preview_path": "assets/dosing_workstation_m1_seven_axis/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "dosing_workstation_m1_wide",
+      "name": "M1 | Wide dosing workstation with seven-axis arm",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 25,
+      "dimensions_mm": [
+        1641.5,
+        1252.0,
+        932.1
+      ],
+      "estimated_mass_kg": 175.062,
+      "triangles": 1465360,
+      "isaacsim_verified": true,
+      "usd_path": "assets/dosing_workstation_m1_wide/usd/dosing_workstation_m1_wide.usda",
+      "urdf_path": "assets/dosing_workstation_m1_wide/urdf/dosing_workstation_m1_wide.urdf",
+      "glb_path": "assets/dosing_workstation_m1_wide/mesh/dosing_workstation_m1_wide.glb",
+      "usdz_path": "assets/dosing_workstation_m1_wide/mesh/dosing_workstation_m1_wide.usdz",
+      "hero_preview_path": "assets/dosing_workstation_m1_wide/preview/hero.jpg",
+      "articulation_preview_path": "assets/dosing_workstation_m1_wide/preview/articulation.jpg"
     },
     {
       "asset_id": "dry_block_heater",
@@ -1188,6 +1413,30 @@
       "usdz_path": "assets/erlenmeyer_flask_250ml/mesh/erlenmeyer_flask_250ml.usdz",
       "hero_preview_path": "assets/erlenmeyer_flask_250ml/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "eyewash_wand_flip_cap",
+      "name": "Bench-mounted eyewash wand with a hinged red dust cap",
+      "category": "lab_fixture",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 3,
+      "dimensions_mm": [
+        70.0,
+        76.1,
+        258.3
+      ],
+      "estimated_mass_kg": 0.84,
+      "triangles": 39672,
+      "isaacsim_verified": true,
+      "usd_path": "assets/eyewash_wand_flip_cap/usd/eyewash_wand_flip_cap.usda",
+      "urdf_path": "assets/eyewash_wand_flip_cap/urdf/eyewash_wand_flip_cap.urdf",
+      "glb_path": "assets/eyewash_wand_flip_cap/mesh/eyewash_wand_flip_cap.glb",
+      "usdz_path": "assets/eyewash_wand_flip_cap/mesh/eyewash_wand_flip_cap.usdz",
+      "hero_preview_path": "assets/eyewash_wand_flip_cap/preview/hero.jpg",
+      "articulation_preview_path": "assets/eyewash_wand_flip_cap/preview/articulation.jpg"
     },
     {
       "asset_id": "filter_frame_twin_canister",
@@ -1598,6 +1847,30 @@
       "articulation_preview_path": "assets/gas_chromatograph_overhead_gantry/preview/articulation.jpg"
     },
     {
+      "asset_id": "gas_cylinder_twin_gauge_stand",
+      "name": "Grey cylinder in a blue rack with a twin-dial head",
+      "category": "storage",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        390.8,
+        350.0,
+        1341.8
+      ],
+      "estimated_mass_kg": 69.0,
+      "triangles": 74604,
+      "isaacsim_verified": true,
+      "usd_path": "assets/gas_cylinder_twin_gauge_stand/usd/gas_cylinder_twin_gauge_stand.usda",
+      "urdf_path": "assets/gas_cylinder_twin_gauge_stand/urdf/gas_cylinder_twin_gauge_stand.urdf",
+      "glb_path": "assets/gas_cylinder_twin_gauge_stand/mesh/gas_cylinder_twin_gauge_stand.glb",
+      "usdz_path": "assets/gas_cylinder_twin_gauge_stand/mesh/gas_cylinder_twin_gauge_stand.usdz",
+      "hero_preview_path": "assets/gas_cylinder_twin_gauge_stand/preview/hero.jpg",
+      "articulation_preview_path": "assets/gas_cylinder_twin_gauge_stand/preview/articulation.jpg"
+    },
+    {
       "asset_id": "gel_doc_imager",
       "name": "Benchtop Gel Documentation Imaging Cabinet",
       "category": "analytical",
@@ -1646,6 +1919,30 @@
       "articulation_preview_path": "assets/gel_electrophoresis_tank/preview/articulation.jpg"
     },
     {
+      "asset_id": "glass_chamber_ribbed_base",
+      "name": "Twin-trough glass chamber with a ground lid",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 1,
+      "dimensions_mm": [
+        132.0,
+        76.0,
+        119.1
+      ],
+      "estimated_mass_kg": 0.442,
+      "triangles": 3840,
+      "isaacsim_verified": true,
+      "usd_path": "assets/glass_chamber_ribbed_base/usd/glass_chamber_ribbed_base.usda",
+      "urdf_path": "assets/glass_chamber_ribbed_base/urdf/glass_chamber_ribbed_base.urdf",
+      "glb_path": "assets/glass_chamber_ribbed_base/mesh/glass_chamber_ribbed_base.glb",
+      "usdz_path": "assets/glass_chamber_ribbed_base/mesh/glass_chamber_ribbed_base.usdz",
+      "hero_preview_path": "assets/glass_chamber_ribbed_base/preview/hero.jpg",
+      "articulation_preview_path": "assets/glass_chamber_ribbed_base/preview/articulation.jpg"
+    },
+    {
       "asset_id": "glass_chamber_ribbed_wide",
       "name": "Wide twin-trough chamber with a satin glass cover",
       "category": "labware",
@@ -1668,6 +1965,30 @@
       "usdz_path": "assets/glass_chamber_ribbed_wide/mesh/glass_chamber_ribbed_wide.usdz",
       "hero_preview_path": "assets/glass_chamber_ribbed_wide/preview/hero.jpg",
       "articulation_preview_path": "assets/glass_chamber_ribbed_wide/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "glass_column_spherical_reservoir",
+      "name": "Glass column with spherical upper reservoir and paired grips",
+      "category": "glassware",
+      "complexity": "complex_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 6,
+      "dimensions_mm": [
+        157.0,
+        229.0,
+        663.0
+      ],
+      "estimated_mass_kg": 4.96,
+      "triangles": 107332,
+      "isaacsim_verified": true,
+      "usd_path": "assets/glass_column_spherical_reservoir/usd/glass_column_spherical_reservoir.usda",
+      "urdf_path": "assets/glass_column_spherical_reservoir/urdf/glass_column_spherical_reservoir.urdf",
+      "glb_path": "assets/glass_column_spherical_reservoir/mesh/glass_column_spherical_reservoir.glb",
+      "usdz_path": "assets/glass_column_spherical_reservoir/mesh/glass_column_spherical_reservoir.usdz",
+      "hero_preview_path": "assets/glass_column_spherical_reservoir/preview/hero.jpg",
+      "articulation_preview_path": "assets/glass_column_spherical_reservoir/preview/articulation.jpg"
     },
     {
       "asset_id": "glass_column_twin_ring_stand",
@@ -1716,6 +2037,54 @@
       "usdz_path": "assets/glass_manifold_five_outlet/mesh/glass_manifold_five_outlet.usdz",
       "hero_preview_path": "assets/glass_manifold_five_outlet/preview/hero.jpg",
       "articulation_preview_path": "assets/glass_manifold_five_outlet/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "glass_trap_spherical_250ml",
+      "name": "Spherical 250 mL glass trap with opposing joints",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": false,
+      "fixed_base": false,
+      "dof": 0,
+      "dimensions_mm": [
+        82.4,
+        199.5,
+        82.4
+      ],
+      "estimated_mass_kg": 0.168,
+      "triangles": 56996,
+      "isaacsim_verified": true,
+      "usd_path": "assets/glass_trap_spherical_250ml/usd/glass_trap_spherical_250ml.usda",
+      "urdf_path": "assets/glass_trap_spherical_250ml/urdf/glass_trap_spherical_250ml.urdf",
+      "glb_path": "assets/glass_trap_spherical_250ml/mesh/glass_trap_spherical_250ml.glb",
+      "usdz_path": "assets/glass_trap_spherical_250ml/mesh/glass_trap_spherical_250ml.usdz",
+      "hero_preview_path": "assets/glass_trap_spherical_250ml/preview/hero.jpg",
+      "articulation_preview_path": null
+    },
+    {
+      "asset_id": "glovebox_dual_port_side_chambers",
+      "name": "Dual-port glovebox with two side transfer chambers",
+      "category": "enclosures",
+      "complexity": "complex_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 9,
+      "dimensions_mm": [
+        2155.9,
+        1354.3,
+        2025.3
+      ],
+      "estimated_mass_kg": 365.0,
+      "triangles": 116388,
+      "isaacsim_verified": true,
+      "usd_path": "assets/glovebox_dual_port_side_chambers/usd/glovebox_dual_port_side_chambers.usda",
+      "urdf_path": "assets/glovebox_dual_port_side_chambers/urdf/glovebox_dual_port_side_chambers.urdf",
+      "glb_path": "assets/glovebox_dual_port_side_chambers/mesh/glovebox_dual_port_side_chambers.glb",
+      "usdz_path": "assets/glovebox_dual_port_side_chambers/mesh/glovebox_dual_port_side_chambers.usdz",
+      "hero_preview_path": "assets/glovebox_dual_port_side_chambers/preview/hero.jpg",
+      "articulation_preview_path": "assets/glovebox_dual_port_side_chambers/preview/articulation.jpg"
     },
     {
       "asset_id": "graduated_cylinder_100ml",
@@ -1814,6 +2183,30 @@
       "articulation_preview_path": "assets/guarded_station_hinged/preview/articulation.jpg"
     },
     {
+      "asset_id": "hair_dryer_tapered_black",
+      "name": "Black handheld dryer with a tapered nose",
+      "category": "hand_tools",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 2,
+      "dimensions_mm": [
+        227.0,
+        238.3,
+        82.5
+      ],
+      "estimated_mass_kg": 0.568,
+      "triangles": 41800,
+      "isaacsim_verified": true,
+      "usd_path": "assets/hair_dryer_tapered_black/usd/hair_dryer_tapered_black.usda",
+      "urdf_path": "assets/hair_dryer_tapered_black/urdf/hair_dryer_tapered_black.urdf",
+      "glb_path": "assets/hair_dryer_tapered_black/mesh/hair_dryer_tapered_black.glb",
+      "usdz_path": "assets/hair_dryer_tapered_black/mesh/hair_dryer_tapered_black.usdz",
+      "hero_preview_path": "assets/hair_dryer_tapered_black/preview/hero.jpg",
+      "articulation_preview_path": "assets/hair_dryer_tapered_black/preview/articulation.jpg"
+    },
+    {
       "asset_id": "homogenizer_bead_mill",
       "name": "Benchtop Bead Mill Tissue Homogenizer",
       "category": "weighing_prep",
@@ -1836,6 +2229,30 @@
       "usdz_path": "assets/homogenizer_bead_mill/mesh/homogenizer_bead_mill.usdz",
       "hero_preview_path": "assets/homogenizer_bead_mill/preview/hero.jpg",
       "articulation_preview_path": "assets/homogenizer_bead_mill/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "hot_air_tool_stepped_nozzle",
+      "name": "Grey handheld air heater with stepped metal outlet",
+      "category": "hand_tools",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 1,
+      "dimensions_mm": [
+        236.7,
+        79.7,
+        237.4
+      ],
+      "estimated_mass_kg": 0.77,
+      "triangles": 44056,
+      "isaacsim_verified": true,
+      "usd_path": "assets/hot_air_tool_stepped_nozzle/usd/hot_air_tool_stepped_nozzle.usda",
+      "urdf_path": "assets/hot_air_tool_stepped_nozzle/urdf/hot_air_tool_stepped_nozzle.urdf",
+      "glb_path": "assets/hot_air_tool_stepped_nozzle/mesh/hot_air_tool_stepped_nozzle.glb",
+      "usdz_path": "assets/hot_air_tool_stepped_nozzle/mesh/hot_air_tool_stepped_nozzle.usdz",
+      "hero_preview_path": "assets/hot_air_tool_stepped_nozzle/preview/hero.jpg",
+      "articulation_preview_path": "assets/hot_air_tool_stepped_nozzle/preview/articulation.jpg"
     },
     {
       "asset_id": "hotplate_stirrer_bronze_well",
@@ -2006,6 +2423,54 @@
       "articulation_preview_path": "assets/ice_maker_flake/preview/articulation.jpg"
     },
     {
+      "asset_id": "ice_maker_windowed_bin",
+      "name": "Ice maker with blue-lit window and vented grille",
+      "category": "cold_storage",
+      "complexity": "complex_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 2,
+      "dimensions_mm": [
+        394.0,
+        509.9,
+        675.4
+      ],
+      "estimated_mass_kg": 30.0,
+      "triangles": 103304,
+      "isaacsim_verified": true,
+      "usd_path": "assets/ice_maker_windowed_bin/usd/ice_maker_windowed_bin.usda",
+      "urdf_path": "assets/ice_maker_windowed_bin/urdf/ice_maker_windowed_bin.urdf",
+      "glb_path": "assets/ice_maker_windowed_bin/mesh/ice_maker_windowed_bin.glb",
+      "usdz_path": "assets/ice_maker_windowed_bin/mesh/ice_maker_windowed_bin.usdz",
+      "hero_preview_path": "assets/ice_maker_windowed_bin/preview/hero.jpg",
+      "articulation_preview_path": "assets/ice_maker_windowed_bin/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "ice_scoop_white_polymer",
+      "name": "White ice scoop with rising sidewalls",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": false,
+      "fixed_base": false,
+      "dof": 0,
+      "dimensions_mm": [
+        99.4,
+        256.0,
+        64.0
+      ],
+      "estimated_mass_kg": 0.096,
+      "triangles": 9564,
+      "isaacsim_verified": true,
+      "usd_path": "assets/ice_scoop_white_polymer/usd/ice_scoop_white_polymer.usda",
+      "urdf_path": "assets/ice_scoop_white_polymer/urdf/ice_scoop_white_polymer.urdf",
+      "glb_path": "assets/ice_scoop_white_polymer/mesh/ice_scoop_white_polymer.glb",
+      "usdz_path": "assets/ice_scoop_white_polymer/mesh/ice_scoop_white_polymer.usdz",
+      "hero_preview_path": "assets/ice_scoop_white_polymer/preview/hero.jpg",
+      "articulation_preview_path": null
+    },
+    {
       "asset_id": "imaging_chamber_cylindrical_top",
       "name": "Graphite imaging enclosure with a cylindrical crown",
       "category": "analytical",
@@ -2052,6 +2517,102 @@
       "usdz_path": "assets/incubator_shaker_benchtop/mesh/incubator_shaker_benchtop.usdz",
       "hero_preview_path": "assets/incubator_shaker_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/incubator_shaker_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "injection_carousel_m2",
+      "name": "M2 | Purge  /  Injection",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 2,
+      "dimensions_mm": [
+        621.2,
+        629.5,
+        468.1
+      ],
+      "estimated_mass_kg": 40.7,
+      "triangles": 347956,
+      "isaacsim_verified": true,
+      "usd_path": "assets/injection_carousel_m2/usd/injection_carousel_m2.usda",
+      "urdf_path": "assets/injection_carousel_m2/urdf/injection_carousel_m2.urdf",
+      "glb_path": "assets/injection_carousel_m2/mesh/injection_carousel_m2.glb",
+      "usdz_path": "assets/injection_carousel_m2/mesh/injection_carousel_m2.usdz",
+      "hero_preview_path": "assets/injection_carousel_m2/preview/hero.jpg",
+      "articulation_preview_path": "assets/injection_carousel_m2/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "inline_spectroscopy_m5",
+      "name": "M5 | Inline  /  Analysis",
+      "category": "analysis",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 2,
+      "dimensions_mm": [
+        1241.2,
+        629.5,
+        722.8
+      ],
+      "estimated_mass_kg": 94.36,
+      "triangles": 287312,
+      "isaacsim_verified": true,
+      "usd_path": "assets/inline_spectroscopy_m5/usd/inline_spectroscopy_m5.usda",
+      "urdf_path": "assets/inline_spectroscopy_m5/urdf/inline_spectroscopy_m5.urdf",
+      "glb_path": "assets/inline_spectroscopy_m5/mesh/inline_spectroscopy_m5.glb",
+      "usdz_path": "assets/inline_spectroscopy_m5/mesh/inline_spectroscopy_m5.usdz",
+      "hero_preview_path": "assets/inline_spectroscopy_m5/preview/hero.jpg",
+      "articulation_preview_path": "assets/inline_spectroscopy_m5/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "inline_spectroscopy_m5_wide",
+      "name": "M5 | Wide-deck inline spectrometers",
+      "category": "analysis",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 2,
+      "dimensions_mm": [
+        1581.2,
+        629.5,
+        722.8
+      ],
+      "estimated_mass_kg": 102.36,
+      "triangles": 315912,
+      "isaacsim_verified": true,
+      "usd_path": "assets/inline_spectroscopy_m5_wide/usd/inline_spectroscopy_m5_wide.usda",
+      "urdf_path": "assets/inline_spectroscopy_m5_wide/urdf/inline_spectroscopy_m5_wide.urdf",
+      "glb_path": "assets/inline_spectroscopy_m5_wide/mesh/inline_spectroscopy_m5_wide.glb",
+      "usdz_path": "assets/inline_spectroscopy_m5_wide/mesh/inline_spectroscopy_m5_wide.usdz",
+      "hero_preview_path": "assets/inline_spectroscopy_m5_wide/preview/hero.jpg",
+      "articulation_preview_path": "assets/inline_spectroscopy_m5_wide/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "inspection_lamp_twin_post",
+      "name": "Twin-post inspection lamp with three switches",
+      "category": "imaging",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 3,
+      "dimensions_mm": [
+        315.7,
+        263.1,
+        276.9
+      ],
+      "estimated_mass_kg": 3.6,
+      "triangles": 72568,
+      "isaacsim_verified": true,
+      "usd_path": "assets/inspection_lamp_twin_post/usd/inspection_lamp_twin_post.usda",
+      "urdf_path": "assets/inspection_lamp_twin_post/urdf/inspection_lamp_twin_post.urdf",
+      "glb_path": "assets/inspection_lamp_twin_post/mesh/inspection_lamp_twin_post.glb",
+      "usdz_path": "assets/inspection_lamp_twin_post/mesh/inspection_lamp_twin_post.usdz",
+      "hero_preview_path": "assets/inspection_lamp_twin_post/preview/hero.jpg",
+      "articulation_preview_path": "assets/inspection_lamp_twin_post/preview/articulation.jpg"
     },
     {
       "asset_id": "instrument_case_recessed_handles",
@@ -2124,6 +2685,30 @@
       "usdz_path": "assets/instrument_tower_three_section/mesh/instrument_tower_three_section.usdz",
       "hero_preview_path": "assets/instrument_tower_three_section/preview/hero.jpg",
       "articulation_preview_path": "assets/instrument_tower_three_section/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "insulated_vessel_hose_insert",
+      "name": "Insulated vessel with a lifting glass insert and bail",
+      "category": "storage",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 3,
+      "dimensions_mm": [
+        381.9,
+        322.6,
+        537.7
+      ],
+      "estimated_mass_kg": 5.71,
+      "triangles": 61840,
+      "isaacsim_verified": true,
+      "usd_path": "assets/insulated_vessel_hose_insert/usd/insulated_vessel_hose_insert.usda",
+      "urdf_path": "assets/insulated_vessel_hose_insert/urdf/insulated_vessel_hose_insert.urdf",
+      "glb_path": "assets/insulated_vessel_hose_insert/mesh/insulated_vessel_hose_insert.glb",
+      "usdz_path": "assets/insulated_vessel_hose_insert/mesh/insulated_vessel_hose_insert.usdz",
+      "hero_preview_path": "assets/insulated_vessel_hose_insert/preview/hero.jpg",
+      "articulation_preview_path": "assets/insulated_vessel_hose_insert/preview/articulation.jpg"
     },
     {
       "asset_id": "insulated_vessel_silver_liner",
@@ -2390,6 +2975,78 @@
       "articulation_preview_path": null
     },
     {
+      "asset_id": "laboratory_room_centrifuge",
+      "name": "Centrifuge and analyzer room",
+      "category": "laboratory_environment",
+      "complexity": "complex_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 65,
+      "dimensions_mm": [
+        7400.0,
+        7412.0,
+        2842.0
+      ],
+      "estimated_mass_kg": 8887.97,
+      "triangles": 2893020,
+      "isaacsim_verified": true,
+      "usd_path": "assets/laboratory_room_centrifuge/usd/laboratory_room_centrifuge.usda",
+      "urdf_path": "assets/laboratory_room_centrifuge/urdf/laboratory_room_centrifuge.urdf",
+      "glb_path": "assets/laboratory_room_centrifuge/mesh/laboratory_room_centrifuge.glb",
+      "usdz_path": "assets/laboratory_room_centrifuge/mesh/laboratory_room_centrifuge.usdz",
+      "hero_preview_path": "assets/laboratory_room_centrifuge/preview/hero.jpg",
+      "articulation_preview_path": "assets/laboratory_room_centrifuge/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "laboratory_room_island",
+      "name": "Island laboratory | Window benches and central wet island",
+      "category": "laboratory_environment",
+      "complexity": "complex_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 91,
+      "dimensions_mm": [
+        7400.0,
+        7412.0,
+        2842.0
+      ],
+      "estimated_mass_kg": 8948.284,
+      "triangles": 2817202,
+      "isaacsim_verified": true,
+      "usd_path": "assets/laboratory_room_island/usd/laboratory_room_island.usda",
+      "urdf_path": "assets/laboratory_room_island/urdf/laboratory_room_island.urdf",
+      "glb_path": "assets/laboratory_room_island/mesh/laboratory_room_island.glb",
+      "usdz_path": "assets/laboratory_room_island/mesh/laboratory_room_island.usdz",
+      "hero_preview_path": "assets/laboratory_room_island/preview/hero.jpg",
+      "articulation_preview_path": "assets/laboratory_room_island/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "laboratory_tap_three_outlet",
+      "name": "White three-outlet bench tap with green valve grips",
+      "category": "lab_fixture",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        289.3,
+        260.9,
+        490.7
+      ],
+      "estimated_mass_kg": 2.48,
+      "triangles": 55340,
+      "isaacsim_verified": true,
+      "usd_path": "assets/laboratory_tap_three_outlet/usd/laboratory_tap_three_outlet.usda",
+      "urdf_path": "assets/laboratory_tap_three_outlet/urdf/laboratory_tap_three_outlet.urdf",
+      "glb_path": "assets/laboratory_tap_three_outlet/mesh/laboratory_tap_three_outlet.glb",
+      "usdz_path": "assets/laboratory_tap_three_outlet/mesh/laboratory_tap_three_outlet.usdz",
+      "hero_preview_path": "assets/laboratory_tap_three_outlet/preview/hero.jpg",
+      "articulation_preview_path": "assets/laboratory_tap_three_outlet/preview/articulation.jpg"
+    },
+    {
       "asset_id": "lattice_frame_wall_mounted",
       "name": "Wall-mounted pale green lattice with two funnel support rings",
       "category": "support_equipment",
@@ -2628,6 +3285,54 @@
       "usdz_path": "assets/media_bottle_pet_500ml/mesh/media_bottle_pet_500ml.usdz",
       "hero_preview_path": "assets/media_bottle_pet_500ml/preview/hero.jpg",
       "articulation_preview_path": "assets/media_bottle_pet_500ml/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "metering_pump_array_m3",
+      "name": "M3 | Metering  /  Feed",
+      "category": "liquid_handling",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 9,
+      "dimensions_mm": [
+        721.2,
+        629.5,
+        649.9
+      ],
+      "estimated_mass_kg": 40.395,
+      "triangles": 305092,
+      "isaacsim_verified": true,
+      "usd_path": "assets/metering_pump_array_m3/usd/metering_pump_array_m3.usda",
+      "urdf_path": "assets/metering_pump_array_m3/urdf/metering_pump_array_m3.urdf",
+      "glb_path": "assets/metering_pump_array_m3/mesh/metering_pump_array_m3.glb",
+      "usdz_path": "assets/metering_pump_array_m3/mesh/metering_pump_array_m3.usdz",
+      "hero_preview_path": "assets/metering_pump_array_m3/preview/hero.jpg",
+      "articulation_preview_path": "assets/metering_pump_array_m3/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "metering_pump_array_m3_horizontal",
+      "name": "M3 | Open Horizontal Metering Pumps",
+      "category": "liquid_handling",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 9,
+      "dimensions_mm": [
+        720.0,
+        564.6,
+        351.5
+      ],
+      "estimated_mass_kg": 18.495,
+      "triangles": 342052,
+      "isaacsim_verified": true,
+      "usd_path": "assets/metering_pump_array_m3_horizontal/usd/metering_pump_array_m3_horizontal.usda",
+      "urdf_path": "assets/metering_pump_array_m3_horizontal/urdf/metering_pump_array_m3_horizontal.urdf",
+      "glb_path": "assets/metering_pump_array_m3_horizontal/mesh/metering_pump_array_m3_horizontal.glb",
+      "usdz_path": "assets/metering_pump_array_m3_horizontal/mesh/metering_pump_array_m3_horizontal.usdz",
+      "hero_preview_path": "assets/metering_pump_array_m3_horizontal/preview/hero.jpg",
+      "articulation_preview_path": "assets/metering_pump_array_m3_horizontal/preview/articulation.jpg"
     },
     {
       "asset_id": "micro_spatula_teardrop_spoon",
@@ -3038,6 +3743,30 @@
       "articulation_preview_path": "assets/orbital_shaker_benchtop/preview/articulation.jpg"
     },
     {
+      "asset_id": "outlet_distributor_v3",
+      "name": "V3 | Fraction  /  Outlet",
+      "category": "liquid_handling",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 2,
+      "dimensions_mm": [
+        681.2,
+        629.5,
+        524.0
+      ],
+      "estimated_mass_kg": 27.44,
+      "triangles": 211286,
+      "isaacsim_verified": true,
+      "usd_path": "assets/outlet_distributor_v3/usd/outlet_distributor_v3.usda",
+      "urdf_path": "assets/outlet_distributor_v3/urdf/outlet_distributor_v3.urdf",
+      "glb_path": "assets/outlet_distributor_v3/mesh/outlet_distributor_v3.glb",
+      "usdz_path": "assets/outlet_distributor_v3/mesh/outlet_distributor_v3.usdz",
+      "hero_preview_path": "assets/outlet_distributor_v3/preview/hero.jpg",
+      "articulation_preview_path": "assets/outlet_distributor_v3/preview/articulation.jpg"
+    },
+    {
       "asset_id": "pcr_plate_96_skirted",
       "name": "96-Well Full-Skirted PCR Plate (ANSI/SLAS)",
       "category": "labware",
@@ -3254,6 +3983,30 @@
       "articulation_preview_path": null
     },
     {
+      "asset_id": "pear_flask_broad_body",
+      "name": "Broad pear flask with a short ground socket",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": false,
+      "fixed_base": false,
+      "dof": 0,
+      "dimensions_mm": [
+        116.0,
+        176.7,
+        114.3
+      ],
+      "estimated_mass_kg": 0.216,
+      "triangles": 40796,
+      "isaacsim_verified": true,
+      "usd_path": "assets/pear_flask_broad_body/usd/pear_flask_broad_body.usda",
+      "urdf_path": "assets/pear_flask_broad_body/urdf/pear_flask_broad_body.urdf",
+      "glb_path": "assets/pear_flask_broad_body/mesh/pear_flask_broad_body.glb",
+      "usdz_path": "assets/pear_flask_broad_body/mesh/pear_flask_broad_body.usdz",
+      "hero_preview_path": "assets/pear_flask_broad_body/preview/hero.jpg",
+      "articulation_preview_path": null
+    },
+    {
       "asset_id": "peristaltic_pump_benchtop",
       "name": "Benchtop Variable-Speed Peristaltic Pump",
       "category": "liquid_handling",
@@ -3372,6 +4125,102 @@
       "usdz_path": "assets/ph_meter_inline/mesh/ph_meter_inline.usdz",
       "hero_preview_path": "assets/ph_meter_inline/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "photochemical_reactor_m4",
+      "name": "M4 | Flow  /  Photoreactor",
+      "category": "reaction",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 1,
+      "dimensions_mm": [
+        861.2,
+        629.5,
+        655.9
+      ],
+      "estimated_mass_kg": 60.9,
+      "triangles": 355440,
+      "isaacsim_verified": true,
+      "usd_path": "assets/photochemical_reactor_m4/usd/photochemical_reactor_m4.usda",
+      "urdf_path": "assets/photochemical_reactor_m4/urdf/photochemical_reactor_m4.urdf",
+      "glb_path": "assets/photochemical_reactor_m4/mesh/photochemical_reactor_m4.glb",
+      "usdz_path": "assets/photochemical_reactor_m4/mesh/photochemical_reactor_m4.usdz",
+      "hero_preview_path": "assets/photochemical_reactor_m4/preview/hero.jpg",
+      "articulation_preview_path": "assets/photochemical_reactor_m4/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "photochemical_reactor_m4_stacked",
+      "name": "M4 | Open Vertical Photoreactor",
+      "category": "reaction",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 1,
+      "dimensions_mm": [
+        860.0,
+        534.2,
+        624.0
+      ],
+      "estimated_mass_kg": 31.872,
+      "triangles": 435708,
+      "isaacsim_verified": true,
+      "usd_path": "assets/photochemical_reactor_m4_stacked/usd/photochemical_reactor_m4_stacked.usda",
+      "urdf_path": "assets/photochemical_reactor_m4_stacked/urdf/photochemical_reactor_m4_stacked.urdf",
+      "glb_path": "assets/photochemical_reactor_m4_stacked/mesh/photochemical_reactor_m4_stacked.glb",
+      "usdz_path": "assets/photochemical_reactor_m4_stacked/mesh/photochemical_reactor_m4_stacked.usdz",
+      "hero_preview_path": "assets/photochemical_reactor_m4_stacked/preview/hero.jpg",
+      "articulation_preview_path": "assets/photochemical_reactor_m4_stacked/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "photoreactor_cart_dual_meter",
+      "name": "Blue photoreactor cart with dual-meter controller",
+      "category": "optical_instrument",
+      "complexity": "complex_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 15,
+      "dimensions_mm": [
+        498.0,
+        509.2,
+        1581.5
+      ],
+      "estimated_mass_kg": 81.0,
+      "triangles": 137044,
+      "isaacsim_verified": true,
+      "usd_path": "assets/photoreactor_cart_dual_meter/usd/photoreactor_cart_dual_meter.usda",
+      "urdf_path": "assets/photoreactor_cart_dual_meter/urdf/photoreactor_cart_dual_meter.urdf",
+      "glb_path": "assets/photoreactor_cart_dual_meter/mesh/photoreactor_cart_dual_meter.glb",
+      "usdz_path": "assets/photoreactor_cart_dual_meter/mesh/photoreactor_cart_dual_meter.usdz",
+      "hero_preview_path": "assets/photoreactor_cart_dual_meter/preview/hero.jpg",
+      "articulation_preview_path": "assets/photoreactor_cart_dual_meter/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "photoreactor_three_switch",
+      "name": "Black photoreactor enclosure with three amber switches",
+      "category": "optical_instrument",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        351.9,
+        348.9,
+        481.9
+      ],
+      "estimated_mass_kg": 17.3,
+      "triangles": 143264,
+      "isaacsim_verified": true,
+      "usd_path": "assets/photoreactor_three_switch/usd/photoreactor_three_switch.usda",
+      "urdf_path": "assets/photoreactor_three_switch/urdf/photoreactor_three_switch.urdf",
+      "glb_path": "assets/photoreactor_three_switch/mesh/photoreactor_three_switch.glb",
+      "usdz_path": "assets/photoreactor_three_switch/mesh/photoreactor_three_switch.usdz",
+      "hero_preview_path": "assets/photoreactor_three_switch/preview/hero.jpg",
+      "articulation_preview_path": "assets/photoreactor_three_switch/preview/articulation.jpg"
     },
     {
       "asset_id": "pipette_controller_serological",
@@ -3748,7 +4597,7 @@
         151.0
       ],
       "estimated_mass_kg": 0.076,
-      "triangles": 36024,
+      "triangles": 35952,
       "isaacsim_verified": true,
       "usd_path": "assets/reagent_bottle_square_red_cap/usd/reagent_bottle_square_red_cap.usda",
       "urdf_path": "assets/reagent_bottle_square_red_cap/urdf/reagent_bottle_square_red_cap.urdf",
@@ -3852,6 +4701,30 @@
       "usdz_path": "assets/refrigerator_side_by_side_dark/mesh/refrigerator_side_by_side_dark.usdz",
       "hero_preview_path": "assets/refrigerator_side_by_side_dark/preview/hero.jpg",
       "articulation_preview_path": "assets/refrigerator_side_by_side_dark/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "refrigerator_upright_blue_header",
+      "name": "Upright laboratory refrigerator with blue header",
+      "category": "cold_storage",
+      "complexity": "complex_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 5,
+      "dimensions_mm": [
+        689.4,
+        819.5,
+        1869.4
+      ],
+      "estimated_mass_kg": 107.0,
+      "triangles": 107044,
+      "isaacsim_verified": true,
+      "usd_path": "assets/refrigerator_upright_blue_header/usd/refrigerator_upright_blue_header.usda",
+      "urdf_path": "assets/refrigerator_upright_blue_header/urdf/refrigerator_upright_blue_header.urdf",
+      "glb_path": "assets/refrigerator_upright_blue_header/mesh/refrigerator_upright_blue_header.glb",
+      "usdz_path": "assets/refrigerator_upright_blue_header/mesh/refrigerator_upright_blue_header.usdz",
+      "hero_preview_path": "assets/refrigerator_upright_blue_header/preview/hero.jpg",
+      "articulation_preview_path": "assets/refrigerator_upright_blue_header/preview/articulation.jpg"
     },
     {
       "asset_id": "refrigerator_upright_solid_door",
@@ -4310,6 +5183,30 @@
       "articulation_preview_path": "assets/separatory_funnel_250ml/preview/articulation.jpg"
     },
     {
+      "asset_id": "separatory_funnel_50ml_ptfe",
+      "name": "50 mL pear separatory funnel with red transverse lever",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 1,
+      "dimensions_mm": [
+        48.8,
+        199.4,
+        44.1
+      ],
+      "estimated_mass_kg": 0.092,
+      "triangles": 28764,
+      "isaacsim_verified": true,
+      "usd_path": "assets/separatory_funnel_50ml_ptfe/usd/separatory_funnel_50ml_ptfe.usda",
+      "urdf_path": "assets/separatory_funnel_50ml_ptfe/urdf/separatory_funnel_50ml_ptfe.urdf",
+      "glb_path": "assets/separatory_funnel_50ml_ptfe/mesh/separatory_funnel_50ml_ptfe.glb",
+      "usdz_path": "assets/separatory_funnel_50ml_ptfe/mesh/separatory_funnel_50ml_ptfe.usdz",
+      "hero_preview_path": "assets/separatory_funnel_50ml_ptfe/preview/hero.jpg",
+      "articulation_preview_path": "assets/separatory_funnel_50ml_ptfe/preview/articulation.jpg"
+    },
+    {
       "asset_id": "separatory_funnel_supported",
       "name": "Supported pear-shaped separatory funnel",
       "category": "labware",
@@ -4404,6 +5301,30 @@
       "usdz_path": "assets/sidearm_tube_25ml/mesh/sidearm_tube_25ml.usdz",
       "hero_preview_path": "assets/sidearm_tube_25ml/preview/hero.jpg",
       "articulation_preview_path": "assets/sidearm_tube_25ml/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "solvent_station_five_position",
+      "name": "Five-position solvent station with glass receivers",
+      "category": "lab_fixture",
+      "complexity": "complex_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 36,
+      "dimensions_mm": [
+        1206.6,
+        474.0,
+        945.5
+      ],
+      "estimated_mass_kg": 106.0,
+      "triangles": 264376,
+      "isaacsim_verified": true,
+      "usd_path": "assets/solvent_station_five_position/usd/solvent_station_five_position.usda",
+      "urdf_path": "assets/solvent_station_five_position/urdf/solvent_station_five_position.urdf",
+      "glb_path": "assets/solvent_station_five_position/mesh/solvent_station_five_position.glb",
+      "usdz_path": "assets/solvent_station_five_position/mesh/solvent_station_five_position.usdz",
+      "hero_preview_path": "assets/solvent_station_five_position/preview/hero.jpg",
+      "articulation_preview_path": "assets/solvent_station_five_position/preview/articulation.jpg"
     },
     {
       "asset_id": "spatula_round_spoon_short",
@@ -4524,6 +5445,30 @@
       "usdz_path": "assets/stopcock_adapter_29_42/mesh/stopcock_adapter_29_42.usdz",
       "hero_preview_path": "assets/stopcock_adapter_29_42/preview/hero.jpg",
       "articulation_preview_path": "assets/stopcock_adapter_29_42/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "stopcock_plug_red_crossbar",
+      "name": "Loose white stopcock plug with red crossbar",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": false,
+      "fixed_base": false,
+      "dof": 0,
+      "dimensions_mm": [
+        52.0,
+        19.0,
+        47.0
+      ],
+      "estimated_mass_kg": 0.024,
+      "triangles": 10544,
+      "isaacsim_verified": true,
+      "usd_path": "assets/stopcock_plug_red_crossbar/usd/stopcock_plug_red_crossbar.usda",
+      "urdf_path": "assets/stopcock_plug_red_crossbar/urdf/stopcock_plug_red_crossbar.urdf",
+      "glb_path": "assets/stopcock_plug_red_crossbar/mesh/stopcock_plug_red_crossbar.glb",
+      "usdz_path": "assets/stopcock_plug_red_crossbar/mesh/stopcock_plug_red_crossbar.usdz",
+      "hero_preview_path": "assets/stopcock_plug_red_crossbar/preview/hero.jpg",
+      "articulation_preview_path": null
     },
     {
       "asset_id": "stopper_stepped_double_cup",
@@ -5102,6 +6047,30 @@
       "articulation_preview_path": null
     },
     {
+      "asset_id": "uv_lamp_handheld_dual_switch",
+      "name": "Handheld inspection lamp with two red rockers",
+      "category": "optical_instrument",
+      "complexity": "simple_instrument",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 2,
+      "dimensions_mm": [
+        320.0,
+        82.0,
+        107.7
+      ],
+      "estimated_mass_kg": 1.02,
+      "triangles": 24728,
+      "isaacsim_verified": true,
+      "usd_path": "assets/uv_lamp_handheld_dual_switch/usd/uv_lamp_handheld_dual_switch.usda",
+      "urdf_path": "assets/uv_lamp_handheld_dual_switch/urdf/uv_lamp_handheld_dual_switch.urdf",
+      "glb_path": "assets/uv_lamp_handheld_dual_switch/mesh/uv_lamp_handheld_dual_switch.glb",
+      "usdz_path": "assets/uv_lamp_handheld_dual_switch/mesh/uv_lamp_handheld_dual_switch.usdz",
+      "hero_preview_path": "assets/uv_lamp_handheld_dual_switch/preview/hero.jpg",
+      "articulation_preview_path": "assets/uv_lamp_handheld_dual_switch/preview/articulation.jpg"
+    },
+    {
       "asset_id": "uv_vis_spectrophotometer_cuvette",
       "name": "Benchtop Cuvette UV-Vis Spectrophotometer",
       "category": "analytical",
@@ -5294,6 +6263,78 @@
       "articulation_preview_path": "assets/vial_glass_adapter_24_40/preview/articulation.jpg"
     },
     {
+      "asset_id": "vial_red_collar_glass_stop",
+      "name": "Small glass jar with red band and raised stopper",
+      "category": "labware",
+      "complexity": "consumable",
+      "source_type": "real_capture",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 1,
+      "dimensions_mm": [
+        34.3,
+        34.3,
+        58.4
+      ],
+      "estimated_mass_kg": 0.052,
+      "triangles": 14444,
+      "isaacsim_verified": true,
+      "usd_path": "assets/vial_red_collar_glass_stop/usd/vial_red_collar_glass_stop.usda",
+      "urdf_path": "assets/vial_red_collar_glass_stop/urdf/vial_red_collar_glass_stop.urdf",
+      "glb_path": "assets/vial_red_collar_glass_stop/mesh/vial_red_collar_glass_stop.glb",
+      "usdz_path": "assets/vial_red_collar_glass_stop/mesh/vial_red_collar_glass_stop.usdz",
+      "hero_preview_path": "assets/vial_red_collar_glass_stop/preview/hero.jpg",
+      "articulation_preview_path": "assets/vial_red_collar_glass_stop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "vial_transfer_bridge",
+      "name": "TR | Sealed Vial Bridge",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        927.0,
+        294.5,
+        812.8
+      ],
+      "estimated_mass_kg": 24.124,
+      "triangles": 66072,
+      "isaacsim_verified": true,
+      "usd_path": "assets/vial_transfer_bridge/usd/vial_transfer_bridge.usda",
+      "urdf_path": "assets/vial_transfer_bridge/urdf/vial_transfer_bridge.urdf",
+      "glb_path": "assets/vial_transfer_bridge/mesh/vial_transfer_bridge.glb",
+      "usdz_path": "assets/vial_transfer_bridge/mesh/vial_transfer_bridge.usdz",
+      "hero_preview_path": "assets/vial_transfer_bridge/preview/hero.jpg",
+      "articulation_preview_path": "assets/vial_transfer_bridge/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "vial_transfer_bridge_stepped",
+      "name": "TR | Bench Mounted Vial Bridge",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        927.0,
+        286.0,
+        672.8
+      ],
+      "estimated_mass_kg": 24.124,
+      "triangles": 69436,
+      "isaacsim_verified": true,
+      "usd_path": "assets/vial_transfer_bridge_stepped/usd/vial_transfer_bridge_stepped.usda",
+      "urdf_path": "assets/vial_transfer_bridge_stepped/urdf/vial_transfer_bridge_stepped.urdf",
+      "glb_path": "assets/vial_transfer_bridge_stepped/mesh/vial_transfer_bridge_stepped.glb",
+      "usdz_path": "assets/vial_transfer_bridge_stepped/mesh/vial_transfer_bridge_stepped.usdz",
+      "hero_preview_path": "assets/vial_transfer_bridge_stepped/preview/hero.jpg",
+      "articulation_preview_path": "assets/vial_transfer_bridge_stepped/preview/articulation.jpg"
+    },
+    {
       "asset_id": "vial_wrap_label_blue_cap",
       "name": "Clear vial with a bordered wrap label and a blue open cap",
       "category": "labware",
@@ -5412,6 +6453,30 @@
       "usdz_path": "assets/wash_bottle_wide_red_spout/mesh/wash_bottle_wide_red_spout.usdz",
       "hero_preview_path": "assets/wash_bottle_wide_red_spout/preview/hero.jpg",
       "articulation_preview_path": "assets/wash_bottle_wide_red_spout/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "waste_receiver_undercounter",
+      "name": "Undercounter waste receiver with inspection door",
+      "category": "liquid_handling",
+      "complexity": "complex_instrument",
+      "source_type": "concept_design",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 1,
+      "dimensions_mm": [
+        688.0,
+        366.8,
+        728.0
+      ],
+      "estimated_mass_kg": 5.82,
+      "triangles": 76726,
+      "isaacsim_verified": true,
+      "usd_path": "assets/waste_receiver_undercounter/usd/waste_receiver_undercounter.usda",
+      "urdf_path": "assets/waste_receiver_undercounter/urdf/waste_receiver_undercounter.urdf",
+      "glb_path": "assets/waste_receiver_undercounter/mesh/waste_receiver_undercounter.glb",
+      "usdz_path": "assets/waste_receiver_undercounter/mesh/waste_receiver_undercounter.usdz",
+      "hero_preview_path": "assets/waste_receiver_undercounter/preview/hero.jpg",
+      "articulation_preview_path": "assets/waste_receiver_undercounter/preview/articulation.jpg"
     },
     {
       "asset_id": "water_bath_benchtop",
