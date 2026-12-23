@@ -31,6 +31,19 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--asset", action="append", default=[], help="Specific asset_id to download (repeatable)")
     parser.add_argument("--category", action="append", default=[], help="Filter by category (repeatable)")
     parser.add_argument(
+        "--type",
+        dest="asset_type",
+        choices=("object", "workcell", "scene"),
+        default=None,
+        help="Filter by top-level scope: object (assets/), workcell (workcells/), or scene (scenes/)",
+    )
+    parser.add_argument(
+        "--source-type",
+        choices=("real_capture", "online_video", "engineering_standard", "concept_design"),
+        default=None,
+        help="Filter by provenance source_type",
+    )
+    parser.add_argument(
         "--complexity",
         choices=("complex_instrument", "simple_instrument", "consumable"),
         default=None,
@@ -62,10 +75,18 @@ def main() -> int:
     assets = catalog["assets"]
 
     if args.list:
+        by_type = catalog.get("by_asset_type", {})
         print(
-            f"LabReplica {catalog['version']} — {catalog['total_assets']} assets "
-            f"({catalog['articulated_assets']} articulated, {catalog['total_dof']} DoF)\n"
+            f"LabReplica {catalog['version']} — {catalog['total_assets']} entries "
+            f"({by_type.get('object', catalog['total_assets'])} objects, "
+            f"{by_type.get('workcell', 0)} workcells, {by_type.get('scene', 0)} scenes; "
+            f"{catalog['articulated_assets']} articulated, {catalog['total_dof']} DoF)\n"
         )
+        if by_type:
+            print("Asset types (--type):")
+            for t, cnt in sorted(by_type.items()):
+                print(f"  {t:24s} {cnt:3d}")
+            print()
         print("Categories:")
         for cat, cnt in sorted(catalog["by_category"].items(), key=lambda kv: (-kv[1], kv[0])):
             print(f"  {cat:24s} {cnt:3d}")
@@ -82,9 +103,21 @@ def main() -> int:
         if unknown:
             raise SystemExit(f"[ERROR] Unknown asset_id(s): {', '.join(unknown)}")
         selected = [a for a in assets if a["asset_id"] in wanted]
-    elif args.all or args.category or args.complexity or args.articulated_only or args.graspable_only:
+    elif (
+        args.all
+        or args.asset_type
+        or args.source_type
+        or args.category
+        or args.complexity
+        or args.articulated_only
+        or args.graspable_only
+    ):
         cats = set(args.category)
         for a in assets:
+            if args.asset_type and a.get("asset_type", "object") != args.asset_type:
+                continue
+            if args.source_type and a.get("source_type") != args.source_type:
+                continue
             if cats and a["category"] not in cats:
                 continue
             if args.complexity and a["complexity"] != args.complexity:
@@ -95,7 +128,7 @@ def main() -> int:
                 continue
             selected.append(a)
     else:
-        raise SystemExit("Specify --asset <id>, --category <cat>, --all, or --list.")
+        raise SystemExit("Specify --asset <id>, --type <object|workcell|scene>, --category <cat>, --all, or --list.")
 
     if not selected:
         raise SystemExit("No assets matched the requested filters.")
@@ -109,12 +142,13 @@ def main() -> int:
     allow_patterns = ["manifest.json"]
     for a in selected:
         aid = a["asset_id"]
+        repo_dir = a.get("repo_dir", "assets")
         for sp in sub_patterns:
-            allow_patterns.append(f"assets/{aid}/{sp}")
+            allow_patterns.append(f"{repo_dir}/{aid}/{sp}")
 
     out_dir = args.out.expanduser().resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
-    print(f"Downloading {len(selected)} asset(s) (format={args.format}, revision={args.revision}) -> {out_dir}")
+    print(f"Downloading {len(selected)} entry/entries (format={args.format}, revision={args.revision}) -> {out_dir}")
     snapshot_download(
         repo_id=REPO_ID,
         repo_type="dataset",
@@ -122,7 +156,7 @@ def main() -> int:
         local_dir=str(out_dir),
         allow_patterns=allow_patterns,
     )
-    print(f"Done. Assets saved under: {out_dir / 'assets'}")
+    print(f"Done. Files saved under: {out_dir}")
     return 0
 
 

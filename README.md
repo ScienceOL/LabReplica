@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/🤗%20Hugging%20Face-ScienceOL%2FLabReplica-FFD21E?style=flat-square" alt="Hugging Face Dataset" />
   </a>
   <a href="https://github.com/ScienceOL/LabReplica/releases/tag/v0.1">
-    <img src="https://img.shields.io/badge/Release-v0.1.1%20(278%20Assets)-2563EB?style=flat-square" alt="Release v0.1" />
+    <img src="https://img.shields.io/badge/Release-v0.1.2%20(278%20Assets)-2563EB?style=flat-square" alt="Release v0.1" />
   </a>
   <img src="https://img.shields.io/badge/Isaac%20Sim%206.0-278%2F278%20PASS-16A34A?style=flat-square" alt="Isaac Sim 6.0 Verified" />
   <a href="LICENSE">
@@ -34,7 +34,7 @@
 ## Highlights
 
 - **278 Physics-Verified Assets**: Every asset passes geometry, real-world metric scale, ground-contact, kinematic-tree, and **NVIDIA Isaac Sim 6.0 PhysX** rest-stability & active joint-tracking checks (`278/278 PASS`).
-- **Rich Articulation**: **212 articulated assets** spanning **1098 degrees of freedom** (XYZ gantries, hinged lids, sliding draft shields & sashes, drawers, doors, plungers, rotors, valves, screw caps) — **153 fixed-base** instruments and **125 graspable** tools & labware across **24 laboratory categories**.
+- **Rich Articulation**: **212 articulated assets** spanning **1098 degrees of freedom** (XYZ gantries, hinged lids, sliding draft shields & sashes, drawers, doors, plungers, rotors, valves, screw caps) — **153 fixed-base** instruments and **125 graspable** tools & labware across **16 laboratory categories**.
 - **Multi-Format & Ready to Simulate**: Native Isaac Sim **USDA + USDC** (`ArticulationRoot`, `RigidBody`, per-object `ConvexHull` collisions, `PhysicsDrive`), **URDF**, **GLB**, **USDZ**, plus structured metadata (`asset.json`, `verify.json`) and studio previews.
 - **Unified Conventions**: Right-handed, **Z-up**, metric units (`1 unit = 1 m`), resting on `z = 0`, front facing `-Y`.
 
@@ -117,24 +117,28 @@ python examples/load_pybullet.py --asset analytical_balance_draft_shield --root 
 
 ## Dataset File Layout (on Hugging Face)
 
+LabReplica separates **standalone instruments & labware** (`assets/`), **modular automation workcells** (`workcells/`), and **full room-scale laboratory scenes** (`scenes/`) both in the directory tree and in the Hugging Face Dataset Viewer (`objects` / `workcells` / `scenes` / `all` configs):
+
 ```text
 ScienceOL/LabReplica/
-├── manifest.json                         # Full metadata index (mirrored here as catalog.json)
-├── data/train-00000-of-00001.parquet     # Interactive Hugging Face Dataset Viewer table
-└── assets/<asset_id>/
-    ├── asset.json                        # Metric dimensions, mass, links, joints, provenance
-    ├── verify.json                       # Geometry & NVIDIA Isaac Sim verification metrics
-    ├── preview/                          # Studio renders (hero.jpg, articulation.jpg, views.jpg)
-    ├── usd/<asset_id>.usda               # Isaac Sim native UsdPhysics Articulation + .usdc meshes
-    ├── urdf/<asset_id>.urdf              # URDF + visual & convex-hull collision .obj meshes
-    └── mesh/<asset_id>.{glb,usdz}        # Standard 3D visual formats
+├── manifest.json                                  # Full metadata index (mirrored here as catalog.json)
+├── data/{objects,workcells,scenes,all}/           # Split Hugging Face Dataset Viewer Parquet configs
+├── assets/<asset_id>/                             # Standalone instruments, furniture, tools & labware
+├── workcells/<workcell_id>/                       # Modular automation workstations & line units
+└── scenes/<scene_id>/                             # Full room-scale laboratory environments
+    ├── asset.json                                 # Metric dimensions, asset_type, mass, links, joints, provenance
+    ├── verify.json                                # Geometry & NVIDIA Isaac Sim verification metrics
+    ├── preview/                                   # Studio renders (hero.jpg, articulation.jpg, views.jpg)
+    ├── usd/<id>.usda                              # Isaac Sim native UsdPhysics Articulation + .usdc meshes
+    ├── urdf/<id>.urdf                             # URDF + visual & convex-hull collision .obj meshes
+    └── mesh/<id>.{glb,usdz}                       # Standard 3D visual formats
 ```
 
 ---
 
 ## Releases & Roadmap
 
-- **Latest (`main` / `v0.1.1`)**: 278 verified assets (212 articulated, 1098 DoF; 278/278 NVIDIA Isaac Sim 6.0 PASS).
+- **Latest (`main` / `v0.1.2`)**: 278 verified assets (212 articulated, 1098 DoF; 278/278 NVIDIA Isaac Sim 6.0 PASS).
 - **`v0.1` (Initial Release)**: 234 verified assets (176 articulated, 723 DoF; 234/234 NVIDIA Isaac Sim 6.0 PASS).
 - **Ongoing Drops (`v0.2+`)**: New verified laboratory instruments, workcells, and consumables are published continuously on Hugging Face `main` and tagged at milestones.
 

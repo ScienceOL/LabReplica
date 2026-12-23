@@ -276,6 +276,50 @@
       color: var(--ink-secondary);
     }
 
+    /* Scope Tabs (Objects / Workcells / Scenes / All) */
+    .scope-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .scope-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .scope-tab:hover {
+      border-color: #94a3b8;
+      color: var(--ink);
+    }
+    .scope-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.22);
+    }
+    .scope-tab .tab-count {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg);
+      color: var(--ink-secondary);
+    }
+    .scope-tab.active .tab-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #fff;
+    }
+
     /* Catalog Controls */
     .controls-panel {
       background: var(--surface);
@@ -681,7 +725,7 @@
       <a class="brand" href="#">
         <span class="brand-dot"></span>
         <span>LabReplica</span>
-        <span class="brand-tag">v0.1.1</span>
+        <span class="brand-tag">v0.1.2</span>
       </a>
       <nav class="nav-links">
         <a href="#overview">Overview</a>
@@ -741,7 +785,7 @@
       <div class="hero-media">
         <img src="gallery.jpg" alt="LabReplica 278 Open 3D Laboratory Assets Studio Gallery" />
         <div class="hero-caption">
-          Selected LabReplica v0.1.1 instruments, workcell furniture, and precision labware across 24 scientific categories (Z-up, metric meters, resting on z = 0).
+          Selected LabReplica v0.1.2 instruments, workcell furniture, and precision labware across 16 scientific categories (Z-up, metric meters, resting on z = 0).
         </div>
       </div>
 
@@ -773,8 +817,15 @@
       <div class="section-head">
         <div>
           <h2>Interactive 278-Asset Explorer</h2>
-          <p>Search and filter all LabReplica v0.1.1 assets. Click any card to inspect rest &amp; articulated poses, specs, and direct USD/URDF/GLB downloads.</p>
+          <p>Search and filter all LabReplica v0.1.2 assets. Click any card to inspect rest &amp; articulated poses, specs, and direct USD/URDF/GLB downloads.</p>
         </div>
+      </div>
+
+      <div id="scopeTabs" class="scope-tabs" role="tablist" aria-label="Asset Scope">
+        <button class="scope-tab active" data-scope="object" type="button" role="tab">Instruments &amp; Labware <span class="tab-count" id="cnt-object">—</span></button>
+        <button class="scope-tab" data-scope="workcell" type="button" role="tab">Automation Workcells <span class="tab-count" id="cnt-workcell">—</span></button>
+        <button class="scope-tab" data-scope="scene" type="button" role="tab">Lab Scenes <span class="tab-count" id="cnt-scene">—</span></button>
+        <button class="scope-tab" data-scope="all" type="button" role="tab">All Entries <span class="tab-count" id="cnt-all">—</span></button>
       </div>
 
       <div class="controls-panel">
@@ -785,6 +836,13 @@
             <option value="complex_instrument">Complex Instrument (90)</option>
             <option value="simple_instrument">Simple Instrument (77)</option>
             <option value="consumable">Consumable (111)</option>
+          </select>
+          <select id="sourceSelect" class="select-input">
+            <option value="all">All Sources</option>
+            <option value="real_capture">Real-World Capture</option>
+            <option value="online_video">Online Video</option>
+            <option value="engineering_standard">Engineering Standard</option>
+            <option value="concept_design">Concept Design</option>
           </select>
           <select id="sortSelect" class="select-input">
             <option value="dof_desc">Sort: Highest DoF</option>
@@ -929,12 +987,21 @@ add_reference_to_stage(
     let allAssets = [];
     let filtered = [];
     let visibleCount = PAGE_SIZE;
+    let activeScope = "object";
     let activeCategory = "all";
     let articulatedOnly = false;
     let graspableOnly = false;
 
+    const SCOPE_LABELS = {
+      object: "Standalone Object",
+      workcell: "Automation Workcell",
+      scene: "Laboratory Scene",
+    };
+
+    const scopeTabs = document.getElementById("scopeTabs");
     const searchInput = document.getElementById("searchInput");
     const complexitySelect = document.getElementById("complexitySelect");
+    const sourceSelect = document.getElementById("sourceSelect");
     const sortSelect = document.getElementById("sortSelect");
     const artToggle = document.getElementById("artToggle");
     const graspToggle = document.getElementById("graspToggle");
@@ -942,6 +1009,47 @@ add_reference_to_stage(
     const resultCount = document.getElementById("resultCount");
     const assetGrid = document.getElementById("assetGrid");
     const loadMoreBtn = document.getElementById("loadMoreBtn");
+
+    function scopedAssets() {
+      if (activeScope === "all") return allAssets;
+      return allAssets.filter(a => (a.asset_type || "object") === activeScope);
+    }
+
+    function updateScopeCounts() {
+      const counts = { object: 0, workcell: 0, scene: 0, all: allAssets.length };
+      for (const a of allAssets) {
+        const t = a.asset_type || "object";
+        if (counts[t] !== undefined) counts[t] += 1;
+      }
+      for (const [k, v] of Object.entries(counts)) {
+        const el = document.getElementById(`cnt-${k}`);
+        if (el) el.textContent = v;
+      }
+    }
+
+    function refreshScopedControls() {
+      const pool = scopedAssets();
+      const byCat = {};
+      const byComp = { complex_instrument: 0, simple_instrument: 0, consumable: 0 };
+      for (const a of pool) {
+        byCat[a.category] = (byCat[a.category] || 0) + 1;
+        if (byComp[a.complexity] !== undefined) byComp[a.complexity] += 1;
+      }
+      if (activeCategory !== "all" && !byCat[activeCategory]) {
+        activeCategory = "all";
+      }
+      const compLabels = {
+        complex_instrument: "Complex Instrument",
+        simple_instrument: "Simple Instrument",
+        consumable: "Consumable",
+      };
+      for (const opt of complexitySelect.options) {
+        if (opt.value !== "all" && compLabels[opt.value]) {
+          opt.textContent = `${compLabels[opt.value]} (${byComp[opt.value] || 0})`;
+        }
+      }
+      renderCategories(byCat, pool.length);
+    }
 
     function fmtDims(d) {
       if (!d || d.length < 3) return "—";
@@ -975,15 +1083,18 @@ add_reference_to_stage(
     function applyFilters() {
       const q = searchInput.value.trim().toLowerCase();
       const comp = complexitySelect.value;
+      const src = sourceSelect.value;
       const sortBy = sortSelect.value;
+      const pool = scopedAssets();
 
-      filtered = allAssets.filter(a => {
+      filtered = pool.filter(a => {
         if (activeCategory !== "all" && a.category !== activeCategory) return false;
         if (comp !== "all" && a.complexity !== comp) return false;
+        if (src !== "all" && a.source_type !== src) return false;
         if (articulatedOnly && !a.articulated) return false;
         if (graspableOnly && a.fixed_base) return false;
         if (q) {
-          const hay = `${a.asset_id} ${a.name} ${a.category} ${a.complexity} ${a.source_type}`.toLowerCase();
+          const hay = `${a.asset_id} ${a.name} ${a.asset_type || "object"} ${a.category} ${a.complexity} ${a.source_type}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -1002,7 +1113,9 @@ add_reference_to_stage(
 
     function renderGrid() {
       const slice = filtered.slice(0, visibleCount);
-      resultCount.textContent = `Showing ${slice.length} of ${filtered.length} matching assets (${allAssets.length} total)`;
+      const pool = scopedAssets();
+      const scopeName = activeScope === "all" ? "all entries" : (SCOPE_LABELS[activeScope] || activeScope).toLowerCase() + "s";
+      resultCount.textContent = `Showing ${slice.length} of ${filtered.length} matching (${pool.length} ${scopeName}, ${allAssets.length} total)`;
       assetGrid.innerHTML = "";
 
       const frag = document.createDocumentFragment();
@@ -1011,6 +1124,7 @@ add_reference_to_stage(
         card.className = "asset-card";
         const dofClass = a.dof > 0 ? "badge-dof" : "badge-dof rigid";
         const dofLabel = a.dof > 0 ? `${a.dof} DoF` : "Rigid";
+        const typeChip = activeScope === "all" ? `<span class="meta-chip">${a.asset_type || "object"}</span>` : "";
         card.innerHTML = `
           <div class="thumb-wrap">
             <img src="${HF_RAW}/${a.hero_preview_path}" alt="${a.name}" loading="lazy" />
@@ -1020,6 +1134,7 @@ add_reference_to_stage(
             <h3 class="card-title">${a.name}</h3>
             <div class="card-id">${a.asset_id}</div>
             <div class="card-meta">
+              ${typeChip}
               <span class="meta-chip">${a.category.replace(/_/g, " ")}</span>
               <span class="meta-chip">${fmtDims(a.dimensions_mm)}</span>
               <span class="meta-chip">${a.fixed_base ? "Fixed" : "Graspable"}</span>
@@ -1096,6 +1211,7 @@ add_reference_to_stage(
       renderModalImages();
 
       const specs = [
+        ["Scope", SCOPE_LABELS[a.asset_type || "object"] || (a.asset_type || "object")],
         ["Dimensions", fmtDims(a.dimensions_mm)],
         ["Articulation", a.dof > 0 ? `${a.dof} DoF` : "Rigid Body (0 DoF)"],
         ["Base Type", a.fixed_base ? "Fixed Base" : "Graspable"],
@@ -1109,8 +1225,9 @@ add_reference_to_stage(
         <div class="spec-box"><div class="spec-k">${k}</div><div class="spec-v">${v}</div></div>
       `).join("");
 
+      const repoDir = a.repo_dir || "assets";
       const dls = [
-        ["Browse on Hugging Face", `${HF_TREE}/assets/${a.asset_id}`],
+        ["Browse on Hugging Face", `${HF_TREE}/${repoDir}/${a.asset_id}`],
         ["Isaac Sim USDA", `${HF_RAW}/${a.usd_path}`],
         ["URDF", `${HF_RAW}/${a.urdf_path}`],
         ["GLB", `${HF_RAW}/${a.glb_path}`],
@@ -1134,8 +1251,18 @@ add_reference_to_stage(
     });
 
     // Event bindings
+    scopeTabs.querySelectorAll(".scope-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeScope = btn.dataset.scope;
+        scopeTabs.querySelectorAll(".scope-tab").forEach(el => el.classList.toggle("active", el === btn));
+        visibleCount = PAGE_SIZE;
+        refreshScopedControls();
+        applyFilters();
+      });
+    });
     searchInput.addEventListener("input", () => { visibleCount = PAGE_SIZE; applyFilters(); });
     complexitySelect.addEventListener("change", () => { visibleCount = PAGE_SIZE; applyFilters(); });
+    sourceSelect.addEventListener("change", () => { visibleCount = PAGE_SIZE; applyFilters(); });
     sortSelect.addEventListener("change", () => { visibleCount = PAGE_SIZE; applyFilters(); });
     artToggle.addEventListener("click", () => {
       articulatedOnly = !articulatedOnly;
@@ -1173,7 +1300,8 @@ add_reference_to_stage(
       .then(r => r.json())
       .then(cat => {
         allAssets = cat.assets || [];
-        renderCategories(cat.by_category || {}, cat.total_assets || allAssets.length);
+        updateScopeCounts();
+        refreshScopedControls();
         applyFilters();
       })
       .catch(err => {

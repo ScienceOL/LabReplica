@@ -24,20 +24,35 @@ def parse_args() -> argparse.Namespace:
 
 
 def ensure_urdf(root: Path, asset_id: str) -> tuple[Path, bool]:
-    urdf = root / "assets" / asset_id / "urdf" / f"{asset_id}.urdf"
-    meta_path = root / "assets" / asset_id / "asset.json"
-    if not urdf.is_file() or not meta_path.is_file():
-        from huggingface_hub import snapshot_download
+    for subdir in ("assets", "workcells", "scenes"):
+        urdf = root / subdir / asset_id / "urdf" / f"{asset_id}.urdf"
+        meta_path = root / subdir / asset_id / "asset.json"
+        if urdf.is_file() and meta_path.is_file():
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            return urdf, bool(meta.get("fixed_base", True))
+    from huggingface_hub import snapshot_download
 
-        root.mkdir(parents=True, exist_ok=True)
-        snapshot_download(
-            repo_id="ScienceOL/LabReplica",
-            repo_type="dataset",
-            local_dir=str(root),
-            allow_patterns=[f"assets/{asset_id}/urdf/**", f"assets/{asset_id}/asset.json"],
-        )
-    meta = json.loads(meta_path.read_text(encoding="utf-8"))
-    return urdf, bool(meta.get("fixed_base", True))
+    root.mkdir(parents=True, exist_ok=True)
+    snapshot_download(
+        repo_id="ScienceOL/LabReplica",
+        repo_type="dataset",
+        local_dir=str(root),
+        allow_patterns=[
+            f"assets/{asset_id}/urdf/**",
+            f"assets/{asset_id}/asset.json",
+            f"workcells/{asset_id}/urdf/**",
+            f"workcells/{asset_id}/asset.json",
+            f"scenes/{asset_id}/urdf/**",
+            f"scenes/{asset_id}/asset.json",
+        ],
+    )
+    for subdir in ("assets", "workcells", "scenes"):
+        urdf = root / subdir / asset_id / "urdf" / f"{asset_id}.urdf"
+        meta_path = root / subdir / asset_id / "asset.json"
+        if urdf.is_file() and meta_path.is_file():
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            return urdf, bool(meta.get("fixed_base", True))
+    raise FileNotFoundError(f"Could not locate URDF for '{asset_id}' under {root}/{{assets,workcells,scenes}}")
 
 
 def main() -> int:

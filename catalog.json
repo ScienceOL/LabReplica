@@ -1,6 +1,6 @@
 {
   "name": "LabReplica",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "CC-BY-4.0",
   "total_assets": 278,
   "articulated_assets": 212,
@@ -8,6 +8,11 @@
   "fixed_base_assets": 153,
   "graspable_assets": 125,
   "isaacsim_verified_assets": 278,
+  "by_asset_type": {
+    "object": 262,
+    "scene": 2,
+    "workcell": 14
+  },
   "by_source_type": {
     "concept_design": 14,
     "engineering_standard": 72,
@@ -20,27 +25,19 @@
     "simple_instrument": 77
   },
   "by_category": {
-    "analysis": 2,
-    "analytical": 26,
+    "analytical": 28,
     "automation_peripheral": 14,
     "centrifugation": 14,
-    "cleaning_tools": 1,
-    "cold_storage": 9,
-    "containment_furniture": 14,
-    "enclosures": 1,
-    "glassware": 7,
-    "hand_tool": 3,
-    "hand_tools": 6,
-    "imaging": 1,
-    "lab_fixture": 5,
+    "cold_storage": 10,
+    "containment_furniture": 16,
+    "hand_tools": 10,
+    "lab_fixture": 6,
     "laboratory_environment": 2,
-    "labware": 91,
+    "labware": 98,
     "liquid_handling": 30,
-    "optical_instrument": 4,
+    "optical_instrument": 5,
     "reaction": 2,
     "sample_preparation": 6,
-    "storage": 2,
-    "support_equipment": 1,
     "thermal_control": 24,
     "vacuum": 1,
     "weighing_prep": 12
@@ -49,6 +46,8 @@
     {
       "asset_id": "analytical_balance_draft_shield",
       "name": "Benchtop Analytical Balance with 3-Door Glass Draft Shield",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -73,6 +72,8 @@
     {
       "asset_id": "analytical_balance_wide_touch",
       "name": "Wide-console balance with glass draft shield",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -97,6 +98,8 @@
     {
       "asset_id": "autoclave_benchtop",
       "name": "Benchtop Steam Sterilizer Autoclave",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -121,6 +124,8 @@
     {
       "asset_id": "automated_decapper",
       "name": "Benchtop Automated Screw-Cap Tube Decapper",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -145,6 +150,8 @@
     {
       "asset_id": "barcode_scanner_benchtop",
       "name": "Benchtop Presentation Barcode Scanner",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -169,6 +176,8 @@
     {
       "asset_id": "bath_cabinet_top_access",
       "name": "Top-access cabinet with circular metal lid",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -193,6 +202,8 @@
     {
       "asset_id": "beaker_borosilicate_1000ml",
       "name": "One-Liter Borosilicate Beaker",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -217,6 +228,8 @@
     {
       "asset_id": "beaker_borosilicate_250ml",
       "name": "250 mL Low-Form Borosilicate Glass Beaker (ISO 3819)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -241,6 +254,8 @@
     {
       "asset_id": "beaker_borosilicate_50ml",
       "name": "Fifty-Milliliter Borosilicate Beaker",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -265,7 +280,9 @@
     {
       "asset_id": "beaker_low_form_400ml",
       "name": "Low form 400 mL beaker with pouring lip and marking field",
-      "category": "glassware",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": false,
@@ -289,6 +306,8 @@
     {
       "asset_id": "bench_scale_square_pan",
       "name": "Four-key bench scale with a worn square pan",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -313,6 +332,8 @@
     {
       "asset_id": "biohazard_waste_bin",
       "name": "Pedal Biohazard Waste Container",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -337,6 +358,8 @@
     {
       "asset_id": "biosafety_cabinet_class2",
       "name": "Class II Biological Safety Cabinet (4 ft)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -361,7 +384,9 @@
     {
       "asset_id": "bottle_brush_bulb",
       "name": "Bulb-shaped golden bottle brush",
-      "category": "hand_tool",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "hand_tools",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": false,
@@ -385,7 +410,9 @@
     {
       "asset_id": "bottle_brush_cylindrical",
       "name": "Cylindrical ivory bottle brush",
-      "category": "hand_tool",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "hand_tools",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": false,
@@ -409,7 +436,9 @@
     {
       "asset_id": "bottle_brush_slim",
       "name": "Slim straw bottle brush",
-      "category": "hand_tool",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "hand_tools",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": false,
@@ -433,7 +462,9 @@
     {
       "asset_id": "bottle_brush_stepped_gold",
       "name": "Stepped gold bristle bottle brush with a twisted wire eye",
-      "category": "cleaning_tools",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "hand_tools",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": false,
@@ -457,6 +488,8 @@
     {
       "asset_id": "bottle_top_dispenser",
       "name": "Adjustable Bottle-Top Liquid Dispenser (5-50 mL)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -481,6 +514,8 @@
     {
       "asset_id": "buchner_funnel_flask_set",
       "name": "Buchner Funnel and Vacuum Flask Set",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -505,6 +540,8 @@
     {
       "asset_id": "burette_50ml_stopcock",
       "name": "Fifty-Milliliter Class B Burette with Stopcock",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -529,6 +566,8 @@
     {
       "asset_id": "calibration_weight_200g",
       "name": "200 g OIML F1 Knob Calibration Weight",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -553,6 +592,8 @@
     {
       "asset_id": "camera_frame_extrusion",
       "name": "Extrusion camera frame",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -577,6 +618,8 @@
     {
       "asset_id": "capillary_tube_pack_200mm",
       "name": "Paper-sleeved pack of glass capillary tubes",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -601,6 +644,8 @@
     {
       "asset_id": "cell_counter_automated",
       "name": "Benchtop Automated Cell Counter",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -625,6 +670,8 @@
     {
       "asset_id": "centrifugal_concentrator_benchtop",
       "name": "Benchtop Centrifugal Vacuum Concentrator",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -649,6 +696,8 @@
     {
       "asset_id": "centrifuge_benchtop_swing_bucket",
       "name": "Low-Speed Clinical Benchtop Centrifuge",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -673,6 +722,8 @@
     {
       "asset_id": "centrifuge_micro_refrigerated_24place",
       "name": "24-Place Benchtop Microcentrifuge",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -697,6 +748,8 @@
     {
       "asset_id": "centrifuge_refrigerated_benchtop",
       "name": "Large Benchtop Refrigerated Swing-Bucket Centrifuge",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -721,6 +774,8 @@
     {
       "asset_id": "chemical_safety_cabinet",
       "name": "Flammable Chemical Safety Storage Cabinet (45 Gal, Yellow)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -745,6 +800,8 @@
     {
       "asset_id": "chromatography_plate_glass_backed",
       "name": "Glass-backed chromatography plate with nine graphite marks",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -769,6 +826,8 @@
     {
       "asset_id": "co2_incubator_benchtop",
       "name": "Laboratory CO2 Cell Culture Incubator",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -793,6 +852,8 @@
     {
       "asset_id": "colony_counter_automated",
       "name": "Automated Petri Dish Colony Counter",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -817,6 +878,8 @@
     {
       "asset_id": "conductivity_meter_inline",
       "name": "Inline conductivity monitor",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -841,6 +904,8 @@
     {
       "asset_id": "conical_tube_15ml",
       "name": "15 mL Conical Centrifuge Tube with Screw Cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -865,6 +930,8 @@
     {
       "asset_id": "conical_tube_50ml",
       "name": "50 mL Conical Polypropylene Centrifuge Tube with Screw Cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -889,6 +956,8 @@
     {
       "asset_id": "cooling_unit_dual_fan",
       "name": "Dual-fan cooling enclosure",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -913,6 +982,8 @@
     {
       "asset_id": "cork_ring_deep_seat",
       "name": "Deep-seat cork flask support",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -937,6 +1008,8 @@
     {
       "asset_id": "cryo_dewar_liquid_n2",
       "name": "Twenty-Liter Liquid Nitrogen Dewar",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -961,6 +1034,8 @@
     {
       "asset_id": "cryobox_81_place",
       "name": "Hinged 81-Place Cryogenic Storage Box",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -985,6 +1060,8 @@
     {
       "asset_id": "cryovial_2ml",
       "name": "Two-Milliliter Self-Standing Cryovial",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -1009,6 +1086,8 @@
     {
       "asset_id": "cuvette_optical_10mm",
       "name": "Ten-Millimeter Optical Cuvette",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -1033,6 +1112,8 @@
     {
       "asset_id": "deck_plate_nest_adapter",
       "name": "ANSI SLAS Deck Plate Nest Adapter",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -1057,6 +1138,8 @@
     {
       "asset_id": "desiccator_cabinet_acrylic",
       "name": "Transparent Acrylic Desiccator Cabinet",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -1081,6 +1164,8 @@
     {
       "asset_id": "dewar_vessel_twin_handle",
       "name": "Insulated vessel with twin handles and foil jacket",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -1105,6 +1190,8 @@
     {
       "asset_id": "digital_caliper_150mm",
       "name": "150 mm Digital Vernier Caliper",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -1129,6 +1216,8 @@
     {
       "asset_id": "disposable_needle_carton",
       "name": "Blue-trimmed disposable needle carton with sealed pouches",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -1153,6 +1242,8 @@
     {
       "asset_id": "disposable_petri_plate_60",
       "name": "Stack of Three 60 mm Disposable Petri Plates",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -1177,6 +1268,8 @@
     {
       "asset_id": "dosing_workstation_m1",
       "name": "M1 | Integrated powder and liquid preparation workstation",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "sample_preparation",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -1191,16 +1284,18 @@
       "estimated_mass_kg": 170.47,
       "triangles": 1409560,
       "isaacsim_verified": true,
-      "usd_path": "assets/dosing_workstation_m1/usd/dosing_workstation_m1.usda",
-      "urdf_path": "assets/dosing_workstation_m1/urdf/dosing_workstation_m1.urdf",
-      "glb_path": "assets/dosing_workstation_m1/mesh/dosing_workstation_m1.glb",
-      "usdz_path": "assets/dosing_workstation_m1/mesh/dosing_workstation_m1.usdz",
-      "hero_preview_path": "assets/dosing_workstation_m1/preview/hero.jpg",
-      "articulation_preview_path": "assets/dosing_workstation_m1/preview/articulation.jpg"
+      "usd_path": "workcells/dosing_workstation_m1/usd/dosing_workstation_m1.usda",
+      "urdf_path": "workcells/dosing_workstation_m1/urdf/dosing_workstation_m1.urdf",
+      "glb_path": "workcells/dosing_workstation_m1/mesh/dosing_workstation_m1.glb",
+      "usdz_path": "workcells/dosing_workstation_m1/mesh/dosing_workstation_m1.usdz",
+      "hero_preview_path": "workcells/dosing_workstation_m1/preview/hero.jpg",
+      "articulation_preview_path": "workcells/dosing_workstation_m1/preview/articulation.jpg"
     },
     {
       "asset_id": "dosing_workstation_m1_seven_axis",
       "name": "M1 | Integrated dosing workstation with seven-axis arm",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "sample_preparation",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -1215,16 +1310,18 @@
       "estimated_mass_kg": 175.062,
       "triangles": 1465404,
       "isaacsim_verified": true,
-      "usd_path": "assets/dosing_workstation_m1_seven_axis/usd/dosing_workstation_m1_seven_axis.usda",
-      "urdf_path": "assets/dosing_workstation_m1_seven_axis/urdf/dosing_workstation_m1_seven_axis.urdf",
-      "glb_path": "assets/dosing_workstation_m1_seven_axis/mesh/dosing_workstation_m1_seven_axis.glb",
-      "usdz_path": "assets/dosing_workstation_m1_seven_axis/mesh/dosing_workstation_m1_seven_axis.usdz",
-      "hero_preview_path": "assets/dosing_workstation_m1_seven_axis/preview/hero.jpg",
-      "articulation_preview_path": "assets/dosing_workstation_m1_seven_axis/preview/articulation.jpg"
+      "usd_path": "workcells/dosing_workstation_m1_seven_axis/usd/dosing_workstation_m1_seven_axis.usda",
+      "urdf_path": "workcells/dosing_workstation_m1_seven_axis/urdf/dosing_workstation_m1_seven_axis.urdf",
+      "glb_path": "workcells/dosing_workstation_m1_seven_axis/mesh/dosing_workstation_m1_seven_axis.glb",
+      "usdz_path": "workcells/dosing_workstation_m1_seven_axis/mesh/dosing_workstation_m1_seven_axis.usdz",
+      "hero_preview_path": "workcells/dosing_workstation_m1_seven_axis/preview/hero.jpg",
+      "articulation_preview_path": "workcells/dosing_workstation_m1_seven_axis/preview/articulation.jpg"
     },
     {
       "asset_id": "dosing_workstation_m1_wide",
       "name": "M1 | Wide dosing workstation with seven-axis arm",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "sample_preparation",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -1239,16 +1336,18 @@
       "estimated_mass_kg": 175.062,
       "triangles": 1465360,
       "isaacsim_verified": true,
-      "usd_path": "assets/dosing_workstation_m1_wide/usd/dosing_workstation_m1_wide.usda",
-      "urdf_path": "assets/dosing_workstation_m1_wide/urdf/dosing_workstation_m1_wide.urdf",
-      "glb_path": "assets/dosing_workstation_m1_wide/mesh/dosing_workstation_m1_wide.glb",
-      "usdz_path": "assets/dosing_workstation_m1_wide/mesh/dosing_workstation_m1_wide.usdz",
-      "hero_preview_path": "assets/dosing_workstation_m1_wide/preview/hero.jpg",
-      "articulation_preview_path": "assets/dosing_workstation_m1_wide/preview/articulation.jpg"
+      "usd_path": "workcells/dosing_workstation_m1_wide/usd/dosing_workstation_m1_wide.usda",
+      "urdf_path": "workcells/dosing_workstation_m1_wide/urdf/dosing_workstation_m1_wide.urdf",
+      "glb_path": "workcells/dosing_workstation_m1_wide/mesh/dosing_workstation_m1_wide.glb",
+      "usdz_path": "workcells/dosing_workstation_m1_wide/mesh/dosing_workstation_m1_wide.usdz",
+      "hero_preview_path": "workcells/dosing_workstation_m1_wide/preview/hero.jpg",
+      "articulation_preview_path": "workcells/dosing_workstation_m1_wide/preview/articulation.jpg"
     },
     {
       "asset_id": "dry_block_heater",
       "name": "Dual-Range Dry Block Heater",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -1273,6 +1372,8 @@
     {
       "asset_id": "drying_oven_benchtop",
       "name": "Benchtop Mechanical Convection Drying Oven",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -1297,6 +1398,8 @@
     {
       "asset_id": "drying_oven_windowed_compact",
       "name": "Compact drying oven with blue viewing door",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -1321,6 +1424,8 @@
     {
       "asset_id": "electronic_pipette_multichannel",
       "name": "Electronic 8-Channel Motorized Pipette",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -1345,6 +1450,8 @@
     {
       "asset_id": "electrophoresis_power_supply",
       "name": "Benchtop Gel Electrophoresis Power Supply",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -1369,6 +1476,8 @@
     {
       "asset_id": "enclosure_vented_black",
       "name": "Black vented equipment enclosure",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -1393,6 +1502,8 @@
     {
       "asset_id": "erlenmeyer_flask_250ml",
       "name": "250 mL Narrow-Neck Erlenmeyer Flask (ISO 1773)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -1417,6 +1528,8 @@
     {
       "asset_id": "eyewash_wand_flip_cap",
       "name": "Bench-mounted eyewash wand with a hinged red dust cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "lab_fixture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -1441,6 +1554,8 @@
     {
       "asset_id": "filter_frame_twin_canister",
       "name": "Twin-canister filter frame with vertical gauge",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -1465,6 +1580,8 @@
     {
       "asset_id": "fire_extinguisher_cabinet_compact",
       "name": "Red two-panel fire extinguisher cabinet",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -1489,6 +1606,8 @@
     {
       "asset_id": "fire_sand_bucket",
       "name": "Red flat-backed sand bucket with wire bail",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -1513,6 +1632,8 @@
     {
       "asset_id": "fluid_controller_four_position",
       "name": "Four-position dosing cabinet",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -1537,6 +1658,8 @@
     {
       "asset_id": "fluid_controller_seven_port",
       "name": "Seven-port controller with split cover",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -1561,6 +1684,8 @@
     {
       "asset_id": "fluid_controller_six_position",
       "name": "Six-position fluid controller with sliding fixture",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -1585,6 +1710,8 @@
     {
       "asset_id": "freeze_dryer_lyophilizer",
       "name": "Benchtop Freeze Dryer / Lyophilizer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -1609,6 +1736,8 @@
     {
       "asset_id": "freezer_chest_lab",
       "name": "Laboratory Ultra-Low Temperature Chest Freezer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -1633,6 +1762,8 @@
     {
       "asset_id": "fritted_funnel_15ml",
       "name": "Compact fritted glass funnel (15 mL)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -1657,7 +1788,9 @@
     {
       "asset_id": "fritted_funnel_sidearm_150ml",
       "name": "Sidearm fritted glass funnel (150 mL)",
-      "category": "glassware",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": false,
@@ -1681,6 +1814,8 @@
     {
       "asset_id": "fritted_funnel_wide",
       "name": "Wide fritted glass funnel (600 mL)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -1705,6 +1840,8 @@
     {
       "asset_id": "ftir_spectrometer_atr",
       "name": "Benchtop FTIR Spectrometer with ATR Pressure Clamp",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -1729,6 +1866,8 @@
     {
       "asset_id": "fume_hood_benchtop",
       "name": "Chemical Fume Hood with Counterweighted Sash",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -1753,6 +1892,8 @@
     {
       "asset_id": "funnel_glass_60mm",
       "name": "60 mm glass funnel with short clear stem",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -1777,6 +1918,8 @@
     {
       "asset_id": "funnel_polymer_bevel_tip",
       "name": "Translucent polymer funnel with bevel-cut stem",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -1801,6 +1944,8 @@
     {
       "asset_id": "gas_cabinet_twin_window",
       "name": "Twin-window yellow cylinder enclosure",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -1825,6 +1970,8 @@
     {
       "asset_id": "gas_chromatograph_overhead_gantry",
       "name": "Gas chromatograph with detector cabinet and overhead carriage",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -1849,7 +1996,9 @@
     {
       "asset_id": "gas_cylinder_twin_gauge_stand",
       "name": "Grey cylinder in a blue rack with a twin-dial head",
-      "category": "storage",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
       "articulated": true,
@@ -1873,6 +2022,8 @@
     {
       "asset_id": "gel_doc_imager",
       "name": "Benchtop Gel Documentation Imaging Cabinet",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -1897,6 +2048,8 @@
     {
       "asset_id": "gel_electrophoresis_tank",
       "name": "Vertical Mini-Gel Electrophoresis Tank",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -1921,6 +2074,8 @@
     {
       "asset_id": "glass_chamber_ribbed_base",
       "name": "Twin-trough glass chamber with a ground lid",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -1945,6 +2100,8 @@
     {
       "asset_id": "glass_chamber_ribbed_wide",
       "name": "Wide twin-trough chamber with a satin glass cover",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -1969,7 +2126,9 @@
     {
       "asset_id": "glass_column_spherical_reservoir",
       "name": "Glass column with spherical upper reservoir and paired grips",
-      "category": "glassware",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "labware",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
       "articulated": true,
@@ -1993,6 +2152,8 @@
     {
       "asset_id": "glass_column_twin_ring_stand",
       "name": "Glass column on a stand with paired support rings",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "lab_fixture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -2017,6 +2178,8 @@
     {
       "asset_id": "glass_manifold_five_outlet",
       "name": "Five-outlet glass manifold with offset twin rails",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "lab_fixture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -2041,6 +2204,8 @@
     {
       "asset_id": "glass_trap_spherical_250ml",
       "name": "Spherical 250 mL glass trap with opposing joints",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -2065,7 +2230,9 @@
     {
       "asset_id": "glovebox_dual_port_side_chambers",
       "name": "Dual-port glovebox with two side transfer chambers",
-      "category": "enclosures",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "containment_furniture",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
       "articulated": true,
@@ -2089,6 +2256,8 @@
     {
       "asset_id": "graduated_cylinder_100ml",
       "name": "100 mL Class A Graduated Measuring Cylinder (ISO 4788)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -2113,6 +2282,8 @@
     {
       "asset_id": "graduated_cylinder_hex_100ml",
       "name": "Hex-foot 100 mL graduated cylinder",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -2137,6 +2308,8 @@
     {
       "asset_id": "graduated_cylinder_polymer_25ml",
       "name": "Translucent 25 mL cylinder with hexagonal foot",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -2161,6 +2334,8 @@
     {
       "asset_id": "guarded_station_hinged",
       "name": "Benchtop station with clear guard",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2185,6 +2360,8 @@
     {
       "asset_id": "hair_dryer_tapered_black",
       "name": "Black handheld dryer with a tapered nose",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "hand_tools",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -2209,6 +2386,8 @@
     {
       "asset_id": "homogenizer_bead_mill",
       "name": "Benchtop Bead Mill Tissue Homogenizer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -2233,6 +2412,8 @@
     {
       "asset_id": "hot_air_tool_stepped_nozzle",
       "name": "Grey handheld air heater with stepped metal outlet",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "hand_tools",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -2257,6 +2438,8 @@
     {
       "asset_id": "hotplate_stirrer_bronze_well",
       "name": "Benchtop stirrer with bronze-colored well and a blue probe display",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2281,6 +2464,8 @@
     {
       "asset_id": "hotplate_stirrer_ceramic_rod",
       "name": "Round-Top Digital Magnetic Hotplate Stirrer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -2305,6 +2490,8 @@
     {
       "asset_id": "hotplate_stirrer_magnetic",
       "name": "Ceramic-Top Benchtop Magnetic Hotplate Stirrer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -2329,6 +2516,8 @@
     {
       "asset_id": "hotplate_stirrer_multi_position",
       "name": "Blue hotplate with a circular multi-position holder and red bulbs",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2353,6 +2542,8 @@
     {
       "asset_id": "hplc_stack_modular",
       "name": "Modular Benchtop HPLC System Stack",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -2377,6 +2568,8 @@
     {
       "asset_id": "hplc_vial_2ml",
       "name": "2 mL Glass HPLC Autosampler Vial with Septum Cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -2401,6 +2594,8 @@
     {
       "asset_id": "ice_maker_flake",
       "name": "Undercounter flake ice maker",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2425,6 +2620,8 @@
     {
       "asset_id": "ice_maker_windowed_bin",
       "name": "Ice maker with blue-lit window and vented grille",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2449,6 +2646,8 @@
     {
       "asset_id": "ice_scoop_white_polymer",
       "name": "White ice scoop with rising sidewalls",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -2473,6 +2672,8 @@
     {
       "asset_id": "imaging_chamber_cylindrical_top",
       "name": "Graphite imaging enclosure with a cylindrical crown",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2497,6 +2698,8 @@
     {
       "asset_id": "incubator_shaker_benchtop",
       "name": "Benchtop Orbital Incubator Shaker",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -2521,6 +2724,8 @@
     {
       "asset_id": "injection_carousel_m2",
       "name": "M2 | Purge  /  Injection",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "sample_preparation",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -2535,17 +2740,19 @@
       "estimated_mass_kg": 40.7,
       "triangles": 347956,
       "isaacsim_verified": true,
-      "usd_path": "assets/injection_carousel_m2/usd/injection_carousel_m2.usda",
-      "urdf_path": "assets/injection_carousel_m2/urdf/injection_carousel_m2.urdf",
-      "glb_path": "assets/injection_carousel_m2/mesh/injection_carousel_m2.glb",
-      "usdz_path": "assets/injection_carousel_m2/mesh/injection_carousel_m2.usdz",
-      "hero_preview_path": "assets/injection_carousel_m2/preview/hero.jpg",
-      "articulation_preview_path": "assets/injection_carousel_m2/preview/articulation.jpg"
+      "usd_path": "workcells/injection_carousel_m2/usd/injection_carousel_m2.usda",
+      "urdf_path": "workcells/injection_carousel_m2/urdf/injection_carousel_m2.urdf",
+      "glb_path": "workcells/injection_carousel_m2/mesh/injection_carousel_m2.glb",
+      "usdz_path": "workcells/injection_carousel_m2/mesh/injection_carousel_m2.usdz",
+      "hero_preview_path": "workcells/injection_carousel_m2/preview/hero.jpg",
+      "articulation_preview_path": "workcells/injection_carousel_m2/preview/articulation.jpg"
     },
     {
       "asset_id": "inline_spectroscopy_m5",
       "name": "M5 | Inline  /  Analysis",
-      "category": "analysis",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
+      "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
       "articulated": true,
@@ -2559,17 +2766,19 @@
       "estimated_mass_kg": 94.36,
       "triangles": 287312,
       "isaacsim_verified": true,
-      "usd_path": "assets/inline_spectroscopy_m5/usd/inline_spectroscopy_m5.usda",
-      "urdf_path": "assets/inline_spectroscopy_m5/urdf/inline_spectroscopy_m5.urdf",
-      "glb_path": "assets/inline_spectroscopy_m5/mesh/inline_spectroscopy_m5.glb",
-      "usdz_path": "assets/inline_spectroscopy_m5/mesh/inline_spectroscopy_m5.usdz",
-      "hero_preview_path": "assets/inline_spectroscopy_m5/preview/hero.jpg",
-      "articulation_preview_path": "assets/inline_spectroscopy_m5/preview/articulation.jpg"
+      "usd_path": "workcells/inline_spectroscopy_m5/usd/inline_spectroscopy_m5.usda",
+      "urdf_path": "workcells/inline_spectroscopy_m5/urdf/inline_spectroscopy_m5.urdf",
+      "glb_path": "workcells/inline_spectroscopy_m5/mesh/inline_spectroscopy_m5.glb",
+      "usdz_path": "workcells/inline_spectroscopy_m5/mesh/inline_spectroscopy_m5.usdz",
+      "hero_preview_path": "workcells/inline_spectroscopy_m5/preview/hero.jpg",
+      "articulation_preview_path": "workcells/inline_spectroscopy_m5/preview/articulation.jpg"
     },
     {
       "asset_id": "inline_spectroscopy_m5_wide",
       "name": "M5 | Wide-deck inline spectrometers",
-      "category": "analysis",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
+      "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
       "articulated": true,
@@ -2583,17 +2792,19 @@
       "estimated_mass_kg": 102.36,
       "triangles": 315912,
       "isaacsim_verified": true,
-      "usd_path": "assets/inline_spectroscopy_m5_wide/usd/inline_spectroscopy_m5_wide.usda",
-      "urdf_path": "assets/inline_spectroscopy_m5_wide/urdf/inline_spectroscopy_m5_wide.urdf",
-      "glb_path": "assets/inline_spectroscopy_m5_wide/mesh/inline_spectroscopy_m5_wide.glb",
-      "usdz_path": "assets/inline_spectroscopy_m5_wide/mesh/inline_spectroscopy_m5_wide.usdz",
-      "hero_preview_path": "assets/inline_spectroscopy_m5_wide/preview/hero.jpg",
-      "articulation_preview_path": "assets/inline_spectroscopy_m5_wide/preview/articulation.jpg"
+      "usd_path": "workcells/inline_spectroscopy_m5_wide/usd/inline_spectroscopy_m5_wide.usda",
+      "urdf_path": "workcells/inline_spectroscopy_m5_wide/urdf/inline_spectroscopy_m5_wide.urdf",
+      "glb_path": "workcells/inline_spectroscopy_m5_wide/mesh/inline_spectroscopy_m5_wide.glb",
+      "usdz_path": "workcells/inline_spectroscopy_m5_wide/mesh/inline_spectroscopy_m5_wide.usdz",
+      "hero_preview_path": "workcells/inline_spectroscopy_m5_wide/preview/hero.jpg",
+      "articulation_preview_path": "workcells/inline_spectroscopy_m5_wide/preview/articulation.jpg"
     },
     {
       "asset_id": "inspection_lamp_twin_post",
       "name": "Twin-post inspection lamp with three switches",
-      "category": "imaging",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "optical_instrument",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
       "articulated": true,
@@ -2617,6 +2828,8 @@
     {
       "asset_id": "instrument_case_recessed_handles",
       "name": "Instrument case with recessed pulls",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2641,6 +2854,8 @@
     {
       "asset_id": "instrument_curved_hood_shelf",
       "name": "Curved benchtop enclosure with a projecting shelf",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2665,6 +2880,8 @@
     {
       "asset_id": "instrument_tower_three_section",
       "name": "Three-section instrument tower",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2689,7 +2906,9 @@
     {
       "asset_id": "insulated_vessel_hose_insert",
       "name": "Insulated vessel with a lifting glass insert and bail",
-      "category": "storage",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "cold_storage",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
       "articulated": true,
@@ -2713,6 +2932,8 @@
     {
       "asset_id": "insulated_vessel_silver_liner",
       "name": "Open insulated vessel with a silver liner and textured jacket",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -2737,6 +2958,8 @@
     {
       "asset_id": "jacketed_vessel_three_neck",
       "name": "Three-neck jacketed glass vessel",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -2761,6 +2984,8 @@
     {
       "asset_id": "joint_clip_toothed_green",
       "name": "Green double-ring taper joint clip",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -2785,6 +3010,8 @@
     {
       "asset_id": "lab_bench_modular",
       "name": "Modular Chemical-Resistant Laboratory Bench with Overhead Reagent Shelf",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -2809,6 +3036,8 @@
     {
       "asset_id": "lab_cart_stainless",
       "name": "Two-Shelf Stainless Steel Laboratory Cart",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -2833,6 +3062,8 @@
     {
       "asset_id": "lab_fridge_undercounter",
       "name": "Undercounter Laboratory Reagent Refrigerator (Glass Door)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -2857,6 +3088,8 @@
     {
       "asset_id": "lab_glassware_washer_undercounter",
       "name": "Undercounter Glassware Washer with Spindle Racks",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -2881,6 +3114,8 @@
     {
       "asset_id": "lab_jack_scissor",
       "name": "Adjustable Laboratory Scissor Jack",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -2905,6 +3140,8 @@
     {
       "asset_id": "lab_spatula_scoopula",
       "name": "Stainless Steel Double-Ended Laboratory Spatula",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -2929,6 +3166,8 @@
     {
       "asset_id": "lab_spoon_double_ended",
       "name": "Pressed double-ended spoon with a flat strap handle",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "hand_tools",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -2953,6 +3192,8 @@
     {
       "asset_id": "lab_wipes_dispenser_box",
       "name": "Delicate Task Wipe Dispenser Box",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -2977,6 +3218,8 @@
     {
       "asset_id": "laboratory_room_centrifuge",
       "name": "Centrifuge and analyzer room",
+      "asset_type": "scene",
+      "repo_dir": "scenes",
       "category": "laboratory_environment",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -2991,16 +3234,18 @@
       "estimated_mass_kg": 8887.97,
       "triangles": 2893020,
       "isaacsim_verified": true,
-      "usd_path": "assets/laboratory_room_centrifuge/usd/laboratory_room_centrifuge.usda",
-      "urdf_path": "assets/laboratory_room_centrifuge/urdf/laboratory_room_centrifuge.urdf",
-      "glb_path": "assets/laboratory_room_centrifuge/mesh/laboratory_room_centrifuge.glb",
-      "usdz_path": "assets/laboratory_room_centrifuge/mesh/laboratory_room_centrifuge.usdz",
-      "hero_preview_path": "assets/laboratory_room_centrifuge/preview/hero.jpg",
-      "articulation_preview_path": "assets/laboratory_room_centrifuge/preview/articulation.jpg"
+      "usd_path": "scenes/laboratory_room_centrifuge/usd/laboratory_room_centrifuge.usda",
+      "urdf_path": "scenes/laboratory_room_centrifuge/urdf/laboratory_room_centrifuge.urdf",
+      "glb_path": "scenes/laboratory_room_centrifuge/mesh/laboratory_room_centrifuge.glb",
+      "usdz_path": "scenes/laboratory_room_centrifuge/mesh/laboratory_room_centrifuge.usdz",
+      "hero_preview_path": "scenes/laboratory_room_centrifuge/preview/hero.jpg",
+      "articulation_preview_path": "scenes/laboratory_room_centrifuge/preview/articulation.jpg"
     },
     {
       "asset_id": "laboratory_room_island",
       "name": "Island laboratory | Window benches and central wet island",
+      "asset_type": "scene",
+      "repo_dir": "scenes",
       "category": "laboratory_environment",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -3015,16 +3260,18 @@
       "estimated_mass_kg": 8948.284,
       "triangles": 2817202,
       "isaacsim_verified": true,
-      "usd_path": "assets/laboratory_room_island/usd/laboratory_room_island.usda",
-      "urdf_path": "assets/laboratory_room_island/urdf/laboratory_room_island.urdf",
-      "glb_path": "assets/laboratory_room_island/mesh/laboratory_room_island.glb",
-      "usdz_path": "assets/laboratory_room_island/mesh/laboratory_room_island.usdz",
-      "hero_preview_path": "assets/laboratory_room_island/preview/hero.jpg",
-      "articulation_preview_path": "assets/laboratory_room_island/preview/articulation.jpg"
+      "usd_path": "scenes/laboratory_room_island/usd/laboratory_room_island.usda",
+      "urdf_path": "scenes/laboratory_room_island/urdf/laboratory_room_island.urdf",
+      "glb_path": "scenes/laboratory_room_island/mesh/laboratory_room_island.glb",
+      "usdz_path": "scenes/laboratory_room_island/mesh/laboratory_room_island.usdz",
+      "hero_preview_path": "scenes/laboratory_room_island/preview/hero.jpg",
+      "articulation_preview_path": "scenes/laboratory_room_island/preview/articulation.jpg"
     },
     {
       "asset_id": "laboratory_tap_three_outlet",
       "name": "White three-outlet bench tap with green valve grips",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "lab_fixture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -3049,7 +3296,9 @@
     {
       "asset_id": "lattice_frame_wall_mounted",
       "name": "Wall-mounted pale green lattice with two funnel support rings",
-      "category": "support_equipment",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "lab_fixture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
       "articulated": true,
@@ -3073,6 +3322,8 @@
     {
       "asset_id": "liquid_handler_deck_gantry",
       "name": "Automated Benchtop Liquid Handling Workstation",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3097,6 +3348,8 @@
     {
       "asset_id": "liquid_handler_enclosed_compact",
       "name": "Enclosed 11-Deck Benchtop Liquid Handling Robot",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3121,6 +3374,8 @@
     {
       "asset_id": "liquid_handler_enclosed_dual_pipette",
       "name": "Modular High-Throughput Benchtop Liquid Handling Robot",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3145,6 +3400,8 @@
     {
       "asset_id": "liquid_handler_single_bridge",
       "name": "Single-bridge liquid handler with four deck positions",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -3169,6 +3426,8 @@
     {
       "asset_id": "liquid_handler_wide_dual_arm",
       "name": "Large-Deck Automated Liquid Handling Platform",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3193,6 +3452,8 @@
     {
       "asset_id": "liquid_handling_station",
       "name": "3-Axis Liquid Handling Station",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -3217,6 +3478,8 @@
     {
       "asset_id": "magnetic_separation_rack_96",
       "name": "96-Well Ring-Magnet Separation Plate Stand (ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -3241,6 +3504,8 @@
     {
       "asset_id": "magnetic_stir_bar_set",
       "name": "Assorted PTFE Magnetic Stir Bar Set",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -3265,6 +3530,8 @@
     {
       "asset_id": "media_bottle_pet_500ml",
       "name": "500 mL PET Culture Media Bottle",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -3289,6 +3556,8 @@
     {
       "asset_id": "metering_pump_array_m3",
       "name": "M3 | Metering  /  Feed",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -3303,16 +3572,18 @@
       "estimated_mass_kg": 40.395,
       "triangles": 305092,
       "isaacsim_verified": true,
-      "usd_path": "assets/metering_pump_array_m3/usd/metering_pump_array_m3.usda",
-      "urdf_path": "assets/metering_pump_array_m3/urdf/metering_pump_array_m3.urdf",
-      "glb_path": "assets/metering_pump_array_m3/mesh/metering_pump_array_m3.glb",
-      "usdz_path": "assets/metering_pump_array_m3/mesh/metering_pump_array_m3.usdz",
-      "hero_preview_path": "assets/metering_pump_array_m3/preview/hero.jpg",
-      "articulation_preview_path": "assets/metering_pump_array_m3/preview/articulation.jpg"
+      "usd_path": "workcells/metering_pump_array_m3/usd/metering_pump_array_m3.usda",
+      "urdf_path": "workcells/metering_pump_array_m3/urdf/metering_pump_array_m3.urdf",
+      "glb_path": "workcells/metering_pump_array_m3/mesh/metering_pump_array_m3.glb",
+      "usdz_path": "workcells/metering_pump_array_m3/mesh/metering_pump_array_m3.usdz",
+      "hero_preview_path": "workcells/metering_pump_array_m3/preview/hero.jpg",
+      "articulation_preview_path": "workcells/metering_pump_array_m3/preview/articulation.jpg"
     },
     {
       "asset_id": "metering_pump_array_m3_horizontal",
       "name": "M3 | Open Horizontal Metering Pumps",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -3327,16 +3598,18 @@
       "estimated_mass_kg": 18.495,
       "triangles": 342052,
       "isaacsim_verified": true,
-      "usd_path": "assets/metering_pump_array_m3_horizontal/usd/metering_pump_array_m3_horizontal.usda",
-      "urdf_path": "assets/metering_pump_array_m3_horizontal/urdf/metering_pump_array_m3_horizontal.urdf",
-      "glb_path": "assets/metering_pump_array_m3_horizontal/mesh/metering_pump_array_m3_horizontal.glb",
-      "usdz_path": "assets/metering_pump_array_m3_horizontal/mesh/metering_pump_array_m3_horizontal.usdz",
-      "hero_preview_path": "assets/metering_pump_array_m3_horizontal/preview/hero.jpg",
-      "articulation_preview_path": "assets/metering_pump_array_m3_horizontal/preview/articulation.jpg"
+      "usd_path": "workcells/metering_pump_array_m3_horizontal/usd/metering_pump_array_m3_horizontal.usda",
+      "urdf_path": "workcells/metering_pump_array_m3_horizontal/urdf/metering_pump_array_m3_horizontal.urdf",
+      "glb_path": "workcells/metering_pump_array_m3_horizontal/mesh/metering_pump_array_m3_horizontal.glb",
+      "usdz_path": "workcells/metering_pump_array_m3_horizontal/mesh/metering_pump_array_m3_horizontal.usdz",
+      "hero_preview_path": "workcells/metering_pump_array_m3_horizontal/preview/hero.jpg",
+      "articulation_preview_path": "workcells/metering_pump_array_m3_horizontal/preview/articulation.jpg"
     },
     {
       "asset_id": "micro_spatula_teardrop_spoon",
       "name": "Fine steel spatula with a teardrop spoon and flared blade",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "hand_tools",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -3361,6 +3634,8 @@
     {
       "asset_id": "microcentrifuge_benchtop",
       "name": "Ventilated 24-Place Benchtop Microcentrifuge",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -3385,6 +3660,8 @@
     {
       "asset_id": "micropipette_8channel",
       "name": "8-Channel Air-Displacement Micropipette (30-300 uL)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -3409,6 +3686,8 @@
     {
       "asset_id": "micropipette_single_1000ul",
       "name": "Single-Channel Air-Displacement Micropipette (100-1000 uL)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -3433,6 +3712,8 @@
     {
       "asset_id": "microplate_reader_multimode",
       "name": "Multi-Mode Microplate Reader with Motorized Plate Carrier",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3457,6 +3738,8 @@
     {
       "asset_id": "microplate_shaker",
       "name": "4-Place Digital Microplate Shaker",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -3481,6 +3764,8 @@
     {
       "asset_id": "microplate_washer",
       "name": "Automated 96-Well Microplate Washer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3505,6 +3790,8 @@
     {
       "asset_id": "microscope_compound_benchtop",
       "name": "Trinocular Compound Laboratory Microscope",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3529,6 +3816,8 @@
     {
       "asset_id": "microscope_hot_stage_column",
       "name": "Column microscope with hot stage and inclined touch panel",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "optical_instrument",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -3553,6 +3842,8 @@
     {
       "asset_id": "microscope_inverted_fluorescence",
       "name": "Inverted Tissue Culture Microscope",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3577,6 +3868,8 @@
     {
       "asset_id": "microtube_1_5ml",
       "name": "1.5 mL Snap-Cap Polypropylene Microcentrifuge Tube",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -3601,6 +3894,8 @@
     {
       "asset_id": "microtube_domed_cap",
       "name": "Clear conical microtube with domed lid and handwritten patch",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -3625,6 +3920,8 @@
     {
       "asset_id": "mini_centrifuge_personal",
       "name": "Personal Mini Microcentrifuge",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -3649,6 +3946,8 @@
     {
       "asset_id": "moisture_analyzer",
       "name": "Infrared / Halogen Moisture Analyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -3673,6 +3972,8 @@
     {
       "asset_id": "mortar_and_pestle_porcelain",
       "name": "Porcelain Mortar and Pestle Set",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -3697,6 +3998,8 @@
     {
       "asset_id": "nmr_spectrometer_benchtop",
       "name": "Benchtop NMR spectrometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -3721,6 +4024,8 @@
     {
       "asset_id": "orbital_shaker_benchtop",
       "name": "Digital Benchtop Orbital Shaker",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -3745,6 +4050,8 @@
     {
       "asset_id": "outlet_distributor_v3",
       "name": "V3 | Fraction  /  Outlet",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -3759,16 +4066,18 @@
       "estimated_mass_kg": 27.44,
       "triangles": 211286,
       "isaacsim_verified": true,
-      "usd_path": "assets/outlet_distributor_v3/usd/outlet_distributor_v3.usda",
-      "urdf_path": "assets/outlet_distributor_v3/urdf/outlet_distributor_v3.urdf",
-      "glb_path": "assets/outlet_distributor_v3/mesh/outlet_distributor_v3.glb",
-      "usdz_path": "assets/outlet_distributor_v3/mesh/outlet_distributor_v3.usdz",
-      "hero_preview_path": "assets/outlet_distributor_v3/preview/hero.jpg",
-      "articulation_preview_path": "assets/outlet_distributor_v3/preview/articulation.jpg"
+      "usd_path": "workcells/outlet_distributor_v3/usd/outlet_distributor_v3.usda",
+      "urdf_path": "workcells/outlet_distributor_v3/urdf/outlet_distributor_v3.urdf",
+      "glb_path": "workcells/outlet_distributor_v3/mesh/outlet_distributor_v3.glb",
+      "usdz_path": "workcells/outlet_distributor_v3/mesh/outlet_distributor_v3.usdz",
+      "hero_preview_path": "workcells/outlet_distributor_v3/preview/hero.jpg",
+      "articulation_preview_path": "workcells/outlet_distributor_v3/preview/articulation.jpg"
     },
     {
       "asset_id": "pcr_plate_96_skirted",
       "name": "96-Well Full-Skirted PCR Plate (ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -3793,6 +4102,8 @@
     {
       "asset_id": "pcr_thermocycler_96well",
       "name": "96-Well Benchtop PCR Thermal Cycler",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3817,6 +4128,8 @@
     {
       "asset_id": "pcr_thermocycler_touchscreen",
       "name": "Gradient Block PCR Thermal Cycler (Sliding Heated Lid)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -3841,6 +4154,8 @@
     {
       "asset_id": "pcr_tube_strip_8",
       "name": "Eight-Tube PCR Strip with Hinged Caps",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -3865,6 +4180,8 @@
     {
       "asset_id": "pear_flask_100ml",
       "name": "100 mL pear flask on cork ring",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -3889,6 +4206,8 @@
     {
       "asset_id": "pear_flask_100ml_24_40",
       "name": "100 mL pear flask on cork ring with 24/40 socket",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -3913,7 +4232,9 @@
     {
       "asset_id": "pear_flask_200ml_stopper",
       "name": "Pear flask marked 200 mL and 24/40 with a hollow ivory plug",
-      "category": "glassware",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": true,
@@ -3937,6 +4258,8 @@
     {
       "asset_id": "pear_flask_250ml",
       "name": "250 mL pear flask on cork ring with 24/40 socket",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -3961,6 +4284,8 @@
     {
       "asset_id": "pear_flask_25ml",
       "name": "25 mL short pear flask with 24/40 socket",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -3985,6 +4310,8 @@
     {
       "asset_id": "pear_flask_broad_body",
       "name": "Broad pear flask with a short ground socket",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -4009,6 +4336,8 @@
     {
       "asset_id": "peristaltic_pump_benchtop",
       "name": "Benchtop Variable-Speed Peristaltic Pump",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -4033,6 +4362,8 @@
     {
       "asset_id": "peristaltic_pump_dual_head",
       "name": "Dual-head peristaltic pump",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -4057,6 +4388,8 @@
     {
       "asset_id": "petri_dish_90mm",
       "name": "90 mm Polystyrene Petri Dish with Removable Lid (ISO 24998)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -4081,6 +4414,8 @@
     {
       "asset_id": "ph_meter_benchtop",
       "name": "Benchtop Digital pH / Multi-Parameter Meter with Electrode Arm",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -4105,6 +4440,8 @@
     {
       "asset_id": "ph_meter_inline",
       "name": "Inline pH monitor",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -4129,6 +4466,8 @@
     {
       "asset_id": "photochemical_reactor_m4",
       "name": "M4 | Flow  /  Photoreactor",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "reaction",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -4143,16 +4482,18 @@
       "estimated_mass_kg": 60.9,
       "triangles": 355440,
       "isaacsim_verified": true,
-      "usd_path": "assets/photochemical_reactor_m4/usd/photochemical_reactor_m4.usda",
-      "urdf_path": "assets/photochemical_reactor_m4/urdf/photochemical_reactor_m4.urdf",
-      "glb_path": "assets/photochemical_reactor_m4/mesh/photochemical_reactor_m4.glb",
-      "usdz_path": "assets/photochemical_reactor_m4/mesh/photochemical_reactor_m4.usdz",
-      "hero_preview_path": "assets/photochemical_reactor_m4/preview/hero.jpg",
-      "articulation_preview_path": "assets/photochemical_reactor_m4/preview/articulation.jpg"
+      "usd_path": "workcells/photochemical_reactor_m4/usd/photochemical_reactor_m4.usda",
+      "urdf_path": "workcells/photochemical_reactor_m4/urdf/photochemical_reactor_m4.urdf",
+      "glb_path": "workcells/photochemical_reactor_m4/mesh/photochemical_reactor_m4.glb",
+      "usdz_path": "workcells/photochemical_reactor_m4/mesh/photochemical_reactor_m4.usdz",
+      "hero_preview_path": "workcells/photochemical_reactor_m4/preview/hero.jpg",
+      "articulation_preview_path": "workcells/photochemical_reactor_m4/preview/articulation.jpg"
     },
     {
       "asset_id": "photochemical_reactor_m4_stacked",
       "name": "M4 | Open Vertical Photoreactor",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "reaction",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -4167,16 +4508,18 @@
       "estimated_mass_kg": 31.872,
       "triangles": 435708,
       "isaacsim_verified": true,
-      "usd_path": "assets/photochemical_reactor_m4_stacked/usd/photochemical_reactor_m4_stacked.usda",
-      "urdf_path": "assets/photochemical_reactor_m4_stacked/urdf/photochemical_reactor_m4_stacked.urdf",
-      "glb_path": "assets/photochemical_reactor_m4_stacked/mesh/photochemical_reactor_m4_stacked.glb",
-      "usdz_path": "assets/photochemical_reactor_m4_stacked/mesh/photochemical_reactor_m4_stacked.usdz",
-      "hero_preview_path": "assets/photochemical_reactor_m4_stacked/preview/hero.jpg",
-      "articulation_preview_path": "assets/photochemical_reactor_m4_stacked/preview/articulation.jpg"
+      "usd_path": "workcells/photochemical_reactor_m4_stacked/usd/photochemical_reactor_m4_stacked.usda",
+      "urdf_path": "workcells/photochemical_reactor_m4_stacked/urdf/photochemical_reactor_m4_stacked.urdf",
+      "glb_path": "workcells/photochemical_reactor_m4_stacked/mesh/photochemical_reactor_m4_stacked.glb",
+      "usdz_path": "workcells/photochemical_reactor_m4_stacked/mesh/photochemical_reactor_m4_stacked.usdz",
+      "hero_preview_path": "workcells/photochemical_reactor_m4_stacked/preview/hero.jpg",
+      "articulation_preview_path": "workcells/photochemical_reactor_m4_stacked/preview/articulation.jpg"
     },
     {
       "asset_id": "photoreactor_cart_dual_meter",
       "name": "Blue photoreactor cart with dual-meter controller",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "optical_instrument",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -4201,6 +4544,8 @@
     {
       "asset_id": "photoreactor_three_switch",
       "name": "Black photoreactor enclosure with three amber switches",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "optical_instrument",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -4225,6 +4570,8 @@
     {
       "asset_id": "pipette_controller_serological",
       "name": "Motorized Serological Pipette Controller",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -4249,6 +4596,8 @@
     {
       "asset_id": "pipette_stand_carousel",
       "name": "6-Place Rotating Micropipette Carousel Stand",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -4273,6 +4622,8 @@
     {
       "asset_id": "pipetting_robot_three_deck",
       "name": "Automated Benchtop Pipetting Robot (3-Position Deck)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -4297,6 +4648,8 @@
     {
       "asset_id": "plate_hotel_manual_10",
       "name": "Manual Ten-Position Microplate Hotel",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -4321,6 +4674,8 @@
     {
       "asset_id": "plate_hotel_stacker",
       "name": "Automated Microplate Stacker / Plate Hotel",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -4345,6 +4700,8 @@
     {
       "asset_id": "plate_reader_arched_fascia",
       "name": "Benchtop plate reader with arched fascia",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -4369,6 +4726,8 @@
     {
       "asset_id": "plate_sealer_heat",
       "name": "Automated Benchtop Microplate Heat Sealer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -4393,6 +4752,8 @@
     {
       "asset_id": "plate_sealing_roller",
       "name": "Microplate Sealing Film Hand Roller",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -4417,6 +4778,8 @@
     {
       "asset_id": "precision_balance_toploading",
       "name": "Top-Loading Precision Laboratory Balance",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -4441,6 +4804,8 @@
     {
       "asset_id": "qpcr_analyzer_drawer",
       "name": "Drawer-type real-time PCR analyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -4465,6 +4830,8 @@
     {
       "asset_id": "qpcr_system_96well_optical",
       "name": "Real-Time qPCR Optical Detection System",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -4489,6 +4856,8 @@
     {
       "asset_id": "reagent_bottle_gl45_1000ml",
       "name": "1000 mL Amber Borosilicate GL45 Reagent Bottle",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -4513,6 +4882,8 @@
     {
       "asset_id": "reagent_bottle_gl45_100ml",
       "name": "100 mL Borosilicate GL45 Reagent Bottle",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -4537,6 +4908,8 @@
     {
       "asset_id": "reagent_bottle_gl45_500ml",
       "name": "500 mL Borosilicate GL45 Reagent Bottle with Screw Cap (ISO 4796-1)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -4561,6 +4934,8 @@
     {
       "asset_id": "reagent_bottle_open_500ml",
       "name": "Open 500 mL glass reagent bottle",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -4585,6 +4960,8 @@
     {
       "asset_id": "reagent_bottle_square_red_cap",
       "name": "Square polymer reagent bottle with red cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -4609,6 +4986,8 @@
     {
       "asset_id": "reagent_reservoir_100ml",
       "name": "Multichannel V-Bottom Reagent Reservoir (100 mL, ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -4633,6 +5012,8 @@
     {
       "asset_id": "recirculating_chiller_louvered",
       "name": "Recirculating chiller with louvered cabinet",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -4657,6 +5038,8 @@
     {
       "asset_id": "refractometer_benchtop",
       "name": "Digital Benchtop Abbe / Optical Refractometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -4681,6 +5064,8 @@
     {
       "asset_id": "refrigerator_side_by_side_dark",
       "name": "Graphite side-by-side laboratory refrigerator",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -4705,6 +5090,8 @@
     {
       "asset_id": "refrigerator_upright_blue_header",
       "name": "Upright laboratory refrigerator with blue header",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -4729,6 +5116,8 @@
     {
       "asset_id": "refrigerator_upright_solid_door",
       "name": "Upright laboratory refrigerator with touch display and solid locking door",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -4753,6 +5142,8 @@
     {
       "asset_id": "reservoir_bottle_dual_port",
       "name": "Glass reservoir with dual-port blue cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -4777,6 +5168,8 @@
     {
       "asset_id": "retort_ring_stand_clamp",
       "name": "Laboratory Retort Ring Stand with Adjustable Bosshead & 3-Prong Clamp",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -4801,6 +5194,8 @@
     {
       "asset_id": "retort_stand_three_prong",
       "name": "Retort stand with three-prong clamp",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -4825,6 +5220,8 @@
     {
       "asset_id": "robot_arm_six_axis_gripper",
       "name": "Six-axis collaborative arm with parallel jaws",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -4849,6 +5246,8 @@
     {
       "asset_id": "rocking_shaker_platform",
       "name": "Benchtop See-Saw Platform Rocker",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -4873,6 +5272,8 @@
     {
       "asset_id": "rotary_evaporator_diagonal_condenser",
       "name": "Benchtop Rotary Evaporator with Heating Bath and Glass Condenser",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -4897,6 +5298,8 @@
     {
       "asset_id": "rotary_evaporator_vertical_coil",
       "name": "Rotary evaporator with vertical coil and split base",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -4921,6 +5324,8 @@
     {
       "asset_id": "round_bottom_flask_250ml",
       "name": "250 mL Ground-Joint Round-Bottom Flask (24/29, ISO 1773)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -4945,7 +5350,9 @@
     {
       "asset_id": "round_bottom_flask_500ml",
       "name": "Round-bottom flask with a 24/40 socket (500 mL)",
-      "category": "glassware",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": false,
@@ -4969,6 +5376,8 @@
     {
       "asset_id": "round_bottom_flask_50ml",
       "name": "50 mL round-bottom flask on cork ring with 19/22 socket",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -4993,6 +5402,8 @@
     {
       "asset_id": "rubber_bulb_tapered",
       "name": "Orange rubber suction bulb with tapered tip",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5017,6 +5428,8 @@
     {
       "asset_id": "safety_cabinet_ducted_dual_lock",
       "name": "Vented yellow cabinet with twin locks",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -5041,6 +5454,8 @@
     {
       "asset_id": "sample_tube_glass_orange_cap",
       "name": "Slender round-ended sample tube with orange push cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5065,6 +5480,8 @@
     {
       "asset_id": "scintillation_vial_20ml",
       "name": "20 mL Borosilicate Glass Sample Vial with Cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5089,6 +5506,8 @@
     {
       "asset_id": "screw_cap_centrifuge_bottle",
       "name": "Screw-Cap Centrifuge Bottle",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5113,6 +5532,8 @@
     {
       "asset_id": "screw_cap_tube_15ml",
       "name": "15 mL round-ended glass tube with white screw plug",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5137,6 +5558,8 @@
     {
       "asset_id": "sealing_film_dispenser",
       "name": "Laboratory Sealing Film Dispenser",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -5161,6 +5584,8 @@
     {
       "asset_id": "separatory_funnel_250ml",
       "name": "Two-Hundred-Fifty-Milliliter Separatory Funnel",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5185,6 +5610,8 @@
     {
       "asset_id": "separatory_funnel_50ml_ptfe",
       "name": "50 mL pear separatory funnel with red transverse lever",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5209,6 +5636,8 @@
     {
       "asset_id": "separatory_funnel_supported",
       "name": "Supported pear-shaped separatory funnel",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -5233,6 +5662,8 @@
     {
       "asset_id": "sharps_container_red",
       "name": "Red Laboratory Sharps Container",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "containment_furniture",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5257,6 +5688,8 @@
     {
       "asset_id": "sidearm_funnel_flared",
       "name": "Flared glass sidearm funnel",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5281,6 +5714,8 @@
     {
       "asset_id": "sidearm_tube_25ml",
       "name": "25 mL round-ended sidearm tube with glass stopcock",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5305,6 +5740,8 @@
     {
       "asset_id": "solvent_station_five_position",
       "name": "Five-position solvent station with glass receivers",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "lab_fixture",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -5329,6 +5766,8 @@
     {
       "asset_id": "spatula_round_spoon_short",
       "name": "Short round shank spatula with spoon and chisel",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "hand_tools",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5353,6 +5792,8 @@
     {
       "asset_id": "stamp_rectangular_clear_knob",
       "name": "Rectangular hand stamp with faceted clear grip",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "hand_tools",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5377,6 +5818,8 @@
     {
       "asset_id": "stir_bar_oval_flat_tips",
       "name": "Oval stir bar with flat tips",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5401,6 +5844,8 @@
     {
       "asset_id": "stirring_rod_glass",
       "name": "Solid glass stirring rod with two polished ends",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5425,7 +5870,9 @@
     {
       "asset_id": "stopcock_adapter_29_42",
       "name": "Glass stopcock adapter with 29/42 cone",
-      "category": "glassware",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": true,
@@ -5449,6 +5896,8 @@
     {
       "asset_id": "stopcock_plug_red_crossbar",
       "name": "Loose white stopcock plug with red crossbar",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5473,6 +5922,8 @@
     {
       "asset_id": "stopper_stepped_double_cup",
       "name": "Ivory stepped plug with opposing cup recesses",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5497,6 +5948,8 @@
     {
       "asset_id": "storage_drum_clamp_lid",
       "name": "Blue storage drum with pale retaining band",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5521,6 +5974,8 @@
     {
       "asset_id": "syringe_luer_10ml",
       "name": "10 mL Disposable Luer-Lock Syringe (ISO 7886-1)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5545,6 +6000,8 @@
     {
       "asset_id": "syringe_pump_benchtop",
       "name": "Dual-Channel Benchtop Syringe Pump",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -5569,6 +6026,8 @@
     {
       "asset_id": "teach_pendant_handheld",
       "name": "Handheld robot teach pendant",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -5593,7 +6052,9 @@
     {
       "asset_id": "test_tube_glass_round_end",
       "name": "Clear test tube with a rounded closed end and plain rim",
-      "category": "glassware",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
       "articulated": false,
@@ -5617,6 +6078,8 @@
     {
       "asset_id": "thermal_cabinet_ivory_side_control",
       "name": "Ivory thermal cabinet with side controller",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -5641,6 +6104,8 @@
     {
       "asset_id": "thermal_chamber_shield_window",
       "name": "Blue thermal chamber with a shield-shaped window",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "complex_instrument",
       "source_type": "real_capture",
@@ -5665,6 +6130,8 @@
     {
       "asset_id": "thermohygrometer_dual_dial",
       "name": "Dual-dial analog thermohygrometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -5689,6 +6156,8 @@
     {
       "asset_id": "thermomixer_dry_bath",
       "name": "Benchtop Heated/Cooled Thermomixer Dry-Bath Shaker",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -5713,6 +6182,8 @@
     {
       "asset_id": "tip_rack_96_1000ul",
       "name": "96-Tip Hinged Pipette Tip Rack (1000 uL, ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5737,6 +6208,8 @@
     {
       "asset_id": "tip_rack_96_200ul",
       "name": "96-Tip Hinged Pipette Tip Rack (200 uL, ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5761,6 +6234,8 @@
     {
       "asset_id": "tissue_culture_flask_vent",
       "name": "Vented T-75 Tissue Culture Flask",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5785,6 +6260,8 @@
     {
       "asset_id": "transilluminator_uv",
       "name": "Benchtop UV/Blue-Light Gel Transilluminator",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -5809,6 +6286,8 @@
     {
       "asset_id": "tube_rack_conical_15_50ml",
       "name": "Benchtop Conical Tube Rack (15 mL & 50 mL)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5833,6 +6312,8 @@
     {
       "asset_id": "tube_rack_eight_position",
       "name": "Eight-place clear rack with seven capped tubes",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5857,6 +6338,8 @@
     {
       "asset_id": "tube_rack_micro_24",
       "name": "24-Place Microcentrifuge Tube Rack (1.5/2.0 mL)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -5881,6 +6364,8 @@
     {
       "asset_id": "tube_rack_steel_four_column",
       "name": "Steel test tube rack with hand slots and a four-by-ten grid",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -5905,6 +6390,8 @@
     {
       "asset_id": "tube_recapper_96_fullrack",
       "name": "96-Place Full-Rack Screw-Cap Recapping Station",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "automation_peripheral",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -5929,6 +6416,8 @@
     {
       "asset_id": "tube_rotator_mixer",
       "name": "Benchtop Overhead Tube Rotator Mixer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -5953,6 +6442,8 @@
     {
       "asset_id": "ult_freezer_upright",
       "name": "Upright -80C Ultra-Low Temperature Freezer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -5977,6 +6468,8 @@
     {
       "asset_id": "ultra_low_freezer_upright_700l",
       "name": "Upright Ultra-Low-Temperature Freezer 729 L",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "cold_storage",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -6001,6 +6494,8 @@
     {
       "asset_id": "ultrasonic_bath_sonicator",
       "name": "Benchtop Ultrasonic Cleaner / Sonicator Bath",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -6025,6 +6520,8 @@
     {
       "asset_id": "urine_cup_60ml",
       "name": "60 mL Specimen Collection Cup",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6049,6 +6546,8 @@
     {
       "asset_id": "uv_lamp_handheld_dual_switch",
       "name": "Handheld inspection lamp with two red rockers",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "optical_instrument",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -6073,6 +6572,8 @@
     {
       "asset_id": "uv_vis_spectrophotometer_cuvette",
       "name": "Benchtop Cuvette UV-Vis Spectrophotometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -6097,6 +6598,8 @@
     {
       "asset_id": "uv_vis_spectrophotometer_microvolume",
       "name": "Microvolume and Cuvette UV-Vis Pedestal Spectrophotometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "analytical",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -6121,6 +6624,8 @@
     {
       "asset_id": "vacuum_filtration_manifold",
       "name": "Three-Place Vacuum Filtration Manifold",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -6145,6 +6650,8 @@
     {
       "asset_id": "vacuum_pump_diaphragm",
       "name": "Laboratory Benchtop Vacuum Pump",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -6169,6 +6676,8 @@
     {
       "asset_id": "vacuum_pump_horizontal_finned",
       "name": "Horizontal vacuum pump with finned case and twin clamped ports",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "vacuum",
       "complexity": "simple_instrument",
       "source_type": "real_capture",
@@ -6193,6 +6702,8 @@
     {
       "asset_id": "vial_clear_ribbed_black_cap",
       "name": "Clear sample vial with ribbed black closure",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -6217,6 +6728,8 @@
     {
       "asset_id": "vial_crimper_20mm",
       "name": "20 mm Manual Vial Crimping Tool",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "simple_instrument",
       "source_type": "engineering_standard",
@@ -6241,6 +6754,8 @@
     {
       "asset_id": "vial_glass_adapter_24_40",
       "name": "Glass vial with a 24/40 adapter and hollow plug",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -6265,6 +6780,8 @@
     {
       "asset_id": "vial_red_collar_glass_stop",
       "name": "Small glass jar with red band and raised stopper",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -6289,6 +6806,8 @@
     {
       "asset_id": "vial_transfer_bridge",
       "name": "TR | Sealed Vial Bridge",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "sample_preparation",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -6303,16 +6822,18 @@
       "estimated_mass_kg": 24.124,
       "triangles": 66072,
       "isaacsim_verified": true,
-      "usd_path": "assets/vial_transfer_bridge/usd/vial_transfer_bridge.usda",
-      "urdf_path": "assets/vial_transfer_bridge/urdf/vial_transfer_bridge.urdf",
-      "glb_path": "assets/vial_transfer_bridge/mesh/vial_transfer_bridge.glb",
-      "usdz_path": "assets/vial_transfer_bridge/mesh/vial_transfer_bridge.usdz",
-      "hero_preview_path": "assets/vial_transfer_bridge/preview/hero.jpg",
-      "articulation_preview_path": "assets/vial_transfer_bridge/preview/articulation.jpg"
+      "usd_path": "workcells/vial_transfer_bridge/usd/vial_transfer_bridge.usda",
+      "urdf_path": "workcells/vial_transfer_bridge/urdf/vial_transfer_bridge.urdf",
+      "glb_path": "workcells/vial_transfer_bridge/mesh/vial_transfer_bridge.glb",
+      "usdz_path": "workcells/vial_transfer_bridge/mesh/vial_transfer_bridge.usdz",
+      "hero_preview_path": "workcells/vial_transfer_bridge/preview/hero.jpg",
+      "articulation_preview_path": "workcells/vial_transfer_bridge/preview/articulation.jpg"
     },
     {
       "asset_id": "vial_transfer_bridge_stepped",
       "name": "TR | Bench Mounted Vial Bridge",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "sample_preparation",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -6327,16 +6848,18 @@
       "estimated_mass_kg": 24.124,
       "triangles": 69436,
       "isaacsim_verified": true,
-      "usd_path": "assets/vial_transfer_bridge_stepped/usd/vial_transfer_bridge_stepped.usda",
-      "urdf_path": "assets/vial_transfer_bridge_stepped/urdf/vial_transfer_bridge_stepped.urdf",
-      "glb_path": "assets/vial_transfer_bridge_stepped/mesh/vial_transfer_bridge_stepped.glb",
-      "usdz_path": "assets/vial_transfer_bridge_stepped/mesh/vial_transfer_bridge_stepped.usdz",
-      "hero_preview_path": "assets/vial_transfer_bridge_stepped/preview/hero.jpg",
-      "articulation_preview_path": "assets/vial_transfer_bridge_stepped/preview/articulation.jpg"
+      "usd_path": "workcells/vial_transfer_bridge_stepped/usd/vial_transfer_bridge_stepped.usda",
+      "urdf_path": "workcells/vial_transfer_bridge_stepped/urdf/vial_transfer_bridge_stepped.urdf",
+      "glb_path": "workcells/vial_transfer_bridge_stepped/mesh/vial_transfer_bridge_stepped.glb",
+      "usdz_path": "workcells/vial_transfer_bridge_stepped/mesh/vial_transfer_bridge_stepped.usdz",
+      "hero_preview_path": "workcells/vial_transfer_bridge_stepped/preview/hero.jpg",
+      "articulation_preview_path": "workcells/vial_transfer_bridge_stepped/preview/articulation.jpg"
     },
     {
       "asset_id": "vial_wrap_label_blue_cap",
       "name": "Clear vial with a bordered wrap label and a blue open cap",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -6361,6 +6884,8 @@
     {
       "asset_id": "volumetric_flask_100ml",
       "name": "100 mL Class A Volumetric Flask with Stopper (ISO 1042)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6385,6 +6910,8 @@
     {
       "asset_id": "vortex_mixer_benchtop",
       "name": "Benchtop Variable-Speed Vortex Mixer",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "centrifugation",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -6409,6 +6936,8 @@
     {
       "asset_id": "wash_bottle_ldpe_500ml",
       "name": "500 mL LDPE Squeeze Wash Bottle with Curved Nozzle",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6433,6 +6962,8 @@
     {
       "asset_id": "wash_bottle_wide_red_spout",
       "name": "Wide-neck wash bottle with red curved spout and handwritten label",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "real_capture",
@@ -6457,6 +6988,8 @@
     {
       "asset_id": "waste_receiver_undercounter",
       "name": "Undercounter waste receiver with inspection door",
+      "asset_type": "workcell",
+      "repo_dir": "workcells",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "concept_design",
@@ -6471,16 +7004,18 @@
       "estimated_mass_kg": 5.82,
       "triangles": 76726,
       "isaacsim_verified": true,
-      "usd_path": "assets/waste_receiver_undercounter/usd/waste_receiver_undercounter.usda",
-      "urdf_path": "assets/waste_receiver_undercounter/urdf/waste_receiver_undercounter.urdf",
-      "glb_path": "assets/waste_receiver_undercounter/mesh/waste_receiver_undercounter.glb",
-      "usdz_path": "assets/waste_receiver_undercounter/mesh/waste_receiver_undercounter.usdz",
-      "hero_preview_path": "assets/waste_receiver_undercounter/preview/hero.jpg",
-      "articulation_preview_path": "assets/waste_receiver_undercounter/preview/articulation.jpg"
+      "usd_path": "workcells/waste_receiver_undercounter/usd/waste_receiver_undercounter.usda",
+      "urdf_path": "workcells/waste_receiver_undercounter/urdf/waste_receiver_undercounter.urdf",
+      "glb_path": "workcells/waste_receiver_undercounter/mesh/waste_receiver_undercounter.glb",
+      "usdz_path": "workcells/waste_receiver_undercounter/mesh/waste_receiver_undercounter.usdz",
+      "hero_preview_path": "workcells/waste_receiver_undercounter/preview/hero.jpg",
+      "articulation_preview_path": "workcells/waste_receiver_undercounter/preview/articulation.jpg"
     },
     {
       "asset_id": "water_bath_benchtop",
       "name": "Stainless Steel Digital Laboratory Water Bath",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "thermal_control",
       "complexity": "simple_instrument",
       "source_type": "online_video",
@@ -6505,6 +7040,8 @@
     {
       "asset_id": "water_purification_ultrapure",
       "name": "Ultrapure Water Purification Dispenser System",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "online_video",
@@ -6529,6 +7066,8 @@
     {
       "asset_id": "weighing_boat_medium",
       "name": "Antistatic Polystyrene Diamond Weighing Boat (Medium)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "weighing_prep",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6553,6 +7092,8 @@
     {
       "asset_id": "wellplate_24",
       "name": "24-Well Cell Culture Microplate (ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6577,6 +7118,8 @@
     {
       "asset_id": "wellplate_384",
       "name": "384-Well Low-Profile Assay Microplate (ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6601,6 +7144,8 @@
     {
       "asset_id": "wellplate_6",
       "name": "Six-Well Cell Culture Plate",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6625,6 +7170,8 @@
     {
       "asset_id": "wellplate_96",
       "name": "Standard 96-Well Flat-Bottom Microplate (ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6649,6 +7196,8 @@
     {
       "asset_id": "wellplate_96_deep",
       "name": "96-Well Deep-Well Storage Plate (2.0 mL, ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6673,6 +7222,8 @@
     {
       "asset_id": "wellplate_96_lid",
       "name": "96-Well Microplate Clear Polystyrene Lid (ANSI/SLAS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "labware",
       "complexity": "consumable",
       "source_type": "engineering_standard",
@@ -6697,6 +7248,8 @@
     {
       "asset_id": "workstation_tinted_lift_sash",
       "name": "Enclosed gantry workstation with tinted lift sash",
+      "asset_type": "object",
+      "repo_dir": "assets",
       "category": "liquid_handling",
       "complexity": "complex_instrument",
       "source_type": "real_capture",

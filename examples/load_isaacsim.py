@@ -23,9 +23,10 @@ def parse_args() -> argparse.Namespace:
 
 
 def ensure_usda(root: Path, asset_id: str) -> Path:
-    usda = root / "assets" / asset_id / "usd" / f"{asset_id}.usda"
-    if usda.is_file():
-        return usda
+    for subdir in ("assets", "workcells", "scenes"):
+        cand = root / subdir / asset_id / "usd" / f"{asset_id}.usda"
+        if cand.is_file():
+            return cand
     from huggingface_hub import snapshot_download
 
     root.mkdir(parents=True, exist_ok=True)
@@ -33,11 +34,20 @@ def ensure_usda(root: Path, asset_id: str) -> Path:
         repo_id="ScienceOL/LabReplica",
         repo_type="dataset",
         local_dir=str(root),
-        allow_patterns=[f"assets/{asset_id}/usd/**", f"assets/{asset_id}/asset.json"],
+        allow_patterns=[
+            f"assets/{asset_id}/usd/**",
+            f"assets/{asset_id}/asset.json",
+            f"workcells/{asset_id}/usd/**",
+            f"workcells/{asset_id}/asset.json",
+            f"scenes/{asset_id}/usd/**",
+            f"scenes/{asset_id}/asset.json",
+        ],
     )
-    if not usda.is_file():
-        raise FileNotFoundError(f"Could not locate {usda}")
-    return usda
+    for subdir in ("assets", "workcells", "scenes"):
+        cand = root / subdir / asset_id / "usd" / f"{asset_id}.usda"
+        if cand.is_file():
+            return cand
+    raise FileNotFoundError(f"Could not locate USD for '{asset_id}' under {root}/{{assets,workcells,scenes}}")
 
 
 def main() -> int:
