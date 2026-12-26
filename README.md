@@ -12,9 +12,9 @@
     <img src="https://img.shields.io/badge/🤗%20Hugging%20Face-ScienceOL%2FLabReplica-FFD21E?style=flat-square" alt="Hugging Face Dataset" />
   </a>
   <a href="https://github.com/ScienceOL/LabReplica/releases/tag/v0.1">
-    <img src="https://img.shields.io/badge/Release-v0.1.4%20(309%20Assets)-2563EB?style=flat-square" alt="Release v0.1" />
+    <img src="https://img.shields.io/badge/Release-v0.1.5%20(343%20Assets)-2563EB?style=flat-square" alt="Release v0.1" />
   </a>
-  <img src="https://img.shields.io/badge/Isaac%20Sim%206.0-309%2F309%20PASS-16A34A?style=flat-square" alt="Isaac Sim 6.0 Verified" />
+  <img src="https://img.shields.io/badge/Isaac%20Sim%206.0-343%2F343%20PASS-16A34A?style=flat-square" alt="Isaac Sim 6.0 Verified" />
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/Assets-CC%20BY%204.0-6B7280?style=flat-square" alt="CC BY 4.0" />
   </a>
@@ -33,8 +33,8 @@
 
 ## Highlights
 
-- **309 Physics-Verified Assets**: Every asset passes geometry, real-world metric scale, ground-contact, kinematic-tree, and **NVIDIA Isaac Sim 6.0 PhysX** rest-stability & active joint-tracking checks (`309/309 PASS`).
-- **Rich Articulation**: **243 articulated assets** spanning **1306 degrees of freedom** (XYZ gantries, hinged lids, sliding draft shields & sashes, drawers, doors, plungers, rotors, valves, screw caps) — **181 fixed-base** instruments and **128 graspable** tools & labware across **16 laboratory categories**.
+- **343 Physics-Verified Assets**: Every asset passes geometry, real-world metric scale, ground-contact, kinematic-tree, and **NVIDIA Isaac Sim 6.0 PhysX** rest-stability & active joint-tracking checks (`343/343 PASS`).
+- **Rich Articulation**: **277 articulated assets** spanning **1583 degrees of freedom** (XYZ gantries, hinged lids, sliding draft shields & sashes, drawers, doors, plungers, rotors, valves, screw caps) — **209 fixed-base** instruments and **134 graspable** tools & labware across **16 laboratory categories**.
 - **Multi-Format & Ready to Simulate**: Native Isaac Sim **USDA + USDC** (`ArticulationRoot`, `RigidBody`, per-object `ConvexHull` collisions, `PhysicsDrive`), **URDF**, **GLB**, **USDZ**, plus structured metadata (`asset.json`, `verify.json`) and studio previews.
 - **Unified Conventions**: Right-handed, **Z-up**, metric units (`1 unit = 1 m`), resting on `z = 0`, front facing `-Y`.
 
@@ -43,12 +43,12 @@
 | Source Type | Complex Instrument | Simple Instrument | Consumable | Total |
 | :--- | :---: | :---: | :---: | :---: |
 | Real-World Capture (`real_capture`) | 39 | 27 | 60 | **126** |
-| Online Video (`online_video`) | 54 | 40 | 3 | **97** |
+| Online Video (`online_video`) | 70 | 53 | 8 | **131** |
 | Engineering Standard (`engineering_standard`) | 0 | 21 | 51 | **72** |
 | Concept Design (`concept_design`) | 14 | 0 | 0 | **14** |
-| **Total** | **107** | **88** | **114** | **309** |
+| **Total** | **123** | **101** | **119** | **343** |
 
-Browse all 309 assets in **[`ASSETS.md`](ASSETS.md)**, inspect [`catalog.json`](catalog.json), or explore interactively in the **[Hugging Face Dataset Viewer](https://huggingface.co/datasets/ScienceOL/LabReplica)**.
+Browse all 343 assets in **[`ASSETS.md`](ASSETS.md)**, inspect [`catalog.json`](catalog.json), or explore interactively in the **[Hugging Face Dataset Viewer](https://huggingface.co/datasets/ScienceOL/LabReplica)**.
 
 ---
 
@@ -138,7 +138,7 @@ ScienceOL/LabReplica/
 
 ## Releases & Roadmap
 
-- **Latest (`main` / `v0.1.4`)**: 309 verified assets (243 articulated, 1306 DoF; 309/309 NVIDIA Isaac Sim 6.0 PASS).
+- **Latest (`main` / `v0.1.5`)**: 343 verified assets (277 articulated, 1583 DoF; 343/343 NVIDIA Isaac Sim 6.0 PASS).
 - **`v0.1` (Initial Release)**: 234 verified assets (176 articulated, 723 DoF; 234/234 NVIDIA Isaac Sim 6.0 PASS).
 - **Ongoing Drops (`v0.2+`)**: New verified laboratory instruments, workcells, and consumables are published continuously on Hugging Face `main` and tagged at milestones.
 
