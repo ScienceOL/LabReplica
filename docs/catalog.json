@@ -1,46 +1,46 @@
 {
   "name": "LabReplica",
-  "version": "0.1.5",
+  "version": "0.2.0",
   "license": "CC-BY-4.0",
-  "total_assets": 343,
-  "articulated_assets": 277,
-  "total_dof": 1583,
-  "fixed_base_assets": 209,
-  "graspable_assets": 134,
-  "isaacsim_verified_assets": 343,
+  "total_assets": 401,
+  "articulated_assets": 335,
+  "total_dof": 2218,
+  "fixed_base_assets": 264,
+  "graspable_assets": 137,
+  "isaacsim_verified_assets": 401,
   "by_asset_type": {
-    "object": 327,
+    "object": 385,
     "scene": 2,
     "workcell": 14
   },
   "by_source_type": {
     "concept_design": 14,
     "engineering_standard": 72,
-    "online_video": 131,
+    "online_video": 189,
     "real_capture": 126
   },
   "by_complexity": {
-    "complex_instrument": 123,
+    "complex_instrument": 159,
     "consumable": 119,
-    "simple_instrument": 101
+    "simple_instrument": 123
   },
   "by_category": {
-    "analytical": 39,
-    "automation_peripheral": 17,
-    "centrifugation": 14,
-    "cold_storage": 10,
-    "containment_furniture": 16,
-    "hand_tools": 17,
-    "lab_fixture": 10,
+    "analytical": 54,
+    "automation_peripheral": 20,
+    "centrifugation": 16,
+    "cold_storage": 12,
+    "containment_furniture": 19,
+    "hand_tools": 18,
+    "lab_fixture": 13,
     "laboratory_environment": 2,
     "labware": 99,
-    "liquid_handling": 31,
-    "optical_instrument": 13,
-    "reaction": 9,
-    "sample_preparation": 18,
-    "thermal_control": 30,
-    "vacuum": 6,
-    "weighing_prep": 12
+    "liquid_handling": 32,
+    "optical_instrument": 19,
+    "reaction": 14,
+    "sample_preparation": 22,
+    "thermal_control": 35,
+    "vacuum": 11,
+    "weighing_prep": 15
   },
   "assets": [
     {
@@ -174,6 +174,58 @@
       "articulation_preview_path": "assets/automated_decapper/preview/articulation.jpg"
     },
     {
+      "asset_id": "automated_powder_dispenser",
+      "name": "Automated Gravimetric Powder Dispenser",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "automation_peripheral",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 11,
+      "dimensions_mm": [
+        216.6,
+        509.4,
+        463.5
+      ],
+      "estimated_mass_kg": 12.5,
+      "triangles": 114432,
+      "isaacsim_verified": true,
+      "usd_path": "assets/automated_powder_dispenser/usd/automated_powder_dispenser.usda",
+      "urdf_path": "assets/automated_powder_dispenser/urdf/automated_powder_dispenser.urdf",
+      "glb_path": "assets/automated_powder_dispenser/mesh/automated_powder_dispenser.glb",
+      "usdz_path": "assets/automated_powder_dispenser/mesh/automated_powder_dispenser.usdz",
+      "hero_preview_path": "assets/automated_powder_dispenser/preview/hero.jpg",
+      "articulation_preview_path": "assets/automated_powder_dispenser/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "automated_slide_coverslipper",
+      "name": "Benchtop Automated Histology Slide Coverslipper",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 22,
+      "dimensions_mm": [
+        421.7,
+        554.5,
+        535.0
+      ],
+      "estimated_mass_kg": 48.0,
+      "triangles": 54848,
+      "isaacsim_verified": true,
+      "usd_path": "assets/automated_slide_coverslipper/usd/automated_slide_coverslipper.usda",
+      "urdf_path": "assets/automated_slide_coverslipper/urdf/automated_slide_coverslipper.urdf",
+      "glb_path": "assets/automated_slide_coverslipper/mesh/automated_slide_coverslipper.glb",
+      "usdz_path": "assets/automated_slide_coverslipper/mesh/automated_slide_coverslipper.usdz",
+      "hero_preview_path": "assets/automated_slide_coverslipper/preview/hero.jpg",
+      "articulation_preview_path": "assets/automated_slide_coverslipper/preview/articulation.jpg"
+    },
+    {
       "asset_id": "automatic_titrator_benchtop",
       "name": "Benchtop Automatic Potentiometric Titrator",
       "asset_type": "object",
@@ -224,6 +276,32 @@
       "usdz_path": "assets/barcode_scanner_benchtop/mesh/barcode_scanner_benchtop.usdz",
       "hero_preview_path": "assets/barcode_scanner_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/barcode_scanner_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "barcode_scanner_handheld",
+      "name": "Cordless Handheld Laboratory Barcode Scanner with Cradle",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "automation_peripheral",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 3,
+      "dimensions_mm": [
+        84.0,
+        149.5,
+        176.5
+      ],
+      "estimated_mass_kg": 0.605,
+      "triangles": 40378,
+      "isaacsim_verified": true,
+      "usd_path": "assets/barcode_scanner_handheld/usd/barcode_scanner_handheld.usda",
+      "urdf_path": "assets/barcode_scanner_handheld/urdf/barcode_scanner_handheld.urdf",
+      "glb_path": "assets/barcode_scanner_handheld/mesh/barcode_scanner_handheld.glb",
+      "usdz_path": "assets/barcode_scanner_handheld/mesh/barcode_scanner_handheld.usdz",
+      "hero_preview_path": "assets/barcode_scanner_handheld/preview/hero.jpg",
+      "articulation_preview_path": "assets/barcode_scanner_handheld/preview/articulation.jpg"
     },
     {
       "asset_id": "bath_cabinet_top_access",
@@ -434,6 +512,32 @@
       "articulation_preview_path": "assets/bench_scale_square_pan/preview/articulation.jpg"
     },
     {
+      "asset_id": "benchtop_dna_sequencer",
+      "name": "Benchtop Next-Generation DNA Sequencer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 11,
+      "dimensions_mm": [
+        686.0,
+        565.0,
+        523.0
+      ],
+      "estimated_mass_kg": 57.2,
+      "triangles": 104852,
+      "isaacsim_verified": true,
+      "usd_path": "assets/benchtop_dna_sequencer/usd/benchtop_dna_sequencer.usda",
+      "urdf_path": "assets/benchtop_dna_sequencer/urdf/benchtop_dna_sequencer.urdf",
+      "glb_path": "assets/benchtop_dna_sequencer/mesh/benchtop_dna_sequencer.glb",
+      "usdz_path": "assets/benchtop_dna_sequencer/mesh/benchtop_dna_sequencer.usdz",
+      "hero_preview_path": "assets/benchtop_dna_sequencer/preview/hero.jpg",
+      "articulation_preview_path": "assets/benchtop_dna_sequencer/preview/articulation.jpg"
+    },
+    {
       "asset_id": "benchtop_sem_microscope",
       "name": "Benchtop Scanning Electron Microscope (SEM)",
       "asset_type": "object",
@@ -486,6 +590,32 @@
       "articulation_preview_path": "assets/benchtop_xrd_diffractometer/preview/articulation.jpg"
     },
     {
+      "asset_id": "bet_surface_area_analyzer",
+      "name": "BET Surface Area and Porosity Analyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 8,
+      "dimensions_mm": [
+        394.2,
+        426.2,
+        760.0
+      ],
+      "estimated_mass_kg": 35.0,
+      "triangles": 114960,
+      "isaacsim_verified": true,
+      "usd_path": "assets/bet_surface_area_analyzer/usd/bet_surface_area_analyzer.usda",
+      "urdf_path": "assets/bet_surface_area_analyzer/urdf/bet_surface_area_analyzer.urdf",
+      "glb_path": "assets/bet_surface_area_analyzer/mesh/bet_surface_area_analyzer.glb",
+      "usdz_path": "assets/bet_surface_area_analyzer/mesh/bet_surface_area_analyzer.usdz",
+      "hero_preview_path": "assets/bet_surface_area_analyzer/preview/hero.jpg",
+      "articulation_preview_path": "assets/bet_surface_area_analyzer/preview/articulation.jpg"
+    },
+    {
       "asset_id": "biohazard_waste_bin",
       "name": "Pedal Biohazard Waste Container",
       "asset_type": "object",
@@ -510,6 +640,32 @@
       "usdz_path": "assets/biohazard_waste_bin/mesh/biohazard_waste_bin.usdz",
       "hero_preview_path": "assets/biohazard_waste_bin/preview/hero.jpg",
       "articulation_preview_path": "assets/biohazard_waste_bin/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "biolayer_interferometer_benchtop",
+      "name": "Benchtop Bio-Layer Interferometry (BLI) Detection System",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "optical_instrument",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        456.0,
+        512.5,
+        455.0
+      ],
+      "estimated_mass_kg": 32.0,
+      "triangles": 138264,
+      "isaacsim_verified": true,
+      "usd_path": "assets/biolayer_interferometer_benchtop/usd/biolayer_interferometer_benchtop.usda",
+      "urdf_path": "assets/biolayer_interferometer_benchtop/urdf/biolayer_interferometer_benchtop.urdf",
+      "glb_path": "assets/biolayer_interferometer_benchtop/mesh/biolayer_interferometer_benchtop.glb",
+      "usdz_path": "assets/biolayer_interferometer_benchtop/mesh/biolayer_interferometer_benchtop.usdz",
+      "hero_preview_path": "assets/biolayer_interferometer_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/biolayer_interferometer_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "bioreactor_benchtop_glass",
@@ -562,6 +718,32 @@
       "usdz_path": "assets/biosafety_cabinet_class2/mesh/biosafety_cabinet_class2.usdz",
       "hero_preview_path": "assets/biosafety_cabinet_class2/preview/hero.jpg",
       "articulation_preview_path": "assets/biosafety_cabinet_class2/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "bomb_calorimeter_benchtop",
+      "name": "Benchtop Oxygen Bomb Calorimeter",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 8,
+      "dimensions_mm": [
+        442.1,
+        401.1,
+        399.8
+      ],
+      "estimated_mass_kg": 30.0,
+      "triangles": 150920,
+      "isaacsim_verified": true,
+      "usd_path": "assets/bomb_calorimeter_benchtop/usd/bomb_calorimeter_benchtop.usda",
+      "urdf_path": "assets/bomb_calorimeter_benchtop/urdf/bomb_calorimeter_benchtop.urdf",
+      "glb_path": "assets/bomb_calorimeter_benchtop/mesh/bomb_calorimeter_benchtop.glb",
+      "usdz_path": "assets/bomb_calorimeter_benchtop/mesh/bomb_calorimeter_benchtop.usdz",
+      "hero_preview_path": "assets/bomb_calorimeter_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/bomb_calorimeter_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "bottle_brush_bulb",
@@ -798,6 +980,32 @@
       "articulation_preview_path": "assets/camera_frame_extrusion/preview/articulation.jpg"
     },
     {
+      "asset_id": "capillary_genetic_analyzer",
+      "name": "Benchtop Capillary Electrophoresis Genetic Analyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 10,
+      "dimensions_mm": [
+        742.0,
+        616.4,
+        790.0
+      ],
+      "estimated_mass_kg": 118.0,
+      "triangles": 95476,
+      "isaacsim_verified": true,
+      "usd_path": "assets/capillary_genetic_analyzer/usd/capillary_genetic_analyzer.usda",
+      "urdf_path": "assets/capillary_genetic_analyzer/urdf/capillary_genetic_analyzer.urdf",
+      "glb_path": "assets/capillary_genetic_analyzer/mesh/capillary_genetic_analyzer.glb",
+      "usdz_path": "assets/capillary_genetic_analyzer/mesh/capillary_genetic_analyzer.usdz",
+      "hero_preview_path": "assets/capillary_genetic_analyzer/preview/hero.jpg",
+      "articulation_preview_path": "assets/capillary_genetic_analyzer/preview/articulation.jpg"
+    },
+    {
       "asset_id": "capillary_tube_pack_200mm",
       "name": "Paper-sleeved pack of glass capillary tubes",
       "asset_type": "object",
@@ -824,6 +1032,32 @@
       "articulation_preview_path": "assets/capillary_tube_pack_200mm/preview/articulation.jpg"
     },
     {
+      "asset_id": "catalytic_hydrogenator_shaker",
+      "name": "Benchtop Catalytic Hydrogenator Shaker Apparatus",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "reaction",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 10,
+      "dimensions_mm": [
+        560.0,
+        390.0,
+        468.0
+      ],
+      "estimated_mass_kg": 28.5,
+      "triangles": 171712,
+      "isaacsim_verified": true,
+      "usd_path": "assets/catalytic_hydrogenator_shaker/usd/catalytic_hydrogenator_shaker.usda",
+      "urdf_path": "assets/catalytic_hydrogenator_shaker/urdf/catalytic_hydrogenator_shaker.urdf",
+      "glb_path": "assets/catalytic_hydrogenator_shaker/mesh/catalytic_hydrogenator_shaker.glb",
+      "usdz_path": "assets/catalytic_hydrogenator_shaker/mesh/catalytic_hydrogenator_shaker.usdz",
+      "hero_preview_path": "assets/catalytic_hydrogenator_shaker/preview/hero.jpg",
+      "articulation_preview_path": "assets/catalytic_hydrogenator_shaker/preview/articulation.jpg"
+    },
+    {
       "asset_id": "cell_counter_automated",
       "name": "Benchtop Automated Cell Counter",
       "asset_type": "object",
@@ -848,6 +1082,32 @@
       "usdz_path": "assets/cell_counter_automated/mesh/cell_counter_automated.usdz",
       "hero_preview_path": "assets/cell_counter_automated/preview/hero.jpg",
       "articulation_preview_path": "assets/cell_counter_automated/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "cell_sorter_benchtop_facs",
+      "name": "Benchtop Microfluidic Cell Sorter (FACS)",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 13,
+      "dimensions_mm": [
+        552.3,
+        563.6,
+        682.0
+      ],
+      "estimated_mass_kg": 56.0,
+      "triangles": 173556,
+      "isaacsim_verified": true,
+      "usd_path": "assets/cell_sorter_benchtop_facs/usd/cell_sorter_benchtop_facs.usda",
+      "urdf_path": "assets/cell_sorter_benchtop_facs/urdf/cell_sorter_benchtop_facs.urdf",
+      "glb_path": "assets/cell_sorter_benchtop_facs/mesh/cell_sorter_benchtop_facs.glb",
+      "usdz_path": "assets/cell_sorter_benchtop_facs/mesh/cell_sorter_benchtop_facs.usdz",
+      "hero_preview_path": "assets/cell_sorter_benchtop_facs/preview/hero.jpg",
+      "articulation_preview_path": "assets/cell_sorter_benchtop_facs/preview/articulation.jpg"
     },
     {
       "asset_id": "centrifugal_concentrator_benchtop",
@@ -978,6 +1238,32 @@
       "usdz_path": "assets/chemical_safety_cabinet/mesh/chemical_safety_cabinet.usdz",
       "hero_preview_path": "assets/chemical_safety_cabinet/preview/hero.jpg",
       "articulation_preview_path": "assets/chemical_safety_cabinet/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "chemiluminescence_imager_benchtop",
+      "name": "Touchscreen Chemiluminescence and Gel Imaging System",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "optical_instrument",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 6,
+      "dimensions_mm": [
+        485.9,
+        566.2,
+        550.0
+      ],
+      "estimated_mass_kg": 32.0,
+      "triangles": 96372,
+      "isaacsim_verified": true,
+      "usd_path": "assets/chemiluminescence_imager_benchtop/usd/chemiluminescence_imager_benchtop.usda",
+      "urdf_path": "assets/chemiluminescence_imager_benchtop/urdf/chemiluminescence_imager_benchtop.urdf",
+      "glb_path": "assets/chemiluminescence_imager_benchtop/mesh/chemiluminescence_imager_benchtop.glb",
+      "usdz_path": "assets/chemiluminescence_imager_benchtop/mesh/chemiluminescence_imager_benchtop.usdz",
+      "hero_preview_path": "assets/chemiluminescence_imager_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/chemiluminescence_imager_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "chromatography_plate_glass_backed",
@@ -1214,6 +1500,32 @@
       "articulation_preview_path": "assets/continuous_flow_reactor/preview/articulation.jpg"
     },
     {
+      "asset_id": "controlled_rate_freezer",
+      "name": "Benchtop Controlled-Rate Cryogenic Freezer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "cold_storage",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 17,
+      "dimensions_mm": [
+        815.7,
+        727.9,
+        494.6
+      ],
+      "estimated_mass_kg": 66.984,
+      "triangles": 168352,
+      "isaacsim_verified": true,
+      "usd_path": "assets/controlled_rate_freezer/usd/controlled_rate_freezer.usda",
+      "urdf_path": "assets/controlled_rate_freezer/urdf/controlled_rate_freezer.urdf",
+      "glb_path": "assets/controlled_rate_freezer/mesh/controlled_rate_freezer.glb",
+      "usdz_path": "assets/controlled_rate_freezer/mesh/controlled_rate_freezer.usdz",
+      "hero_preview_path": "assets/controlled_rate_freezer/preview/hero.jpg",
+      "articulation_preview_path": "assets/controlled_rate_freezer/preview/articulation.jpg"
+    },
+    {
       "asset_id": "cooling_unit_dual_fan",
       "name": "Dual-fan cooling enclosure",
       "asset_type": "object",
@@ -1264,6 +1576,32 @@
       "usdz_path": "assets/cork_ring_deep_seat/mesh/cork_ring_deep_seat.usdz",
       "hero_preview_path": "assets/cork_ring_deep_seat/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "coulter_particle_analyzer",
+      "name": "Benchtop Coulter Particle Size and Count Analyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "optical_instrument",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 15,
+      "dimensions_mm": [
+        642.5,
+        576.0,
+        480.0
+      ],
+      "estimated_mass_kg": 34.0,
+      "triangles": 134744,
+      "isaacsim_verified": true,
+      "usd_path": "assets/coulter_particle_analyzer/usd/coulter_particle_analyzer.usda",
+      "urdf_path": "assets/coulter_particle_analyzer/urdf/coulter_particle_analyzer.urdf",
+      "glb_path": "assets/coulter_particle_analyzer/mesh/coulter_particle_analyzer.glb",
+      "usdz_path": "assets/coulter_particle_analyzer/mesh/coulter_particle_analyzer.usdz",
+      "hero_preview_path": "assets/coulter_particle_analyzer/preview/hero.jpg",
+      "articulation_preview_path": "assets/coulter_particle_analyzer/preview/articulation.jpg"
     },
     {
       "asset_id": "crucible_tongs_stainless",
@@ -1318,6 +1656,32 @@
       "articulation_preview_path": "assets/cryo_dewar_liquid_n2/preview/articulation.jpg"
     },
     {
+      "asset_id": "cryo_dewar_storage_canister",
+      "name": "Liquid Nitrogen Cryogenic Storage Dewar with Canisters",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "cold_storage",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        638.0,
+        638.0,
+        1084.5
+      ],
+      "estimated_mass_kg": 45.0,
+      "triangles": 126360,
+      "isaacsim_verified": true,
+      "usd_path": "assets/cryo_dewar_storage_canister/usd/cryo_dewar_storage_canister.usda",
+      "urdf_path": "assets/cryo_dewar_storage_canister/urdf/cryo_dewar_storage_canister.urdf",
+      "glb_path": "assets/cryo_dewar_storage_canister/mesh/cryo_dewar_storage_canister.glb",
+      "usdz_path": "assets/cryo_dewar_storage_canister/mesh/cryo_dewar_storage_canister.usdz",
+      "hero_preview_path": "assets/cryo_dewar_storage_canister/preview/hero.jpg",
+      "articulation_preview_path": "assets/cryo_dewar_storage_canister/preview/articulation.jpg"
+    },
+    {
       "asset_id": "cryobox_81_place",
       "name": "Hinged 81-Place Cryogenic Storage Box",
       "asset_type": "object",
@@ -1342,6 +1706,32 @@
       "usdz_path": "assets/cryobox_81_place/mesh/cryobox_81_place.usdz",
       "hero_preview_path": "assets/cryobox_81_place/preview/hero.jpg",
       "articulation_preview_path": "assets/cryobox_81_place/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "cryostat_microtome_floor",
+      "name": "Floor-Standing Cryostat Microtome",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 14,
+      "dimensions_mm": [
+        825.0,
+        764.0,
+        1190.0
+      ],
+      "estimated_mass_kg": 132.0,
+      "triangles": 61204,
+      "isaacsim_verified": true,
+      "usd_path": "assets/cryostat_microtome_floor/usd/cryostat_microtome_floor.usda",
+      "urdf_path": "assets/cryostat_microtome_floor/urdf/cryostat_microtome_floor.urdf",
+      "glb_path": "assets/cryostat_microtome_floor/mesh/cryostat_microtome_floor.glb",
+      "usdz_path": "assets/cryostat_microtome_floor/mesh/cryostat_microtome_floor.usdz",
+      "hero_preview_path": "assets/cryostat_microtome_floor/preview/hero.jpg",
+      "articulation_preview_path": "assets/cryostat_microtome_floor/preview/articulation.jpg"
     },
     {
       "asset_id": "cryovial_2ml",
@@ -1420,6 +1810,32 @@
       "usdz_path": "assets/deck_plate_nest_adapter/mesh/deck_plate_nest_adapter.usdz",
       "hero_preview_path": "assets/deck_plate_nest_adapter/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "density_meter_digital",
+      "name": "Benchtop Digital Oscillating U-Tube Density Meter",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 8,
+      "dimensions_mm": [
+        390.9,
+        451.5,
+        216.0
+      ],
+      "estimated_mass_kg": 15.0,
+      "triangles": 112808,
+      "isaacsim_verified": true,
+      "usd_path": "assets/density_meter_digital/usd/density_meter_digital.usda",
+      "urdf_path": "assets/density_meter_digital/urdf/density_meter_digital.urdf",
+      "glb_path": "assets/density_meter_digital/mesh/density_meter_digital.glb",
+      "usdz_path": "assets/density_meter_digital/mesh/density_meter_digital.usdz",
+      "hero_preview_path": "assets/density_meter_digital/preview/hero.jpg",
+      "articulation_preview_path": "assets/density_meter_digital/preview/articulation.jpg"
     },
     {
       "asset_id": "desiccator_cabinet_acrylic",
@@ -1576,6 +1992,32 @@
       "usdz_path": "assets/dissolved_oxygen_meter_benchtop/mesh/dissolved_oxygen_meter_benchtop.usdz",
       "hero_preview_path": "assets/dissolved_oxygen_meter_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/dissolved_oxygen_meter_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "dna_shearing_system_benchtop",
+      "name": "Benchtop Hydrodynamic DNA Shearing System",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "sample_preparation",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        232.0,
+        300.0,
+        413.0
+      ],
+      "estimated_mass_kg": 8.5,
+      "triangles": 99902,
+      "isaacsim_verified": true,
+      "usd_path": "assets/dna_shearing_system_benchtop/usd/dna_shearing_system_benchtop.usda",
+      "urdf_path": "assets/dna_shearing_system_benchtop/urdf/dna_shearing_system_benchtop.urdf",
+      "glb_path": "assets/dna_shearing_system_benchtop/mesh/dna_shearing_system_benchtop.glb",
+      "usdz_path": "assets/dna_shearing_system_benchtop/mesh/dna_shearing_system_benchtop.usdz",
+      "hero_preview_path": "assets/dna_shearing_system_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/dna_shearing_system_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "dosing_workstation_m1",
@@ -1942,6 +2384,32 @@
       "articulation_preview_path": null
     },
     {
+      "asset_id": "environmental_stability_chamber",
+      "name": "Upright Refrigerated Environmental Stability Chamber",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "thermal_control",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 10,
+      "dimensions_mm": [
+        824.0,
+        954.4,
+        1900.0
+      ],
+      "estimated_mass_kg": 215.0,
+      "triangles": 263228,
+      "isaacsim_verified": true,
+      "usd_path": "assets/environmental_stability_chamber/usd/environmental_stability_chamber.usda",
+      "urdf_path": "assets/environmental_stability_chamber/urdf/environmental_stability_chamber.urdf",
+      "glb_path": "assets/environmental_stability_chamber/mesh/environmental_stability_chamber.glb",
+      "usdz_path": "assets/environmental_stability_chamber/mesh/environmental_stability_chamber.usdz",
+      "hero_preview_path": "assets/environmental_stability_chamber/preview/hero.jpg",
+      "articulation_preview_path": "assets/environmental_stability_chamber/preview/articulation.jpg"
+    },
+    {
       "asset_id": "erlenmeyer_flask_250ml",
       "name": "250 mL Narrow-Neck Erlenmeyer Flask (ISO 1773)",
       "asset_type": "object",
@@ -1966,6 +2434,32 @@
       "usdz_path": "assets/erlenmeyer_flask_250ml/mesh/erlenmeyer_flask_250ml.usdz",
       "hero_preview_path": "assets/erlenmeyer_flask_250ml/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "exchange_unit_titrator_benchtop",
+      "name": "Benchtop Exchange-Unit Potentiometric Titrator",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 21,
+      "dimensions_mm": [
+        468.0,
+        362.1,
+        482.1
+      ],
+      "estimated_mass_kg": 7.618,
+      "triangles": 226914,
+      "isaacsim_verified": true,
+      "usd_path": "assets/exchange_unit_titrator_benchtop/usd/exchange_unit_titrator_benchtop.usda",
+      "urdf_path": "assets/exchange_unit_titrator_benchtop/urdf/exchange_unit_titrator_benchtop.urdf",
+      "glb_path": "assets/exchange_unit_titrator_benchtop/mesh/exchange_unit_titrator_benchtop.glb",
+      "usdz_path": "assets/exchange_unit_titrator_benchtop/mesh/exchange_unit_titrator_benchtop.usdz",
+      "hero_preview_path": "assets/exchange_unit_titrator_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/exchange_unit_titrator_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "eyewash_wand_flip_cap",
@@ -2280,6 +2774,32 @@
       "articulation_preview_path": "assets/fplc_protein_purifier/preview/articulation.jpg"
     },
     {
+      "asset_id": "fraction_collector_benchtop",
+      "name": "Benchtop Automated Chromatography Fraction Collector",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "automation_peripheral",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 11,
+      "dimensions_mm": [
+        390.0,
+        505.6,
+        300.0
+      ],
+      "estimated_mass_kg": 16.1,
+      "triangles": 120676,
+      "isaacsim_verified": true,
+      "usd_path": "assets/fraction_collector_benchtop/usd/fraction_collector_benchtop.usda",
+      "urdf_path": "assets/fraction_collector_benchtop/urdf/fraction_collector_benchtop.urdf",
+      "glb_path": "assets/fraction_collector_benchtop/mesh/fraction_collector_benchtop.glb",
+      "usdz_path": "assets/fraction_collector_benchtop/mesh/fraction_collector_benchtop.usdz",
+      "hero_preview_path": "assets/fraction_collector_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/fraction_collector_benchtop/preview/articulation.jpg"
+    },
+    {
       "asset_id": "freeze_dryer_lyophilizer",
       "name": "Benchtop Freeze Dryer / Lyophilizer",
       "asset_type": "object",
@@ -2486,6 +3006,32 @@
       "usdz_path": "assets/fume_hood_benchtop/mesh/fume_hood_benchtop.usdz",
       "hero_preview_path": "assets/fume_hood_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/fume_hood_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "fume_hood_floor_standing",
+      "name": "Floor-Standing Chemical Fume Hood on Storage Cabinet",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "containment_furniture",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        1226.0,
+        909.0,
+        2510.0
+      ],
+      "estimated_mass_kg": 285.0,
+      "triangles": 100388,
+      "isaacsim_verified": true,
+      "usd_path": "assets/fume_hood_floor_standing/usd/fume_hood_floor_standing.usda",
+      "urdf_path": "assets/fume_hood_floor_standing/urdf/fume_hood_floor_standing.urdf",
+      "glb_path": "assets/fume_hood_floor_standing/mesh/fume_hood_floor_standing.glb",
+      "usdz_path": "assets/fume_hood_floor_standing/mesh/fume_hood_floor_standing.usdz",
+      "hero_preview_path": "assets/fume_hood_floor_standing/preview/hero.jpg",
+      "articulation_preview_path": "assets/fume_hood_floor_standing/preview/articulation.jpg"
     },
     {
       "asset_id": "funnel_glass_60mm",
@@ -3060,6 +3606,32 @@
       "articulation_preview_path": "assets/homogenizer_bead_mill/preview/articulation.jpg"
     },
     {
+      "asset_id": "homogenizer_rotor_stator",
+      "name": "Benchtop Rotor-Stator Disperser Homogenizer on Stand",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "weighing_prep",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 8,
+      "dimensions_mm": [
+        238.0,
+        330.0,
+        655.0
+      ],
+      "estimated_mass_kg": 8.33,
+      "triangles": 88916,
+      "isaacsim_verified": true,
+      "usd_path": "assets/homogenizer_rotor_stator/usd/homogenizer_rotor_stator.usda",
+      "urdf_path": "assets/homogenizer_rotor_stator/urdf/homogenizer_rotor_stator.urdf",
+      "glb_path": "assets/homogenizer_rotor_stator/mesh/homogenizer_rotor_stator.glb",
+      "usdz_path": "assets/homogenizer_rotor_stator/mesh/homogenizer_rotor_stator.usdz",
+      "hero_preview_path": "assets/homogenizer_rotor_stator/preview/hero.jpg",
+      "articulation_preview_path": "assets/homogenizer_rotor_stator/preview/articulation.jpg"
+    },
+    {
       "asset_id": "hot_air_tool_stepped_nozzle",
       "name": "Grey handheld air heater with stepped metal outlet",
       "asset_type": "object",
@@ -3242,6 +3814,32 @@
       "articulation_preview_path": "assets/hplc_vial_2ml/preview/articulation.jpg"
     },
     {
+      "asset_id": "hybridization_oven_rotisserie",
+      "name": "Benchtop Rotisserie Hybridization Oven",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "thermal_control",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 8,
+      "dimensions_mm": [
+        505.0,
+        472.4,
+        480.0
+      ],
+      "estimated_mass_kg": 32.5,
+      "triangles": 129040,
+      "isaacsim_verified": true,
+      "usd_path": "assets/hybridization_oven_rotisserie/usd/hybridization_oven_rotisserie.usda",
+      "urdf_path": "assets/hybridization_oven_rotisserie/urdf/hybridization_oven_rotisserie.urdf",
+      "glb_path": "assets/hybridization_oven_rotisserie/mesh/hybridization_oven_rotisserie.glb",
+      "usdz_path": "assets/hybridization_oven_rotisserie/mesh/hybridization_oven_rotisserie.usdz",
+      "hero_preview_path": "assets/hybridization_oven_rotisserie/preview/hero.jpg",
+      "articulation_preview_path": "assets/hybridization_oven_rotisserie/preview/articulation.jpg"
+    },
+    {
       "asset_id": "hydraulic_pellet_press",
       "name": "Benchtop Manual Hydraulic Pellet Press",
       "asset_type": "object",
@@ -3266,6 +3864,32 @@
       "usdz_path": "assets/hydraulic_pellet_press/mesh/hydraulic_pellet_press.usdz",
       "hero_preview_path": "assets/hydraulic_pellet_press/preview/hero.jpg",
       "articulation_preview_path": "assets/hydraulic_pellet_press/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "hydrothermal_autoclave_bomb",
+      "name": "Hydrothermal Synthesis Autoclave Reactor",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "reaction",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 7,
+      "dimensions_mm": [
+        210.0,
+        72.0,
+        152.0
+      ],
+      "estimated_mass_kg": 2.048,
+      "triangles": 171452,
+      "isaacsim_verified": true,
+      "usd_path": "assets/hydrothermal_autoclave_bomb/usd/hydrothermal_autoclave_bomb.usda",
+      "urdf_path": "assets/hydrothermal_autoclave_bomb/urdf/hydrothermal_autoclave_bomb.urdf",
+      "glb_path": "assets/hydrothermal_autoclave_bomb/mesh/hydrothermal_autoclave_bomb.glb",
+      "usdz_path": "assets/hydrothermal_autoclave_bomb/mesh/hydrothermal_autoclave_bomb.usdz",
+      "hero_preview_path": "assets/hydrothermal_autoclave_bomb/preview/hero.jpg",
+      "articulation_preview_path": "assets/hydrothermal_autoclave_bomb/preview/articulation.jpg"
     },
     {
       "asset_id": "ice_maker_flake",
@@ -3346,6 +3970,32 @@
       "articulation_preview_path": null
     },
     {
+      "asset_id": "icp_ms_spectrometer_benchtop",
+      "name": "Benchtop ICP-MS Mass Spectrometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 13,
+      "dimensions_mm": [
+        1006.0,
+        896.0,
+        975.0
+      ],
+      "estimated_mass_kg": 155.0,
+      "triangles": 143912,
+      "isaacsim_verified": true,
+      "usd_path": "assets/icp_ms_spectrometer_benchtop/usd/icp_ms_spectrometer_benchtop.usda",
+      "urdf_path": "assets/icp_ms_spectrometer_benchtop/urdf/icp_ms_spectrometer_benchtop.urdf",
+      "glb_path": "assets/icp_ms_spectrometer_benchtop/mesh/icp_ms_spectrometer_benchtop.glb",
+      "usdz_path": "assets/icp_ms_spectrometer_benchtop/mesh/icp_ms_spectrometer_benchtop.usdz",
+      "hero_preview_path": "assets/icp_ms_spectrometer_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/icp_ms_spectrometer_benchtop/preview/articulation.jpg"
+    },
+    {
       "asset_id": "imaging_chamber_cylindrical_top",
       "name": "Graphite imaging enclosure with a cylindrical crown",
       "asset_type": "object",
@@ -3396,6 +4046,32 @@
       "usdz_path": "assets/incubator_shaker_benchtop/mesh/incubator_shaker_benchtop.usdz",
       "hero_preview_path": "assets/incubator_shaker_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/incubator_shaker_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "infrared_thermometer_handheld",
+      "name": "Handheld Laser Infrared Thermometer Gun",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "hand_tools",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": false,
+      "dof": 5,
+      "dimensions_mm": [
+        50.5,
+        91.3,
+        172.8
+      ],
+      "estimated_mass_kg": 0.255,
+      "triangles": 55134,
+      "isaacsim_verified": true,
+      "usd_path": "assets/infrared_thermometer_handheld/usd/infrared_thermometer_handheld.usda",
+      "urdf_path": "assets/infrared_thermometer_handheld/urdf/infrared_thermometer_handheld.urdf",
+      "glb_path": "assets/infrared_thermometer_handheld/mesh/infrared_thermometer_handheld.glb",
+      "usdz_path": "assets/infrared_thermometer_handheld/mesh/infrared_thermometer_handheld.usdz",
+      "hero_preview_path": "assets/infrared_thermometer_handheld/preview/hero.jpg",
+      "articulation_preview_path": "assets/infrared_thermometer_handheld/preview/articulation.jpg"
     },
     {
       "asset_id": "injection_carousel_m2",
@@ -3632,6 +4308,58 @@
       "articulation_preview_path": null
     },
     {
+      "asset_id": "ion_chromatograph_benchtop",
+      "name": "Benchtop Ion Chromatography System",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 10,
+      "dimensions_mm": [
+        340.4,
+        492.5,
+        885.3
+      ],
+      "estimated_mass_kg": 36.0,
+      "triangles": 135152,
+      "isaacsim_verified": true,
+      "usd_path": "assets/ion_chromatograph_benchtop/usd/ion_chromatograph_benchtop.usda",
+      "urdf_path": "assets/ion_chromatograph_benchtop/urdf/ion_chromatograph_benchtop.urdf",
+      "glb_path": "assets/ion_chromatograph_benchtop/mesh/ion_chromatograph_benchtop.glb",
+      "usdz_path": "assets/ion_chromatograph_benchtop/mesh/ion_chromatograph_benchtop.usdz",
+      "hero_preview_path": "assets/ion_chromatograph_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/ion_chromatograph_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "jacketed_glass_reactor_overhead",
+      "name": "Benchtop Jacketed Glass Synthesis Reactor",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "reaction",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 69,
+      "dimensions_mm": [
+        906.3,
+        400.0,
+        1037.0
+      ],
+      "estimated_mass_kg": 26.384,
+      "triangles": 168036,
+      "isaacsim_verified": true,
+      "usd_path": "assets/jacketed_glass_reactor_overhead/usd/jacketed_glass_reactor_overhead.usda",
+      "urdf_path": "assets/jacketed_glass_reactor_overhead/urdf/jacketed_glass_reactor_overhead.urdf",
+      "glb_path": "assets/jacketed_glass_reactor_overhead/mesh/jacketed_glass_reactor_overhead.glb",
+      "usdz_path": "assets/jacketed_glass_reactor_overhead/mesh/jacketed_glass_reactor_overhead.usdz",
+      "hero_preview_path": "assets/jacketed_glass_reactor_overhead/preview/hero.jpg",
+      "articulation_preview_path": "assets/jacketed_glass_reactor_overhead/preview/articulation.jpg"
+    },
+    {
       "asset_id": "jacketed_vessel_three_neck",
       "name": "Three-neck jacketed glass vessel",
       "asset_type": "object",
@@ -3708,6 +4436,32 @@
       "usdz_path": "assets/lab_bench_modular/mesh/lab_bench_modular.usdz",
       "hero_preview_path": "assets/lab_bench_modular/preview/hero.jpg",
       "articulation_preview_path": "assets/lab_bench_modular/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "lab_blender_stomacher",
+      "name": "Benchtop Paddle Stomacher Laboratory Blender",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "weighing_prep",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 14,
+      "dimensions_mm": [
+        266.4,
+        287.4,
+        175.8
+      ],
+      "estimated_mass_kg": 12.4,
+      "triangles": 67076,
+      "isaacsim_verified": true,
+      "usd_path": "assets/lab_blender_stomacher/usd/lab_blender_stomacher.usda",
+      "urdf_path": "assets/lab_blender_stomacher/urdf/lab_blender_stomacher.urdf",
+      "glb_path": "assets/lab_blender_stomacher/mesh/lab_blender_stomacher.glb",
+      "usdz_path": "assets/lab_blender_stomacher/mesh/lab_blender_stomacher.usdz",
+      "hero_preview_path": "assets/lab_blender_stomacher/preview/hero.jpg",
+      "articulation_preview_path": "assets/lab_blender_stomacher/preview/articulation.jpg"
     },
     {
       "asset_id": "lab_cart_stainless",
@@ -3970,6 +4724,32 @@
       "articulation_preview_path": null
     },
     {
+      "asset_id": "laboratory_bead_bath",
+      "name": "Benchtop Dry Metallic Bead Bath",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "thermal_control",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 5,
+      "dimensions_mm": [
+        391.7,
+        581.6,
+        326.0
+      ],
+      "estimated_mass_kg": 26.0,
+      "triangles": 106616,
+      "isaacsim_verified": true,
+      "usd_path": "assets/laboratory_bead_bath/usd/laboratory_bead_bath.usda",
+      "urdf_path": "assets/laboratory_bead_bath/urdf/laboratory_bead_bath.urdf",
+      "glb_path": "assets/laboratory_bead_bath/mesh/laboratory_bead_bath.glb",
+      "usdz_path": "assets/laboratory_bead_bath/mesh/laboratory_bead_bath.usdz",
+      "hero_preview_path": "assets/laboratory_bead_bath/preview/hero.jpg",
+      "articulation_preview_path": "assets/laboratory_bead_bath/preview/articulation.jpg"
+    },
+    {
       "asset_id": "laboratory_room_centrifuge",
       "name": "Centrifuge and analyzer room",
       "asset_type": "scene",
@@ -4048,6 +4828,58 @@
       "articulation_preview_path": "assets/laboratory_tap_three_outlet/preview/articulation.jpg"
     },
     {
+      "asset_id": "laminar_flow_clean_bench",
+      "name": "Horizontal/Vertical Laminar Flow Clean Bench",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "containment_furniture",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 11,
+      "dimensions_mm": [
+        1905.0,
+        965.0,
+        1980.0
+      ],
+      "estimated_mass_kg": 206.0,
+      "triangles": 60032,
+      "isaacsim_verified": true,
+      "usd_path": "assets/laminar_flow_clean_bench/usd/laminar_flow_clean_bench.usda",
+      "urdf_path": "assets/laminar_flow_clean_bench/urdf/laminar_flow_clean_bench.urdf",
+      "glb_path": "assets/laminar_flow_clean_bench/mesh/laminar_flow_clean_bench.glb",
+      "usdz_path": "assets/laminar_flow_clean_bench/mesh/laminar_flow_clean_bench.usdz",
+      "hero_preview_path": "assets/laminar_flow_clean_bench/preview/hero.jpg",
+      "articulation_preview_path": "assets/laminar_flow_clean_bench/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "laser_diffraction_sizer",
+      "name": "Benchtop Laser Diffraction Particle Size Analyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "optical_instrument",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 6,
+      "dimensions_mm": [
+        905.0,
+        442.5,
+        436.6
+      ],
+      "estimated_mass_kg": 36.5,
+      "triangles": 167002,
+      "isaacsim_verified": true,
+      "usd_path": "assets/laser_diffraction_sizer/usd/laser_diffraction_sizer.usda",
+      "urdf_path": "assets/laser_diffraction_sizer/urdf/laser_diffraction_sizer.urdf",
+      "glb_path": "assets/laser_diffraction_sizer/mesh/laser_diffraction_sizer.glb",
+      "usdz_path": "assets/laser_diffraction_sizer/mesh/laser_diffraction_sizer.usdz",
+      "hero_preview_path": "assets/laser_diffraction_sizer/preview/hero.jpg",
+      "articulation_preview_path": "assets/laser_diffraction_sizer/preview/articulation.jpg"
+    },
+    {
       "asset_id": "lattice_frame_wall_mounted",
       "name": "Wall-mounted pale green lattice with two funnel support rings",
       "asset_type": "object",
@@ -4072,6 +4904,32 @@
       "usdz_path": "assets/lattice_frame_wall_mounted/mesh/lattice_frame_wall_mounted.usdz",
       "hero_preview_path": "assets/lattice_frame_wall_mounted/preview/hero.jpg",
       "articulation_preview_path": "assets/lattice_frame_wall_mounted/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "lcms_mass_spectrometer_benchtop",
+      "name": "Benchtop Single-Quadrupole LC-MS Mass Spectrometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 5,
+      "dimensions_mm": [
+        837.6,
+        677.2,
+        549.2
+      ],
+      "estimated_mass_kg": 104.0,
+      "triangles": 224524,
+      "isaacsim_verified": true,
+      "usd_path": "assets/lcms_mass_spectrometer_benchtop/usd/lcms_mass_spectrometer_benchtop.usda",
+      "urdf_path": "assets/lcms_mass_spectrometer_benchtop/urdf/lcms_mass_spectrometer_benchtop.urdf",
+      "glb_path": "assets/lcms_mass_spectrometer_benchtop/mesh/lcms_mass_spectrometer_benchtop.glb",
+      "usdz_path": "assets/lcms_mass_spectrometer_benchtop/mesh/lcms_mass_spectrometer_benchtop.usdz",
+      "hero_preview_path": "assets/lcms_mass_spectrometer_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/lcms_mass_spectrometer_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "liquid_handler_deck_gantry",
@@ -4228,6 +5086,32 @@
       "usdz_path": "assets/liquid_handling_station/mesh/liquid_handling_station.usdz",
       "hero_preview_path": "assets/liquid_handling_station/preview/hero.jpg",
       "articulation_preview_path": "assets/liquid_handling_station/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "live_cell_imager_benchtop",
+      "name": "Automated Fluorescence Live-Cell Imaging System",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "optical_instrument",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 15,
+      "dimensions_mm": [
+        1013.0,
+        500.0,
+        461.2
+      ],
+      "estimated_mass_kg": 25.384,
+      "triangles": 172048,
+      "isaacsim_verified": true,
+      "usd_path": "assets/live_cell_imager_benchtop/usd/live_cell_imager_benchtop.usda",
+      "urdf_path": "assets/live_cell_imager_benchtop/urdf/live_cell_imager_benchtop.urdf",
+      "glb_path": "assets/live_cell_imager_benchtop/mesh/live_cell_imager_benchtop.glb",
+      "usdz_path": "assets/live_cell_imager_benchtop/mesh/live_cell_imager_benchtop.usdz",
+      "hero_preview_path": "assets/live_cell_imager_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/live_cell_imager_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "magnetic_separation_rack_96",
@@ -4436,6 +5320,32 @@
       "usdz_path": "assets/microcentrifuge_benchtop/mesh/microcentrifuge_benchtop.usdz",
       "hero_preview_path": "assets/microcentrifuge_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/microcentrifuge_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "microfluidics_bioanalyzer_benchtop",
+      "name": "Benchtop Microfluidic Nucleic Acid Bioanalyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 3,
+      "dimensions_mm": [
+        162.0,
+        290.0,
+        290.0
+      ],
+      "estimated_mass_kg": 10.0,
+      "triangles": 134200,
+      "isaacsim_verified": true,
+      "usd_path": "assets/microfluidics_bioanalyzer_benchtop/usd/microfluidics_bioanalyzer_benchtop.usda",
+      "urdf_path": "assets/microfluidics_bioanalyzer_benchtop/urdf/microfluidics_bioanalyzer_benchtop.urdf",
+      "glb_path": "assets/microfluidics_bioanalyzer_benchtop/mesh/microfluidics_bioanalyzer_benchtop.glb",
+      "usdz_path": "assets/microfluidics_bioanalyzer_benchtop/mesh/microfluidics_bioanalyzer_benchtop.usdz",
+      "hero_preview_path": "assets/microfluidics_bioanalyzer_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/microfluidics_bioanalyzer_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "micrometer_outside_25mm",
@@ -4880,6 +5790,32 @@
       "articulation_preview_path": "assets/nitrogen_evaporator_sample/preview/articulation.jpg"
     },
     {
+      "asset_id": "nitrogen_generator_lab",
+      "name": "Floor-Standing Laboratory Nitrogen Gas Generator",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "lab_fixture",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        466.0,
+        601.7,
+        1234.1
+      ],
+      "estimated_mass_kg": 96.0,
+      "triangles": 148842,
+      "isaacsim_verified": true,
+      "usd_path": "assets/nitrogen_generator_lab/usd/nitrogen_generator_lab.usda",
+      "urdf_path": "assets/nitrogen_generator_lab/urdf/nitrogen_generator_lab.urdf",
+      "glb_path": "assets/nitrogen_generator_lab/mesh/nitrogen_generator_lab.glb",
+      "usdz_path": "assets/nitrogen_generator_lab/mesh/nitrogen_generator_lab.usdz",
+      "hero_preview_path": "assets/nitrogen_generator_lab/preview/hero.jpg",
+      "articulation_preview_path": "assets/nitrogen_generator_lab/preview/articulation.jpg"
+    },
+    {
       "asset_id": "nmr_spectrometer_benchtop",
       "name": "Benchtop NMR spectrometer",
       "asset_type": "object",
@@ -5010,6 +5946,32 @@
       "articulation_preview_path": "assets/orbital_shaker_benchtop/preview/articulation.jpg"
     },
     {
+      "asset_id": "osmometer_micro_benchtop",
+      "name": "Benchtop Freezing-Point Micro-Osmometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        320.5,
+        393.0,
+        185.0
+      ],
+      "estimated_mass_kg": 10.5,
+      "triangles": 104648,
+      "isaacsim_verified": true,
+      "usd_path": "assets/osmometer_micro_benchtop/usd/osmometer_micro_benchtop.usda",
+      "urdf_path": "assets/osmometer_micro_benchtop/urdf/osmometer_micro_benchtop.urdf",
+      "glb_path": "assets/osmometer_micro_benchtop/mesh/osmometer_micro_benchtop.glb",
+      "usdz_path": "assets/osmometer_micro_benchtop/mesh/osmometer_micro_benchtop.usdz",
+      "hero_preview_path": "assets/osmometer_micro_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/osmometer_micro_benchtop/preview/articulation.jpg"
+    },
+    {
       "asset_id": "outlet_distributor_v3",
       "name": "V3 | Fraction  /  Outlet",
       "asset_type": "workcell",
@@ -5034,6 +5996,32 @@
       "usdz_path": "workcells/outlet_distributor_v3/mesh/outlet_distributor_v3.usdz",
       "hero_preview_path": "workcells/outlet_distributor_v3/preview/hero.jpg",
       "articulation_preview_path": "workcells/outlet_distributor_v3/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "overhead_stirrer_benchtop",
+      "name": "Benchtop Overhead Mechanical Stirrer on Stand",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "reaction",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 15,
+      "dimensions_mm": [
+        230.0,
+        380.0,
+        840.0
+      ],
+      "estimated_mass_kg": 8.822,
+      "triangles": 139548,
+      "isaacsim_verified": true,
+      "usd_path": "assets/overhead_stirrer_benchtop/usd/overhead_stirrer_benchtop.usda",
+      "urdf_path": "assets/overhead_stirrer_benchtop/urdf/overhead_stirrer_benchtop.urdf",
+      "glb_path": "assets/overhead_stirrer_benchtop/mesh/overhead_stirrer_benchtop.glb",
+      "usdz_path": "assets/overhead_stirrer_benchtop/mesh/overhead_stirrer_benchtop.usdz",
+      "hero_preview_path": "assets/overhead_stirrer_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/overhead_stirrer_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "parallel_synthesis_reactor",
@@ -5190,6 +6178,32 @@
       "usdz_path": "assets/pcr_tube_strip_8/mesh/pcr_tube_strip_8.usdz",
       "hero_preview_path": "assets/pcr_tube_strip_8/preview/hero.jpg",
       "articulation_preview_path": "assets/pcr_tube_strip_8/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "pcr_workstation_uv_hood",
+      "name": "Benchtop UV PCR Dead-Air Workstation Hood",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "containment_furniture",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        916.6,
+        708.0,
+        1000.0
+      ],
+      "estimated_mass_kg": 63.5,
+      "triangles": 108424,
+      "isaacsim_verified": true,
+      "usd_path": "assets/pcr_workstation_uv_hood/usd/pcr_workstation_uv_hood.usda",
+      "urdf_path": "assets/pcr_workstation_uv_hood/urdf/pcr_workstation_uv_hood.urdf",
+      "glb_path": "assets/pcr_workstation_uv_hood/mesh/pcr_workstation_uv_hood.glb",
+      "usdz_path": "assets/pcr_workstation_uv_hood/mesh/pcr_workstation_uv_hood.usdz",
+      "hero_preview_path": "assets/pcr_workstation_uv_hood/preview/hero.jpg",
+      "articulation_preview_path": "assets/pcr_workstation_uv_hood/preview/articulation.jpg"
     },
     {
       "asset_id": "pear_flask_100ml",
@@ -6180,6 +7194,32 @@
       "articulation_preview_path": "assets/reagent_bottle_square_red_cap/preview/articulation.jpg"
     },
     {
+      "asset_id": "reagent_dispenser_microplate",
+      "name": "Automated Microplate Reagent Dispenser",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "liquid_handling",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        355.0,
+        353.8,
+        222.0
+      ],
+      "estimated_mass_kg": 9.6,
+      "triangles": 142828,
+      "isaacsim_verified": true,
+      "usd_path": "assets/reagent_dispenser_microplate/usd/reagent_dispenser_microplate.usda",
+      "urdf_path": "assets/reagent_dispenser_microplate/urdf/reagent_dispenser_microplate.urdf",
+      "glb_path": "assets/reagent_dispenser_microplate/mesh/reagent_dispenser_microplate.glb",
+      "usdz_path": "assets/reagent_dispenser_microplate/mesh/reagent_dispenser_microplate.usdz",
+      "hero_preview_path": "assets/reagent_dispenser_microplate/preview/hero.jpg",
+      "articulation_preview_path": "assets/reagent_dispenser_microplate/preview/articulation.jpg"
+    },
+    {
       "asset_id": "reagent_reservoir_100ml",
       "name": "Multichannel V-Bottom Reagent Reservoir (100 mL, ANSI/SLAS)",
       "asset_type": "object",
@@ -6256,6 +7296,32 @@
       "usdz_path": "assets/refractometer_benchtop/mesh/refractometer_benchtop.usdz",
       "hero_preview_path": "assets/refractometer_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/refractometer_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "refrigerated_circulator_bath",
+      "name": "Benchtop Refrigerated Circulating Water Bath",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "thermal_control",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        264.0,
+        479.0,
+        580.0
+      ],
+      "estimated_mass_kg": 29.0,
+      "triangles": 76792,
+      "isaacsim_verified": true,
+      "usd_path": "assets/refrigerated_circulator_bath/usd/refrigerated_circulator_bath.usda",
+      "urdf_path": "assets/refrigerated_circulator_bath/urdf/refrigerated_circulator_bath.urdf",
+      "glb_path": "assets/refrigerated_circulator_bath/mesh/refrigerated_circulator_bath.glb",
+      "usdz_path": "assets/refrigerated_circulator_bath/mesh/refrigerated_circulator_bath.usdz",
+      "hero_preview_path": "assets/refrigerated_circulator_bath/preview/hero.jpg",
+      "articulation_preview_path": "assets/refrigerated_circulator_bath/preview/articulation.jpg"
     },
     {
       "asset_id": "refrigerator_side_by_side_dark",
@@ -6752,6 +7818,32 @@
       "articulation_preview_path": "assets/sample_tube_glass_orange_cap/preview/articulation.jpg"
     },
     {
+      "asset_id": "schlenk_line_dual_manifold",
+      "name": "Dual-Bank Schlenk Vacuum and Inert Gas Manifold",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "vacuum",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 21,
+      "dimensions_mm": [
+        795.6,
+        260.0,
+        459.0
+      ],
+      "estimated_mass_kg": 7.3,
+      "triangles": 167196,
+      "isaacsim_verified": true,
+      "usd_path": "assets/schlenk_line_dual_manifold/usd/schlenk_line_dual_manifold.usda",
+      "urdf_path": "assets/schlenk_line_dual_manifold/urdf/schlenk_line_dual_manifold.urdf",
+      "glb_path": "assets/schlenk_line_dual_manifold/mesh/schlenk_line_dual_manifold.glb",
+      "usdz_path": "assets/schlenk_line_dual_manifold/mesh/schlenk_line_dual_manifold.usdz",
+      "hero_preview_path": "assets/schlenk_line_dual_manifold/preview/hero.jpg",
+      "articulation_preview_path": "assets/schlenk_line_dual_manifold/preview/articulation.jpg"
+    },
+    {
       "asset_id": "scintillation_vial_20ml",
       "name": "20 mL Borosilicate Glass Sample Vial with Cap",
       "asset_type": "object",
@@ -6828,6 +7920,32 @@
       "usdz_path": "assets/screw_cap_tube_15ml/mesh/screw_cap_tube_15ml.usdz",
       "hero_preview_path": "assets/screw_cap_tube_15ml/preview/hero.jpg",
       "articulation_preview_path": "assets/screw_cap_tube_15ml/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "scroll_air_compressor_lab",
+      "name": "Oil-Free Laboratory Scroll Air Compressor Cabinet",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "lab_fixture",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 11,
+      "dimensions_mm": [
+        1412.1,
+        1016.0,
+        1000.0
+      ],
+      "estimated_mass_kg": 365.0,
+      "triangles": 180700,
+      "isaacsim_verified": true,
+      "usd_path": "assets/scroll_air_compressor_lab/usd/scroll_air_compressor_lab.usda",
+      "urdf_path": "assets/scroll_air_compressor_lab/urdf/scroll_air_compressor_lab.urdf",
+      "glb_path": "assets/scroll_air_compressor_lab/mesh/scroll_air_compressor_lab.glb",
+      "usdz_path": "assets/scroll_air_compressor_lab/mesh/scroll_air_compressor_lab.usdz",
+      "hero_preview_path": "assets/scroll_air_compressor_lab/preview/hero.jpg",
+      "articulation_preview_path": "assets/scroll_air_compressor_lab/preview/articulation.jpg"
     },
     {
       "asset_id": "scroll_vacuum_pump_dry",
@@ -7038,6 +8156,58 @@
       "articulation_preview_path": "assets/sidearm_tube_25ml/preview/articulation.jpg"
     },
     {
+      "asset_id": "sieve_shaker_rotap",
+      "name": "Mechanical Hammer-Tap Laboratory Test Sieve Shaker",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "weighing_prep",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 21,
+      "dimensions_mm": [
+        681.2,
+        420.0,
+        608.0
+      ],
+      "estimated_mass_kg": 83.305,
+      "triangles": 156196,
+      "isaacsim_verified": true,
+      "usd_path": "assets/sieve_shaker_rotap/usd/sieve_shaker_rotap.usda",
+      "urdf_path": "assets/sieve_shaker_rotap/urdf/sieve_shaker_rotap.urdf",
+      "glb_path": "assets/sieve_shaker_rotap/mesh/sieve_shaker_rotap.glb",
+      "usdz_path": "assets/sieve_shaker_rotap/mesh/sieve_shaker_rotap.usdz",
+      "hero_preview_path": "assets/sieve_shaker_rotap/preview/hero.jpg",
+      "articulation_preview_path": "assets/sieve_shaker_rotap/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "solvent_evaporator_centrifugal",
+      "name": "Benchtop Centrifugal Vacuum Solvent Evaporator",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "vacuum",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 15,
+      "dimensions_mm": [
+        580.0,
+        666.9,
+        662.3
+      ],
+      "estimated_mass_kg": 78.0,
+      "triangles": 231084,
+      "isaacsim_verified": true,
+      "usd_path": "assets/solvent_evaporator_centrifugal/usd/solvent_evaporator_centrifugal.usda",
+      "urdf_path": "assets/solvent_evaporator_centrifugal/urdf/solvent_evaporator_centrifugal.urdf",
+      "glb_path": "assets/solvent_evaporator_centrifugal/mesh/solvent_evaporator_centrifugal.glb",
+      "usdz_path": "assets/solvent_evaporator_centrifugal/mesh/solvent_evaporator_centrifugal.usdz",
+      "hero_preview_path": "assets/solvent_evaporator_centrifugal/preview/hero.jpg",
+      "articulation_preview_path": "assets/solvent_evaporator_centrifugal/preview/articulation.jpg"
+    },
+    {
       "asset_id": "solvent_station_five_position",
       "name": "Five-position solvent station with glass receivers",
       "asset_type": "object",
@@ -7140,6 +8310,32 @@
       "usdz_path": "assets/spin_coater_benchtop/mesh/spin_coater_benchtop.usdz",
       "hero_preview_path": "assets/spin_coater_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/spin_coater_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "spray_dryer_benchtop",
+      "name": "Benchtop Laboratory Mini Spray Dryer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "thermal_control",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 33,
+      "dimensions_mm": [
+        653.0,
+        660.0,
+        1111.4
+      ],
+      "estimated_mass_kg": 46.0,
+      "triangles": 139408,
+      "isaacsim_verified": true,
+      "usd_path": "assets/spray_dryer_benchtop/usd/spray_dryer_benchtop.usda",
+      "urdf_path": "assets/spray_dryer_benchtop/urdf/spray_dryer_benchtop.urdf",
+      "glb_path": "assets/spray_dryer_benchtop/mesh/spray_dryer_benchtop.glb",
+      "usdz_path": "assets/spray_dryer_benchtop/mesh/spray_dryer_benchtop.usdz",
+      "hero_preview_path": "assets/spray_dryer_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/spray_dryer_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "sputter_coater_benchtop",
@@ -7766,6 +8962,32 @@
       "articulation_preview_path": "assets/tissue_culture_flask_vent/preview/articulation.jpg"
     },
     {
+      "asset_id": "tissue_processor_carousel",
+      "name": "Benchtop Automatic Carousel Tissue Processor",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 3,
+      "dimensions_mm": [
+        660.0,
+        660.0,
+        509.0
+      ],
+      "estimated_mass_kg": 59.0,
+      "triangles": 271052,
+      "isaacsim_verified": true,
+      "usd_path": "assets/tissue_processor_carousel/usd/tissue_processor_carousel.usda",
+      "urdf_path": "assets/tissue_processor_carousel/urdf/tissue_processor_carousel.urdf",
+      "glb_path": "assets/tissue_processor_carousel/mesh/tissue_processor_carousel.glb",
+      "usdz_path": "assets/tissue_processor_carousel/mesh/tissue_processor_carousel.usdz",
+      "hero_preview_path": "assets/tissue_processor_carousel/preview/hero.jpg",
+      "articulation_preview_path": "assets/tissue_processor_carousel/preview/articulation.jpg"
+    },
+    {
       "asset_id": "transilluminator_uv",
       "name": "Benchtop UV/Blue-Light Gel Transilluminator",
       "asset_type": "object",
@@ -8052,6 +9274,58 @@
       "articulation_preview_path": "assets/ultra_low_freezer_upright_700l/preview/articulation.jpg"
     },
     {
+      "asset_id": "ultracentrifuge_benchtop",
+      "name": "Benchtop Vacuum Ultracentrifuge",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "centrifugation",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 6,
+      "dimensions_mm": [
+        746.8,
+        621.5,
+        517.6
+      ],
+      "estimated_mass_kg": 109.0,
+      "triangles": 175436,
+      "isaacsim_verified": true,
+      "usd_path": "assets/ultracentrifuge_benchtop/usd/ultracentrifuge_benchtop.usda",
+      "urdf_path": "assets/ultracentrifuge_benchtop/urdf/ultracentrifuge_benchtop.urdf",
+      "glb_path": "assets/ultracentrifuge_benchtop/mesh/ultracentrifuge_benchtop.glb",
+      "usdz_path": "assets/ultracentrifuge_benchtop/mesh/ultracentrifuge_benchtop.usdz",
+      "hero_preview_path": "assets/ultracentrifuge_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/ultracentrifuge_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "ultracentrifuge_floor_standing",
+      "name": "Floor-Standing High-Speed Vacuum Ultracentrifuge",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "centrifugation",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 23,
+      "dimensions_mm": [
+        940.0,
+        760.3,
+        1247.1
+      ],
+      "estimated_mass_kg": 485.0,
+      "triangles": 108972,
+      "isaacsim_verified": true,
+      "usd_path": "assets/ultracentrifuge_floor_standing/usd/ultracentrifuge_floor_standing.usda",
+      "urdf_path": "assets/ultracentrifuge_floor_standing/urdf/ultracentrifuge_floor_standing.urdf",
+      "glb_path": "assets/ultracentrifuge_floor_standing/mesh/ultracentrifuge_floor_standing.glb",
+      "usdz_path": "assets/ultracentrifuge_floor_standing/mesh/ultracentrifuge_floor_standing.usdz",
+      "hero_preview_path": "assets/ultracentrifuge_floor_standing/preview/hero.jpg",
+      "articulation_preview_path": "assets/ultracentrifuge_floor_standing/preview/articulation.jpg"
+    },
+    {
       "asset_id": "ultrasonic_bath_sonicator",
       "name": "Benchtop Ultrasonic Cleaner / Sonicator Bath",
       "asset_type": "object",
@@ -8128,6 +9402,32 @@
       "usdz_path": "assets/urine_cup_60ml/mesh/urine_cup_60ml.usdz",
       "hero_preview_path": "assets/urine_cup_60ml/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "uv_crosslinker_benchtop",
+      "name": "Benchtop UV Nucleic Acid Crosslinker",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "optical_instrument",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 1,
+      "dimensions_mm": [
+        500.0,
+        500.0,
+        320.0
+      ],
+      "estimated_mass_kg": 17.5,
+      "triangles": 93440,
+      "isaacsim_verified": true,
+      "usd_path": "assets/uv_crosslinker_benchtop/usd/uv_crosslinker_benchtop.usda",
+      "urdf_path": "assets/uv_crosslinker_benchtop/urdf/uv_crosslinker_benchtop.urdf",
+      "glb_path": "assets/uv_crosslinker_benchtop/mesh/uv_crosslinker_benchtop.glb",
+      "usdz_path": "assets/uv_crosslinker_benchtop/mesh/uv_crosslinker_benchtop.usdz",
+      "hero_preview_path": "assets/uv_crosslinker_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/uv_crosslinker_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "uv_lamp_handheld_dual_switch",
@@ -8232,6 +9532,58 @@
       "usdz_path": "assets/vacuum_cold_trap_manifold/mesh/vacuum_cold_trap_manifold.usdz",
       "hero_preview_path": "assets/vacuum_cold_trap_manifold/preview/hero.jpg",
       "articulation_preview_path": "assets/vacuum_cold_trap_manifold/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "vacuum_controller_benchtop",
+      "name": "Benchtop Digital Vacuum Controller Pumping Unit",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "vacuum",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 14,
+      "dimensions_mm": [
+        337.1,
+        305.7,
+        409.5
+      ],
+      "estimated_mass_kg": 7.762,
+      "triangles": 184356,
+      "isaacsim_verified": true,
+      "usd_path": "assets/vacuum_controller_benchtop/usd/vacuum_controller_benchtop.usda",
+      "urdf_path": "assets/vacuum_controller_benchtop/urdf/vacuum_controller_benchtop.urdf",
+      "glb_path": "assets/vacuum_controller_benchtop/mesh/vacuum_controller_benchtop.glb",
+      "usdz_path": "assets/vacuum_controller_benchtop/mesh/vacuum_controller_benchtop.usdz",
+      "hero_preview_path": "assets/vacuum_controller_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/vacuum_controller_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "vacuum_controller_digital",
+      "name": "Standalone Benchtop Digital Vacuum Controller",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "vacuum",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        124.0,
+        160.7,
+        88.6
+      ],
+      "estimated_mass_kg": 1.1,
+      "triangles": 115246,
+      "isaacsim_verified": true,
+      "usd_path": "assets/vacuum_controller_digital/usd/vacuum_controller_digital.usda",
+      "urdf_path": "assets/vacuum_controller_digital/urdf/vacuum_controller_digital.urdf",
+      "glb_path": "assets/vacuum_controller_digital/mesh/vacuum_controller_digital.glb",
+      "usdz_path": "assets/vacuum_controller_digital/mesh/vacuum_controller_digital.usdz",
+      "hero_preview_path": "assets/vacuum_controller_digital/preview/hero.jpg",
+      "articulation_preview_path": "assets/vacuum_controller_digital/preview/articulation.jpg"
     },
     {
       "asset_id": "vacuum_desiccator_valved",
@@ -8362,6 +9714,58 @@
       "usdz_path": "assets/vacuum_pump_horizontal_finned/mesh/vacuum_pump_horizontal_finned.usdz",
       "hero_preview_path": "assets/vacuum_pump_horizontal_finned/preview/hero.jpg",
       "articulation_preview_path": "assets/vacuum_pump_horizontal_finned/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "vacuum_pump_piston_oilless",
+      "name": "Oil-Free Piston Vacuum Pump",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "vacuum",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 5,
+      "dimensions_mm": [
+        197.0,
+        227.0,
+        258.0
+      ],
+      "estimated_mass_kg": 5.4,
+      "triangles": 180808,
+      "isaacsim_verified": true,
+      "usd_path": "assets/vacuum_pump_piston_oilless/usd/vacuum_pump_piston_oilless.usda",
+      "urdf_path": "assets/vacuum_pump_piston_oilless/urdf/vacuum_pump_piston_oilless.urdf",
+      "glb_path": "assets/vacuum_pump_piston_oilless/mesh/vacuum_pump_piston_oilless.glb",
+      "usdz_path": "assets/vacuum_pump_piston_oilless/mesh/vacuum_pump_piston_oilless.usdz",
+      "hero_preview_path": "assets/vacuum_pump_piston_oilless/preview/hero.jpg",
+      "articulation_preview_path": "assets/vacuum_pump_piston_oilless/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "viability_cell_counter_benchtop",
+      "name": "Automated Carousel Cell Viability Analyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        389.8,
+        491.8,
+        450.0
+      ],
+      "estimated_mass_kg": 25.0,
+      "triangles": 129504,
+      "isaacsim_verified": true,
+      "usd_path": "assets/viability_cell_counter_benchtop/usd/viability_cell_counter_benchtop.usda",
+      "urdf_path": "assets/viability_cell_counter_benchtop/urdf/viability_cell_counter_benchtop.urdf",
+      "glb_path": "assets/viability_cell_counter_benchtop/mesh/viability_cell_counter_benchtop.glb",
+      "usdz_path": "assets/viability_cell_counter_benchtop/mesh/viability_cell_counter_benchtop.usdz",
+      "hero_preview_path": "assets/viability_cell_counter_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/viability_cell_counter_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "vial_clear_ribbed_black_cap",
@@ -8572,6 +9976,32 @@
       "articulation_preview_path": "assets/vial_wrap_label_blue_cap/preview/articulation.jpg"
     },
     {
+      "asset_id": "viscometer_rotational_benchtop",
+      "name": "Benchtop Rotational Viscometer on Stand",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 8,
+      "dimensions_mm": [
+        218.0,
+        320.0,
+        700.0
+      ],
+      "estimated_mass_kg": 7.22,
+      "triangles": 52340,
+      "isaacsim_verified": true,
+      "usd_path": "assets/viscometer_rotational_benchtop/usd/viscometer_rotational_benchtop.usda",
+      "urdf_path": "assets/viscometer_rotational_benchtop/urdf/viscometer_rotational_benchtop.urdf",
+      "glb_path": "assets/viscometer_rotational_benchtop/mesh/viscometer_rotational_benchtop.glb",
+      "usdz_path": "assets/viscometer_rotational_benchtop/mesh/viscometer_rotational_benchtop.usdz",
+      "hero_preview_path": "assets/viscometer_rotational_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/viscometer_rotational_benchtop/preview/articulation.jpg"
+    },
+    {
       "asset_id": "volumetric_flask_100ml",
       "name": "100 mL Class A Volumetric Flask with Stopper (ISO 1042)",
       "asset_type": "object",
@@ -8754,6 +10184,32 @@
       "articulation_preview_path": "assets/water_purification_ultrapure/preview/articulation.jpg"
     },
     {
+      "asset_id": "wave_bioreactor_rocker",
+      "name": "Benchtop Rocking Wave Bag Bioreactor System",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "reaction",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        1231.0,
+        525.0,
+        431.8
+      ],
+      "estimated_mass_kg": 58.0,
+      "triangles": 198304,
+      "isaacsim_verified": true,
+      "usd_path": "assets/wave_bioreactor_rocker/usd/wave_bioreactor_rocker.usda",
+      "urdf_path": "assets/wave_bioreactor_rocker/urdf/wave_bioreactor_rocker.urdf",
+      "glb_path": "assets/wave_bioreactor_rocker/mesh/wave_bioreactor_rocker.glb",
+      "usdz_path": "assets/wave_bioreactor_rocker/mesh/wave_bioreactor_rocker.usdz",
+      "hero_preview_path": "assets/wave_bioreactor_rocker/preview/hero.jpg",
+      "articulation_preview_path": "assets/wave_bioreactor_rocker/preview/articulation.jpg"
+    },
+    {
       "asset_id": "weighing_boat_medium",
       "name": "Antistatic Polystyrene Diamond Weighing Boat (Medium)",
       "asset_type": "object",
@@ -8778,6 +10234,32 @@
       "usdz_path": "assets/weighing_boat_medium/mesh/weighing_boat_medium.usdz",
       "hero_preview_path": "assets/weighing_boat_medium/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "weighing_table_anti_vibration",
+      "name": "Granite Anti-Vibration Analytical Balance Weighing Table",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "lab_fixture",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 1,
+      "dimensions_mm": [
+        900.0,
+        600.0,
+        760.0
+      ],
+      "estimated_mass_kg": 98.0,
+      "triangles": 32456,
+      "isaacsim_verified": true,
+      "usd_path": "assets/weighing_table_anti_vibration/usd/weighing_table_anti_vibration.usda",
+      "urdf_path": "assets/weighing_table_anti_vibration/urdf/weighing_table_anti_vibration.urdf",
+      "glb_path": "assets/weighing_table_anti_vibration/mesh/weighing_table_anti_vibration.glb",
+      "usdz_path": "assets/weighing_table_anti_vibration/mesh/weighing_table_anti_vibration.usdz",
+      "hero_preview_path": "assets/weighing_table_anti_vibration/preview/hero.jpg",
+      "articulation_preview_path": "assets/weighing_table_anti_vibration/preview/articulation.jpg"
     },
     {
       "asset_id": "wellplate_24",
@@ -8934,6 +10416,32 @@
       "usdz_path": "assets/wellplate_96_lid/mesh/wellplate_96_lid.usdz",
       "hero_preview_path": "assets/wellplate_96_lid/preview/hero.jpg",
       "articulation_preview_path": null
+    },
+    {
+      "asset_id": "western_blot_transfer_system",
+      "name": "Rapid Semi-Dry Western Blot Transfer System",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 9,
+      "dimensions_mm": [
+        242.8,
+        339.5,
+        222.0
+      ],
+      "estimated_mass_kg": 4.9,
+      "triangles": 119320,
+      "isaacsim_verified": true,
+      "usd_path": "assets/western_blot_transfer_system/usd/western_blot_transfer_system.usda",
+      "urdf_path": "assets/western_blot_transfer_system/urdf/western_blot_transfer_system.urdf",
+      "glb_path": "assets/western_blot_transfer_system/mesh/western_blot_transfer_system.glb",
+      "usdz_path": "assets/western_blot_transfer_system/mesh/western_blot_transfer_system.usdz",
+      "hero_preview_path": "assets/western_blot_transfer_system/preview/hero.jpg",
+      "articulation_preview_path": "assets/western_blot_transfer_system/preview/articulation.jpg"
     },
     {
       "asset_id": "workstation_tinted_lift_sash",
