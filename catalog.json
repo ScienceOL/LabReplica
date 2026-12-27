@@ -1,32 +1,32 @@
 {
   "name": "LabReplica",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "license": "CC-BY-4.0",
-  "total_assets": 441,
-  "articulated_assets": 375,
-  "total_dof": 2571,
-  "fixed_base_assets": 301,
+  "total_assets": 451,
+  "articulated_assets": 385,
+  "total_dof": 2633,
+  "fixed_base_assets": 311,
   "graspable_assets": 140,
-  "isaacsim_verified_assets": 441,
+  "isaacsim_verified_assets": 451,
   "by_asset_type": {
-    "object": 425,
+    "object": 435,
     "scene": 2,
     "workcell": 14
   },
   "by_source_type": {
     "concept_design": 14,
     "engineering_standard": 82,
-    "online_video": 219,
+    "online_video": 229,
     "real_capture": 126
   },
   "by_complexity": {
-    "complex_instrument": 188,
+    "complex_instrument": 197,
     "consumable": 122,
-    "simple_instrument": 131
+    "simple_instrument": 132
   },
   "by_category": {
-    "analytical": 64,
-    "automation_peripheral": 31,
+    "analytical": 69,
+    "automation_peripheral": 33,
     "centrifugation": 17,
     "cold_storage": 12,
     "containment_furniture": 19,
@@ -37,8 +37,8 @@
     "liquid_handling": 32,
     "optical_instrument": 26,
     "reaction": 14,
-    "sample_preparation": 26,
-    "thermal_control": 37,
+    "sample_preparation": 28,
+    "thermal_control": 38,
     "vacuum": 12,
     "weighing_prep": 15
   },
@@ -692,6 +692,32 @@
       "usdz_path": "assets/biolayer_interferometer_benchtop/mesh/biolayer_interferometer_benchtop.usdz",
       "hero_preview_path": "assets/biolayer_interferometer_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/biolayer_interferometer_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "bioprinter_extrusion_benchtop",
+      "name": "Benchtop Multi-Printhead 3D Extrusion Bioprinter",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "automation_peripheral",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 7,
+      "dimensions_mm": [
+        390.0,
+        440.0,
+        490.0
+      ],
+      "estimated_mass_kg": 22.0,
+      "triangles": 120336,
+      "isaacsim_verified": true,
+      "usd_path": "assets/bioprinter_extrusion_benchtop/usd/bioprinter_extrusion_benchtop.usda",
+      "urdf_path": "assets/bioprinter_extrusion_benchtop/urdf/bioprinter_extrusion_benchtop.urdf",
+      "glb_path": "assets/bioprinter_extrusion_benchtop/mesh/bioprinter_extrusion_benchtop.glb",
+      "usdz_path": "assets/bioprinter_extrusion_benchtop/mesh/bioprinter_extrusion_benchtop.usdz",
+      "hero_preview_path": "assets/bioprinter_extrusion_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/bioprinter_extrusion_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "bioreactor_benchtop_glass",
@@ -1448,6 +1474,32 @@
       "articulation_preview_path": "assets/colony_counter_automated/preview/articulation.jpg"
     },
     {
+      "asset_id": "colony_picker_automated",
+      "name": "Automated Microbial Colony Picking Workstation",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "automation_peripheral",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 5,
+      "dimensions_mm": [
+        780.0,
+        740.0,
+        860.0
+      ],
+      "estimated_mass_kg": 95.0,
+      "triangles": 220992,
+      "isaacsim_verified": true,
+      "usd_path": "assets/colony_picker_automated/usd/colony_picker_automated.usda",
+      "urdf_path": "assets/colony_picker_automated/urdf/colony_picker_automated.urdf",
+      "glb_path": "assets/colony_picker_automated/mesh/colony_picker_automated.glb",
+      "usdz_path": "assets/colony_picker_automated/mesh/colony_picker_automated.usdz",
+      "hero_preview_path": "assets/colony_picker_automated/preview/hero.jpg",
+      "articulation_preview_path": "assets/colony_picker_automated/preview/articulation.jpg"
+    },
+    {
       "asset_id": "conductivity_meter_inline",
       "name": "Inline conductivity monitor",
       "asset_type": "object",
@@ -2124,6 +2176,32 @@
       "articulation_preview_path": "assets/dissolved_oxygen_meter_benchtop/preview/articulation.jpg"
     },
     {
+      "asset_id": "dma_mechanical_analyzer",
+      "name": "Benchtop Dynamic Mechanical Analyzer (DMA)",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 4,
+      "dimensions_mm": [
+        380.0,
+        480.0,
+        620.0
+      ],
+      "estimated_mass_kg": 39.0,
+      "triangles": 239664,
+      "isaacsim_verified": true,
+      "usd_path": "assets/dma_mechanical_analyzer/usd/dma_mechanical_analyzer.usda",
+      "urdf_path": "assets/dma_mechanical_analyzer/urdf/dma_mechanical_analyzer.urdf",
+      "glb_path": "assets/dma_mechanical_analyzer/mesh/dma_mechanical_analyzer.glb",
+      "usdz_path": "assets/dma_mechanical_analyzer/mesh/dma_mechanical_analyzer.usdz",
+      "hero_preview_path": "assets/dma_mechanical_analyzer/preview/hero.jpg",
+      "articulation_preview_path": "assets/dma_mechanical_analyzer/preview/articulation.jpg"
+    },
+    {
       "asset_id": "dna_shearing_system_benchtop",
       "name": "Benchtop Hydrodynamic DNA Shearing System",
       "asset_type": "object",
@@ -2460,6 +2538,32 @@
       "usdz_path": "assets/electroporator_benchtop/mesh/electroporator_benchtop.usdz",
       "hero_preview_path": "assets/electroporator_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/electroporator_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "elemental_analyzer_chns",
+      "name": "Benchtop Organic Elemental Analyzer (CHNS/O)",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 8,
+      "dimensions_mm": [
+        580.0,
+        560.0,
+        640.0
+      ],
+      "estimated_mass_kg": 58.0,
+      "triangles": 371488,
+      "isaacsim_verified": true,
+      "usd_path": "assets/elemental_analyzer_chns/usd/elemental_analyzer_chns.usda",
+      "urdf_path": "assets/elemental_analyzer_chns/urdf/elemental_analyzer_chns.urdf",
+      "glb_path": "assets/elemental_analyzer_chns/mesh/elemental_analyzer_chns.glb",
+      "usdz_path": "assets/elemental_analyzer_chns/mesh/elemental_analyzer_chns.usdz",
+      "hero_preview_path": "assets/elemental_analyzer_chns/preview/hero.jpg",
+      "articulation_preview_path": "assets/elemental_analyzer_chns/preview/articulation.jpg"
     },
     {
       "asset_id": "emergency_safety_shower",
@@ -7298,6 +7402,32 @@
       "articulation_preview_path": "assets/planetary_ball_mill_benchtop/preview/articulation.jpg"
     },
     {
+      "asset_id": "plant_growth_chamber_benchtop",
+      "name": "Diurnal Illuminated Plant Growth Chamber Incubator",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "thermal_control",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 6,
+      "dimensions_mm": [
+        760.0,
+        720.0,
+        1380.0
+      ],
+      "estimated_mass_kg": 135.0,
+      "triangles": 159432,
+      "isaacsim_verified": true,
+      "usd_path": "assets/plant_growth_chamber_benchtop/usd/plant_growth_chamber_benchtop.usda",
+      "urdf_path": "assets/plant_growth_chamber_benchtop/urdf/plant_growth_chamber_benchtop.urdf",
+      "glb_path": "assets/plant_growth_chamber_benchtop/mesh/plant_growth_chamber_benchtop.glb",
+      "usdz_path": "assets/plant_growth_chamber_benchtop/mesh/plant_growth_chamber_benchtop.usdz",
+      "hero_preview_path": "assets/plant_growth_chamber_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/plant_growth_chamber_benchtop/preview/articulation.jpg"
+    },
+    {
       "asset_id": "plasma_cleaner_benchtop",
       "name": "Benchtop RF Plasma Cleaner",
       "asset_type": "object",
@@ -9040,6 +9170,32 @@
       "articulation_preview_path": "assets/source_measure_unit_benchtop/preview/articulation.jpg"
     },
     {
+      "asset_id": "soxhlet_extractor_automated",
+      "name": "Automated 6-Position Benchtop Soxhlet Solvent Extractor",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 8,
+      "dimensions_mm": [
+        540.0,
+        450.0,
+        640.0
+      ],
+      "estimated_mass_kg": 34.0,
+      "triangles": 495388,
+      "isaacsim_verified": true,
+      "usd_path": "assets/soxhlet_extractor_automated/usd/soxhlet_extractor_automated.usda",
+      "urdf_path": "assets/soxhlet_extractor_automated/urdf/soxhlet_extractor_automated.urdf",
+      "glb_path": "assets/soxhlet_extractor_automated/mesh/soxhlet_extractor_automated.glb",
+      "usdz_path": "assets/soxhlet_extractor_automated/mesh/soxhlet_extractor_automated.usdz",
+      "hero_preview_path": "assets/soxhlet_extractor_automated/preview/hero.jpg",
+      "articulation_preview_path": "assets/soxhlet_extractor_automated/preview/articulation.jpg"
+    },
+    {
       "asset_id": "spatula_round_spoon_short",
       "name": "Short round shank spatula with spoon and chisel",
       "asset_type": "object",
@@ -9454,6 +9610,32 @@
       "usdz_path": "assets/stylus_profilometer_benchtop/mesh/stylus_profilometer_benchtop.usdz",
       "hero_preview_path": "assets/stylus_profilometer_benchtop/preview/hero.jpg",
       "articulation_preview_path": "assets/stylus_profilometer_benchtop/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "surface_tensiometer_benchtop",
+      "name": "Automated Benchtop Force Surface Tensiometer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 10,
+      "dimensions_mm": [
+        280.0,
+        360.0,
+        520.0
+      ],
+      "estimated_mass_kg": 18.0,
+      "triangles": 121004,
+      "isaacsim_verified": true,
+      "usd_path": "assets/surface_tensiometer_benchtop/usd/surface_tensiometer_benchtop.usda",
+      "urdf_path": "assets/surface_tensiometer_benchtop/urdf/surface_tensiometer_benchtop.urdf",
+      "glb_path": "assets/surface_tensiometer_benchtop/mesh/surface_tensiometer_benchtop.glb",
+      "usdz_path": "assets/surface_tensiometer_benchtop/mesh/surface_tensiometer_benchtop.usdz",
+      "hero_preview_path": "assets/surface_tensiometer_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/surface_tensiometer_benchtop/preview/articulation.jpg"
     },
     {
       "asset_id": "syringe_filter_assembly",
@@ -9872,6 +10054,32 @@
       "articulation_preview_path": "assets/tissue_processor_carousel/preview/articulation.jpg"
     },
     {
+      "asset_id": "toc_water_analyzer_benchtop",
+      "name": "Benchtop Total Organic Carbon (TOC) Water Analyzer",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 5,
+      "dimensions_mm": [
+        541.7,
+        580.0,
+        560.0
+      ],
+      "estimated_mass_kg": 42.0,
+      "triangles": 245068,
+      "isaacsim_verified": true,
+      "usd_path": "assets/toc_water_analyzer_benchtop/usd/toc_water_analyzer_benchtop.usda",
+      "urdf_path": "assets/toc_water_analyzer_benchtop/urdf/toc_water_analyzer_benchtop.urdf",
+      "glb_path": "assets/toc_water_analyzer_benchtop/mesh/toc_water_analyzer_benchtop.glb",
+      "usdz_path": "assets/toc_water_analyzer_benchtop/mesh/toc_water_analyzer_benchtop.usdz",
+      "hero_preview_path": "assets/toc_water_analyzer_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/toc_water_analyzer_benchtop/preview/articulation.jpg"
+    },
+    {
       "asset_id": "transilluminator_uv",
       "name": "Benchtop UV/Blue-Light Gel Transilluminator",
       "asset_type": "object",
@@ -10080,6 +10288,32 @@
       "articulation_preview_path": "assets/tube_rotator_mixer/preview/articulation.jpg"
     },
     {
+      "asset_id": "turbidity_meter_benchtop",
+      "name": "Benchtop Laboratory Water Turbidity Meter",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "analytical",
+      "complexity": "simple_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 3,
+      "dimensions_mm": [
+        270.0,
+        390.0,
+        160.0
+      ],
+      "estimated_mass_kg": 3.1,
+      "triangles": 94072,
+      "isaacsim_verified": true,
+      "usd_path": "assets/turbidity_meter_benchtop/usd/turbidity_meter_benchtop.usda",
+      "urdf_path": "assets/turbidity_meter_benchtop/urdf/turbidity_meter_benchtop.urdf",
+      "glb_path": "assets/turbidity_meter_benchtop/mesh/turbidity_meter_benchtop.glb",
+      "usdz_path": "assets/turbidity_meter_benchtop/mesh/turbidity_meter_benchtop.usdz",
+      "hero_preview_path": "assets/turbidity_meter_benchtop/preview/hero.jpg",
+      "articulation_preview_path": "assets/turbidity_meter_benchtop/preview/articulation.jpg"
+    },
+    {
       "asset_id": "turbomolecular_pump_station",
       "name": "Benchtop Turbomolecular Vacuum Pumping Station",
       "asset_type": "object",
@@ -10104,6 +10338,32 @@
       "usdz_path": "assets/turbomolecular_pump_station/mesh/turbomolecular_pump_station.usdz",
       "hero_preview_path": "assets/turbomolecular_pump_station/preview/hero.jpg",
       "articulation_preview_path": "assets/turbomolecular_pump_station/preview/articulation.jpg"
+    },
+    {
+      "asset_id": "twin_screw_extruder_mini",
+      "name": "Benchtop Parallel Twin-Screw Polymer Extruder",
+      "asset_type": "object",
+      "repo_dir": "assets",
+      "category": "sample_preparation",
+      "complexity": "complex_instrument",
+      "source_type": "online_video",
+      "articulated": true,
+      "fixed_base": true,
+      "dof": 6,
+      "dimensions_mm": [
+        880.0,
+        420.0,
+        520.0
+      ],
+      "estimated_mass_kg": 62.0,
+      "triangles": 390584,
+      "isaacsim_verified": true,
+      "usd_path": "assets/twin_screw_extruder_mini/usd/twin_screw_extruder_mini.usda",
+      "urdf_path": "assets/twin_screw_extruder_mini/urdf/twin_screw_extruder_mini.urdf",
+      "glb_path": "assets/twin_screw_extruder_mini/mesh/twin_screw_extruder_mini.glb",
+      "usdz_path": "assets/twin_screw_extruder_mini/mesh/twin_screw_extruder_mini.usdz",
+      "hero_preview_path": "assets/twin_screw_extruder_mini/preview/hero.jpg",
+      "articulation_preview_path": "assets/twin_screw_extruder_mini/preview/articulation.jpg"
     },
     {
       "asset_id": "ult_freezer_upright",
